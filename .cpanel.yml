@@ -1,7 +1,11 @@
 ---
+# shawncastillo.com owns the public_html/ root of a hosting account it shares with other sites,
+# each in its own public_html/{domain}/ folder. Copy and chmod only the portfolio's own files so
+# a deploy never reaches into another site. New top-level folder? Add it to SITE_DIRS.
 deployment:
   tasks:
     - export DEPLOYPATH=/home/j4v23eek323v/public_html/
-    - /bin/cp -Rf . $DEPLOYPATH
-    - find $DEPLOYPATH -type f -exec chmod 644 {} \;
-    - find $DEPLOYPATH -type d -exec chmod 755 {} \;
+    - export SITE_DIRS="assets changelog components foundations lab patterns photography source"
+    - /bin/cp -Rf index.html $SITE_DIRS $DEPLOYPATH
+    - /bin/chmod 644 ${DEPLOYPATH}index.html
+    - cd $DEPLOYPATH && find $SITE_DIRS -type f -exec chmod 644 {} \; && find $SITE_DIRS -type d -exec chmod 755 {} \;
