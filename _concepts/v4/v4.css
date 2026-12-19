@@ -637,6 +637,15 @@ a.tile:hover { transform: translateY(-4px); }
     repeating-linear-gradient(180deg, transparent 0 34px, var(--linen) 34px 46px) 18px 46px / calc(100% - 36px) 100% no-repeat;
 }
 .ph--shape { aspect-ratio: 1; border-radius: 50%; --a: var(--scout); --b: #a8b77f; }
+.ph--phone { aspect-ratio: 9 / 16; background: #fff; border-radius: 26px; }
+.ph--phone::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(var(--linen), var(--linen)) 0 0 / 100% 44px no-repeat,
+    repeating-linear-gradient(180deg, transparent 0 30px, var(--linen) 30px 40px) 16px 64px / calc(100% - 32px) 100% no-repeat;
+}
 .ph-knock {
   font-size: clamp(72px, 8vw, 110px);
   font-weight: 800;
@@ -696,6 +705,8 @@ a.tile:hover { transform: translateY(-4px); }
 }
 .cs-breakout img, .cs-breakout .ph { width: 100%; height: auto; }
 .cs-breakout .ph { box-shadow: none; border-radius: 0; }
+/* Mobile studies: the hero image is a phone screen, narrower and taller */
+.cs-art--phone .cs-breakout { width: 44%; margin: -36% 14% 0 auto; border-radius: 26px; transform: rotate(5deg); }
 
 .cs-section { margin-top: clamp(80px, 10vw, 140px); }
 .cs-section > .section-label { margin-bottom: clamp(28px, 3vw, 44px); }
@@ -736,6 +747,16 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-flow-steps .cs-shot { break-inside: avoid; margin-bottom: clamp(24px, 3vw, 36px); }
 /* Mockups exported with their own transparent drop shadow: no added frame. Set aspect-ratio inline to crop empty space below. */
 .cs-shot--bare img { border-radius: 0; box-shadow: none; object-fit: cover; object-position: top; }
+
+/* Phone screens: one row per flow, screens at natural height. Rows scroll sideways when they run out of room. */
+.cs-phones { display: grid; gap: clamp(48px, 6vw, 80px); margin-top: clamp(32px, 4vw, 48px); }
+.cs-phone-group { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding-top: 20px; border-top: 1.5px solid var(--ink); }
+.cs-phone-group h3 { font-size: 22px; font-weight: 750; letter-spacing: -.02em; line-height: 1.1; }
+.cs-phone-group .mono-label { display: block; margin-top: 8px; }
+.cs-phone-row { display: flex; gap: 20px; align-items: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 32px; }
+.cs-phone-row:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 8px; }
+.cs-phone-row .cs-shot { flex: 0 0 clamp(200px, 17vw, 226px); scroll-snap-align: start; }
+.cs-phone-row .cs-shot img { border-radius: 20px; }
 
 /* Gate: protects design artifacts on confidential studies. Markup and behavior come from
    /assets/js/gate.js (shared with v3, which also adds the email field and code links); this only restyles it. */
@@ -814,6 +835,7 @@ a.tile:hover { transform: translateY(-4px); }
 @media (max-width: 1000px) {
   .cs-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cs-pair { margin-left: 0; }
+  .cs-phone-group { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 820px) {
@@ -829,6 +851,7 @@ a.tile:hover { transform: translateY(-4px); }
   .cs-shot--b { margin-top: 28px; transform: none; }
   .opt-grid, .opt-card--wide { grid-template-columns: 1fr; }
   .cs-flow-steps { columns: 1; }
+  .cs-art--phone .cs-breakout { width: 46%; margin-top: -30%; }
   .cs-steps li { grid-template-columns: 1fr; }
   .cs-next { grid-template-columns: 1fr; }
   .cs-next .t-all { min-height: 120px; }
