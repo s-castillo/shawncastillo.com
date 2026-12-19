@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" data-hero="b">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>v4 Board, Hero B (reference)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/_concepts/v4/_alt/hero-b/v4.css">
+  <style>
+    /* Board-only: internal notes under the concept */
+    .board-notes { background: var(--linen); padding: clamp(72px, 9vw, 120px) 0; }
+    .board-divider { display: flex; align-items: center; gap: 16px; }
+    .board-divider::after { content: ""; flex: 1; border-top: 1.5px dashed rgba(36, 36, 35, .3); }
+    .board-link { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; margin-top: 40px; }
+    .board-link h3 { font-size: 24px; letter-spacing: -.025em; }
+    .board-link p { color: var(--text-soft); font-size: 15px; margin-top: 4px; }
+  </style>
+</head>
+<body>
+
+  <div class="draft">v4 direction board · local only, never deployed · placeholder copy</div>
+
+  <!-- Board control: compare hero options -->
+  <div class="board-ctl" role="group" aria-label="Hero option">
+    <span>Hero</span>
+    <button type="button" data-hero="a" aria-pressed="false">A · Arch</button>
+    <button type="button" data-hero="b" aria-pressed="true">B · Brush</button>
+  </div>
+
+  <header class="top">
+    <a class="logo" href="/_concepts/v4/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="#work">Work</a>
+      <a href="#work">Lab</a>
+      <a href="#look">Photography</a>
+      <a href="/_concepts/v4/foundations/">Foundations</a>
+      <a href="#">Changelog</a>
+    </nav>
+    <div class="top-right">
+      <a class="era-chip" href="/"><b>v4</b> view v3 →</a>
+      <a class="btn btn--ink" href="#">Say hi <span class="btn-ico"></span></a>
+    </div>
+  </header>
+
+  <!-- ═══════════ HERO A: gradient panel, arch breaking out ═══════════ -->
+  <section class="hero-a wrap">
+    <div class="hero-bg"></div>
+
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span>Product &amp; UX Designer</p>
+      <h1>Making complex <span class="inline-pic" style="--pic: url('/_concepts/v4/img/rock.jpg')"></span> work feel simple.</h1>
+      <p class="hero-lede">Eight case studies, three lab experiments and 76 photos. This is v4. v3 is one click away.</p>
+      <a class="btn btn--ink btn--lg" href="#work">See the work <span class="btn-ico"></span></a>
+    </div>
+
+    <div class="hero-art">
+      <span class="hero-sun"></span>
+      <div class="hero-arch film">
+        <img src="/_concepts/v4/img/arch.jpg" alt="Tiled arch doorway">
+      </div>
+      <div class="annot">
+        <span class="annot-dot"></span>
+        <span class="annot-line"></span>
+        <span class="annot-label">Arch crop · warm grade</span>
+      </div>
+      <div class="glass">
+        <div class="glass-stack">
+          <span style="--pic: url('/_concepts/v4/img/graffiti.jpg')"></span>
+          <span style="--pic: url('/_concepts/v4/img/lake.jpg')"></span>
+          <span style="--pic: url('/_concepts/v4/img/rock.jpg')"></span>
+        </div>
+        <div><b>76 photos</b><small>8 collections, one camera roll</small></div>
+      </div>
+    </div>
+
+    <article class="float-card">
+      <div class="fc-head"><b>Currently building</b><span class="fc-live">live</span></div>
+      <div class="fc-swatches">
+        <span style="--c: var(--coral)"></span>
+        <span style="--c: var(--sun)"></span>
+        <span style="--c: var(--aquatic)"></span>
+        <span style="--c: var(--ink)"></span>
+      </div>
+      <div class="fc-input">v4 of this site. Drop a concept, describe the vibe…</div>
+      <div class="fc-pills"><span>Bento</span><span>Overlap</span><span>Big type</span><span class="on">Ship it</span></div>
+    </article>
+  </section>
+
+  <!-- ═══════════ HERO B: brush swipe links headline to cutout ═══════════ -->
+  <section class="hero-b wrap">
+    <div class="hb-copy">
+      <p class="eyebrow"><span class="dot"></span>Product &amp; UX Designer</p>
+      <h1 class="hb-title">Making complex<br>work feel<br><span class="brushed">simple.<span class="swipe" aria-hidden="true"></span></span></h1>
+      <p class="hero-lede">Eight case studies, three lab experiments and a camera roll full of old trucks and lichen. This is v4. v3 is one click away.</p>
+      <a class="btn btn--ink btn--lg" href="#work">See the work <span class="btn-ico"></span></a>
+      <div class="hb-stats">
+        <div><b>8</b><span>case studies</span></div>
+        <div><b>3</b><span>lab experiments</span></div>
+        <div><b>76</b><span>photos</span></div>
+      </div>
+    </div>
+
+    <div class="hb-stage">
+      <span class="swipe swipe--b" aria-hidden="true"></span>
+      <img class="hb-cutout cutout-lift" src="/_concepts/v4/img/jeep-cutout.png" alt="Old two-tone jeep, cut out from its street">
+      <div class="annot annot--ink">
+        <span class="annot-dot"></span>
+        <span class="annot-line"></span>
+        <span class="annot-label">Cutout · warm grade · paint swipes</span>
+      </div>
+      <div class="glass">
+        <div class="glass-stack">
+          <span style="--pic: url('/_concepts/v4/img/jeep.jpg')"></span>
+          <span style="--pic: url('/_concepts/v4/img/flowers.jpg')"></span>
+          <span style="--pic: url('/_concepts/v4/img/door.jpg')"></span>
+        </div>
+        <div><b>Traveling</b><small>1 of 76 photos</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Marquee ═══════════ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Product design</span>
+      <svg class="sep sep--burst" viewBox="0 0 24 24"><path d="M12 0l2.4 8.2L21 3.5l-4.6 6.9L24 12l-7.6 1.6L21 20.5l-6.6-4.7L12 24l-2.4-8.2L3 20.5l4.6-6.9L0 12l7.6-1.6L3 3.5l6.6 4.7z"/></svg>
+      <span class="ol">Design systems</span>
+      <span class="sep sep--photo" style="--pic: url('/_concepts/v4/img/moss.jpg')"></span>
+      <span>UX research</span>
+      <svg class="sep sep--sparkle" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+      <span class="ol">Photography</span>
+      <span class="sep swipe sep--swipe"></span>
+      <span>Prototyping</span>
+      <svg class="sep sep--ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>
+      <span class="ol">Lab experiments</span>
+      <svg class="sep sep--squiggle" viewBox="0 0 36 16"><path d="M2 10c3-7 6-7 8 0s5 7 8 0 5-7 8 0 5 7 8 0"/></svg>
+      <span>Shipping</span>
+      <svg class="sep sep--arch" viewBox="0 0 20 24"><path d="M0 24V10a10 10 0 0 1 20 0v14z"/></svg>
+
+      <span>Product design</span>
+      <svg class="sep sep--burst" viewBox="0 0 24 24"><path d="M12 0l2.4 8.2L21 3.5l-4.6 6.9L24 12l-7.6 1.6L21 20.5l-6.6-4.7L12 24l-2.4-8.2L3 20.5l4.6-6.9L0 12l7.6-1.6L3 3.5l6.6 4.7z"/></svg>
+      <span class="ol">Design systems</span>
+      <span class="sep sep--photo" style="--pic: url('/_concepts/v4/img/moss.jpg')"></span>
+      <span>UX research</span>
+      <svg class="sep sep--sparkle" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+      <span class="ol">Photography</span>
+      <span class="sep swipe sep--swipe"></span>
+      <span>Prototyping</span>
+      <svg class="sep sep--ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>
+      <span class="ol">Lab experiments</span>
+      <svg class="sep sep--squiggle" viewBox="0 0 36 16"><path d="M2 10c3-7 6-7 8 0s5 7 8 0 5-7 8 0 5 7 8 0"/></svg>
+      <span>Shipping</span>
+      <svg class="sep sep--arch" viewBox="0 0 20 24"><path d="M0 24V10a10 10 0 0 1 20 0v14z"/></svg>
+    </div>
+  </div>
+
+  <!-- ═══════════ Intro ═══════════ -->
+  <section class="intro wrap">
+    <p class="section-label"><span class="dot"></span>Who I am</p>
+    <p class="statement">I'm Shawn, <b>a product &amp; UX designer</b> who turns tangled workflows into <b>simple, shippable products.</b> Lately that means <b>design systems,</b> compliance tools and the occasional <b>Figma plugin.</b></p>
+  </section>
+
+  <!-- ═══════════ Selected work ═══════════ -->
+  <section class="wrap" id="work">
+    <div class="sec-head">
+      <h2 class="h2">Selected work</h2>
+      <a class="btn btn--ghost" href="#">All 8 case studies <span class="btn-ico"></span></a>
+    </div>
+
+    <div class="bento">
+      <a class="tile t-ods" href="#">
+        <div class="tile-meta">
+          <span class="chip">ISN · Shipped</span>
+          <h3>Odyssey Design System</h3>
+          <p>The team could finally build without rebuilding from scratch.</p>
+        </div>
+        <div class="ph ph--ui"><span class="ph__label">UI detail crop · bleeds off tile<br>1600×1200</span></div>
+      </a>
+
+      <div class="tile t-stat">
+        <span class="big">8</span>
+        <p>case studies, real constraints, shipped at ISN.</p>
+      </div>
+
+      <a class="tile t-era" href="/">
+        <span class="mono-label" style="color: var(--ink)">You're on v4</span>
+        <div class="row">
+          <h3>Wander back to v3</h3>
+          <span class="btn-ico"></span>
+        </div>
+      </a>
+
+      <a class="tile t-photo duo" href="#look">
+        <img src="/_concepts/v4/img/lake.jpg" alt="Mountain lake under clouds, duotone">
+        <div class="tile-meta">
+          <div class="label"><b>Photography</b><span>76 photos · 8 collections</span></div>
+        </div>
+      </a>
+
+      <a class="tile t-mct" href="#">
+        <div class="tile-meta">
+          <span class="chip">ISN · Shipped</span>
+          <h3>My Company Training</h3>
+          <p>Contractor admins manage training without leaving the platform.</p>
+        </div>
+        <div class="ph ph--ui"><span class="ph__label">UI crop<br>1200×900</span></div>
+      </a>
+
+      <div class="tile t-lab">
+        <div class="tile-meta">
+          <span class="chip">Lab</span>
+          <h3>Three experiments, more incoming</h3>
+        </div>
+        <div class="lab-rows">
+          <a href="#">Real Fake Data Generator <span>Figma plugin ↗</span></a>
+          <a href="#">PocketGardener <span>Concept ↗</span></a>
+          <a href="#">shawncastillo.com <span>This site ↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Photography ═══════════ -->
+  <section class="look" id="look">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>Photography</p>
+
+      <div class="look-stage">
+        <span class="swipe look-swipe" aria-hidden="true"></span>
+        <h2 class="knockout" style="--pic: url('/_concepts/v4/img/graffiti.jpg')">Look<br>closer.</h2>
+        <figure class="shape shape--circle duo" style="--hi: var(--coral); --lo: var(--ink)"><img src="/_concepts/v4/img/rock.jpg" alt="Lichen on stone, duotone" loading="lazy"></figure>
+        <figure class="shape shape--arch film"><img src="/_concepts/v4/img/arch.jpg" alt="Tiled arch doorway" loading="lazy"></figure>
+        <figure class="shape shape--tall"><img src="/_concepts/v4/img/microscope.jpg" alt="Banknote under a microscope" loading="lazy"></figure>
+        <figure class="shape shape--pill film"><img src="/_concepts/v4/img/flowers.jpg" alt="Yellow wildflowers" loading="lazy"></figure>
+      </div>
+
+      <div class="look-index">
+        <div class="look-intro">
+          <p>Street walls, lichen, a microscope and whatever's parked out front. Eight collections and counting.</p>
+          <a class="btn btn--ink" href="#">Open the gallery <span class="btn-ico"></span></a>
+        </div>
+        <ol class="collections">
+          <li><a href="#" data-img="/_concepts/v4/img/arch.jpg"><span class="c-thumb" style="--pic: url('/_concepts/v4/img/arch.jpg')"></span>Architecture<span class="c-count">19</span><span class="c-arr">→</span></a></li>
+          <li><a href="#" data-img="/_concepts/v4/img/flowers.jpg"><span class="c-thumb" style="--pic: url('/_concepts/v4/img/flowers.jpg')"></span>Nature<span class="c-count">16</span><span class="c-arr">→</span></a></li>
+          <li><a href="#" data-img="/_concepts/v4/img/microscope.jpg"><span class="c-thumb" style="--pic: url('/_concepts/v4/img/microscope.jpg')"></span>Microscope<span class="c-count">13</span><span class="c-arr">→</span></a></li>
+          <li><a href="#" data-img="/_concepts/v4/img/lake.jpg"><span class="c-thumb" style="--pic: url('/_concepts/v4/img/lake.jpg')"></span>Landscape<span class="c-count">8</span><span class="c-arr">→</span></a></li>
+          <li><a href="#" data-img="/_concepts/v4/img/moss.jpg"><span class="c-thumb" style="--pic: url('/_concepts/v4/img/moss.jpg')"></span>Rocks<span class="c-count">8</span><span class="c-arr">→</span></a></li>
+          <li><a href="#" data-img="/_concepts/v4/img/jeep.jpg"><span class="c-thumb" style="--pic: url('/_concepts/v4/img/jeep.jpg')"></span>Traveling<span class="c-count">6</span><span class="c-arr">→</span></a></li>
+          <li><a href="#" data-img="/_concepts/v4/img/door.jpg"><span class="c-thumb" style="--pic: url('/_concepts/v4/img/door.jpg')"></span>Street<span class="c-count">4</span><span class="c-arr">→</span></a></li>
+          <li><a href="#" data-img="/_concepts/v4/img/abstract.jpg"><span class="c-thumb" style="--pic: url('/_concepts/v4/img/abstract.jpg')"></span>Abstract<span class="c-count">2</span><span class="c-arr">→</span></a></li>
+        </ol>
+      </div>
+    </div>
+    <figure class="peek" aria-hidden="true"><img alt=""></figure>
+  </section>
+
+  <!-- ═══════════ Dark close ═══════════ -->
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <ol class="rows">
+        <li><a href="#"><span class="num">01</span>Product design<span class="arr">→</span></a></li>
+        <li><a href="#"><span class="num">04</span>Prototyping<span class="arr">→</span></a></li>
+        <li><a href="#"><span class="num">02</span>Design systems<span class="arr">→</span></a></li>
+        <li><a href="#"><span class="num">05</span>Photography<span class="arr">→</span></a></li>
+        <li><a href="#"><span class="num">03</span>UX research<span class="arr">→</span></a></li>
+        <li><a href="#"><span class="num">06</span>Lab experiments<span class="arr">→</span></a></li>
+      </ol>
+      <div class="dark-foot">
+        <span>shawn castillo · v4 draft</span>
+        <nav><a href="/_concepts/v4/foundations/">Foundations</a><a href="#">Changelog</a><a href="/">View v3 →</a></nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ BOARD NOTES (internal) ═══════════ -->
+  <section class="board-notes">
+    <div class="wrap">
+      <div class="board-divider"><span class="mono-label">Board notes · internal, not part of the site</span></div>
+
+      <div class="card board-link">
+        <div>
+          <h3>The design system now has its own page</h3>
+          <p>Palette, type, layout rules, components and photo treatments, written for visitors. It's linked as Foundations in the nav and footer.</p>
+        </div>
+        <a class="btn btn--ink" href="/_concepts/v4/foundations/">Open Foundations <span class="btn-ico"></span></a>
+      </div>
+
+      <div class="doc-block">
+        <p class="section-label"><span class="dot"></span>Photo prep</p>
+        <h2>What to do to your photos before v4</h2>
+        <p class="sub">The CSS treatments (duotone, knockout, inline pills) need nothing from you. These three need a one-time pass.</p>
+
+        <div class="treat">
+          <div class="treat-demo">
+            <div class="demo-cutout">
+              <span class="swipe swipe--b"></span>
+              <img class="cutout-lift" src="/_concepts/v4/img/jeep-cutout.png" alt="" loading="lazy">
+            </div>
+          </div>
+          <div class="card treat-copy">
+            <span class="mono-label">Cutouts · Preview or Photoshop</span>
+            <h3>Lift the subject</h3>
+            <ul>
+              <li>This jeep was lifted with macOS's built-in subject detection, the same engine as Preview's <b>Tools → Remove Background</b> and Photos' <b>Copy Subject</b>. Either works for most shots.</li>
+              <li>For hair or fine edges, use Photoshop: Select Subject, then Select and Mask (smooth 2, feather 0.5px).</li>
+              <li>Export transparent PNG or WebP at 2000px on the long side.</li>
+              <li>Good picks have one clear subject and clean edges. The rusted truck in Nature lifted well too, though tall grass leaves a fringe.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="treat">
+          <div class="treat-demo">
+            <div class="demo-pair">
+              <figure><div class="shot"><img src="/_concepts/v4/img/jeep.jpg" alt="" loading="lazy"></div><figcaption>Original</figcaption></figure>
+              <figure><div class="shot film"><img src="/_concepts/v4/img/jeep.jpg" alt="" loading="lazy"></div><figcaption>Warm grade preview</figcaption></figure>
+            </div>
+          </div>
+          <div class="card treat-copy">
+            <span class="mono-label">Grade · Lightroom preset</span>
+            <h3>Warm film grade</h3>
+            <ul>
+              <li>Temp +6, Tint +4. Highlights −30, Shadows +20, Whites −10.</li>
+              <li>Tone curve: lift the black point to about 8% for faded blacks.</li>
+              <li>HSL: Blue sat −15. Green hue −15, sat −20 (pulls greens toward Scout). Orange sat +5.</li>
+              <li>Vibrance −8, Grain 20 / size 25. Save as a preset and batch-apply to all 76.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card treat-copy">
+          <span class="mono-label">Export audit</span>
+          <p>The photo folder is 166MB, 27 files are over 2MB, and the gallery loads camera originals. The web-sized copies on this board total 5MB for the same photos. Keep originals in a gitignored <code>_originals/</code> folder, ship only exports, and strip metadata on export (Lightroom: Metadata → Copyright Only). A check found no GPS data in the current set, but new phone shots usually carry it. Sizes per slot are listed on the Foundations page.</p>
+        </div>
+      </div>
+
+      <div class="doc-block">
+        <p class="section-label"><span class="dot"></span>Placeholder kit</p>
+        <h2>Drop-in stand-ins for the v4 build</h2>
+        <p class="sub">Each one names its slot, ratio, treatment and export size, so a final photo is a file swap, not a design decision. Gated case studies should use non-confidential detail crops (a button, a chart corner) so the homepage doesn't show what the gate protects.</p>
+        <div class="kit">
+          <div class="card">
+            <div class="slot"><div class="ph ph--hero"><span class="ph__label">Hero · 2400×1350<br>+ 1200×1500 mobile</span></div></div>
+            <h3>Negative-space hero</h3>
+            <p>Type zone stays clear.</p>
+          </div>
+          <div class="card">
+            <div class="slot">
+              <div class="ph-cutout">
+                <span class="swipe swipe--b"></span>
+                <svg viewBox="0 0 200 230" aria-hidden="true"><path d="M100 6a48 48 0 1 1 0 96a48 48 0 1 1 0-96Z M22 228v-46c0-42 34-72 78-72s78 30 78 72v46Z"/></svg>
+                <span class="ph__label">Cutout · alpha · 2000 long side</span>
+              </div>
+            </div>
+            <h3>Cutout on swipes</h3>
+            <p>Subject over one or two paint swipes.</p>
+          </div>
+          <div class="card">
+            <div class="slot"><div class="ph ph--arch"><span class="ph__label">Arch · 1200×1600</span></div></div>
+            <h3>Arch crop</h3>
+            <p>Subject centered, 15% headroom.</p>
+          </div>
+          <div class="card">
+            <div class="slot"><div class="ph ph--duo"><span class="ph__label">Bento tile · duotone<br>1600×1200</span></div></div>
+            <h3>Duotone tile</h3>
+            <p>Any high-contrast photo.</p>
+          </div>
+          <div class="card">
+            <div class="slot" style="background: var(--aquatic); border-radius: var(--r-md); overflow: hidden; place-items: end end;">
+              <div class="ph ph--ui" style="width: 82%; transform: translate(10%, 12%) rotate(-4deg)"><span class="ph__label">UI crop · 1600×1200</span></div>
+            </div>
+            <h3>UI detail crop</h3>
+            <p>Screenshot bleeding off a palette tile.</p>
+          </div>
+          <div class="card">
+            <div class="slot"><div class="ph ph--shape"><span class="ph__label">Shape crop<br>1000×1000</span></div></div>
+            <h3>Shaped crop</h3>
+            <p>Circle, arch, pill or tall. Scattered around big type.</p>
+          </div>
+          <div class="card">
+            <div class="slot"><span class="ph-knock">Aa.</span></div>
+            <h3>Knockout type</h3>
+            <p>Busy, saturated, 2000w or larger.</p>
+          </div>
+          <div class="card">
+            <div class="slot"><p class="demo-inline" style="font-size: 34px">Rocks are <span class="ph ph--pill"></span> slow art.</p></div>
+            <h3>Inline pill</h3>
+            <p>600×200, texture crops.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      // Hero A/B switch (board only). ?hero=a opens option A.
+      var root = document.documentElement;
+      var buttons = document.querySelectorAll('.board-ctl button');
+      function setHero(value) {
+        root.setAttribute('data-hero', value);
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.hero === value)); });
+      }
+      setHero(new URLSearchParams(location.search).get('hero') === 'a' ? 'a' : 'b');
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () {
+          setHero(b.dataset.hero);
+          history.replaceState(null, '', '?hero=' + b.dataset.hero);
+        });
+      });
+
+      // Collection preview follows the cursor (mouse only)
+      var peek = document.querySelector('.peek');
+      var list = document.querySelector('.collections');
+      if (peek && list && matchMedia('(hover: hover)').matches) {
+        var img = peek.querySelector('img');
+        list.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('mouseenter', function () { img.src = a.dataset.img; peek.classList.add('on'); });
+          a.addEventListener('mouseleave', function () { peek.classList.remove('on'); });
+        });
+        list.addEventListener('mousemove', function (e) {
+          // Float above the cursor so the hovered name stays readable
+          peek.style.transform = 'translate(' + (e.clientX - 115) + 'px,' + (e.clientY - 320) + 'px) rotate(-4deg)';
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

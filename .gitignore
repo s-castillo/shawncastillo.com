@@ -1,3 +1,2 @@
-# Local design explorations — never deployed
-_concepts/
+# _concepts/ is tracked on the v4 branch as its backup. It never deploys: .cpanel.yml copies only SITE_DIRS.
 .DS_Store
