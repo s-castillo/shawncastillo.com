@@ -119,6 +119,7 @@ a { color: inherit; }
   transition: transform .3s var(--ease);
 }
 .btn:hover { transform: translateY(-2px); }
+button.btn { border: 0; cursor: pointer; font-family: inherit; }
 .btn--ink { background: var(--ink); color: var(--moonrise); }
 .btn--ghost { border: 1.5px solid currentColor; }
 .btn--lg { font-size: 17px; padding: 9px 9px 9px 26px; }
@@ -657,7 +658,8 @@ a.tile:hover { transform: translateY(-4px); }
 
 /* ── Case study template ─────────────────────────────────────── */
 /* One scrolling page per study. Set --cs on .cs-hero to the study's tile color from the homepage bento. */
-.crumb { display: flex; align-items: center; gap: 8px; font: 500 12px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--text-soft); }
+/* Small hero text uses graphite so it stays above 4.5:1 on every study color, including scout */
+.crumb { display: flex; align-items: center; gap: 8px; font: 500 12px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--graphite); }
 .crumb a { text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
 
 .cs-hero {
@@ -676,7 +678,7 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-hero h1 { font-size: clamp(52px, 8vw, 124px); font-weight: 800; line-height: .9; letter-spacing: -.05em; }
 .cs-lede { max-width: 32ch; font-size: clamp(19px, 1.7vw, 23px); font-weight: 500; line-height: 1.35; letter-spacing: -.01em; color: #2f312d; }
 .cs-props { display: flex; flex-wrap: wrap; gap: 16px 36px; margin: 4px 0 0; padding-top: 20px; border-top: 1.5px solid rgba(36, 36, 35, .2); }
-.cs-props dt { font: 500 11px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-soft); }
+.cs-props dt { font: 500 11px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--graphite); }
 .cs-props dd { margin: 4px 0 0; font-size: 15px; font-weight: 600; }
 .cs-props .chip { background: var(--ink); color: var(--moonrise); }
 /* Sun + lead screenshot, centered in the right half; the screenshot overlaps the sun's lower half */
@@ -690,7 +692,8 @@ a.tile:hover { transform: translateY(-4px); }
   transform: rotate(-4deg);
   box-shadow: 0 40px 70px -36px rgba(36, 36, 35, .6);
 }
-.cs-breakout img { width: 100%; height: auto; }
+.cs-breakout img, .cs-breakout .ph { width: 100%; height: auto; }
+.cs-breakout .ph { box-shadow: none; border-radius: 0; }
 
 .cs-section { margin-top: clamp(80px, 10vw, 140px); }
 .cs-section > .section-label { margin-bottom: clamp(28px, 3vw, 44px); }
@@ -708,7 +711,7 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-stat p { font-size: 16px; max-width: 30ch; }
 .cs-big { font-size: clamp(46px, 5vw, 72px); font-weight: 800; line-height: .88; letter-spacing: -.05em; }
 .cs-stat--lead { grid-column: span 2; --tile: var(--ink); color: var(--moonrise); }
-.cs-stat--lead .cs-big { font-size: clamp(80px, 10vw, 150px); color: var(--coral); }
+.cs-stat--lead .cs-big { font-size: clamp(64px, 7.4vw, 112px); color: var(--coral); }
 
 /* Design artifacts: overlapping screenshots on a linen band */
 .cs-work { margin-top: clamp(80px, 10vw, 140px); padding: clamp(72px, 9vw, 120px) 0; background: var(--linen); }
@@ -721,6 +724,32 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-shot--a { grid-column: 1 / 9; grid-row: 1; }
 /* Pulled up so it overlaps only the bottom corner of the first shot */
 .cs-shot--b { grid-column: 7 / 13; grid-row: 2; position: relative; z-index: 2; margin-top: -18%; transform: rotate(2deg); }
+
+/* Screen flow: one wide lead screen, then numbered steps in two columns at their natural heights */
+.cs-flow { margin-top: clamp(32px, 4vw, 48px); }
+.cs-flow > .cs-shot { margin-bottom: clamp(24px, 3vw, 40px); }
+.cs-flow-steps { columns: 2; column-gap: clamp(16px, 2vw, 28px); }
+.cs-flow-steps .cs-shot { break-inside: avoid; margin-bottom: clamp(24px, 3vw, 36px); }
+
+/* Gate: protects design artifacts on confidential studies. Markup and behavior come from
+   /assets/js/gate.js (shared with v3, which also adds the email field and code links); this only restyles it. */
+.gate { max-width: 560px; margin: clamp(32px, 4vw, 48px) auto 0; padding: clamp(32px, 5vw, 56px); border-radius: var(--r-lg); background: #fff; text-align: center; }
+.gate-stage-1, .gate-stage-2 { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.gate__icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--coral); color: var(--ink); }
+.gate__title { font-size: clamp(24px, 2.4vw, 32px); font-weight: 750; letter-spacing: -.03em; line-height: 1.05; }
+.gate__body { max-width: 46ch; font-size: 16px; color: #3d3f3b; }
+.gate__email-row, .gate__input-row { display: flex; gap: 8px; width: 100%; max-width: 360px; }
+.gate__email-row { flex-direction: column; }
+.gate__input { flex: 1; min-width: 0; padding: 12px 18px; border: 1.5px solid rgba(36, 36, 35, .25); border-radius: var(--r-pill); background: var(--moonrise); color: var(--ink); font: 500 15px var(--display); }
+.gate__input-row .gate__input { font-family: var(--mono); letter-spacing: .06em; }
+.gate__input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.gate__input.error { border-color: #b3261e; }
+.gate__email-error, .gate__error { display: none; font-size: 13px; color: #b3261e; }
+.gate__email-error.visible, .gate__error.visible { display: block; }
+.gate__code-section { flex-direction: column; align-items: center; gap: 8px; width: 100%; }
+.gate__unlock-btn { flex: none; padding: 12px 22px; border: 0; border-radius: var(--r-pill); background: var(--ink); color: var(--moonrise); font: 600 15px var(--display); cursor: pointer; }
+.gate__already-link, .gate__have-code, .gate__back { padding: 4px; border: 0; background: none; color: var(--text-soft); font: 500 14px var(--display); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.gate__already-link:hover, .gate__have-code:hover, .gate__back:hover { color: var(--ink); }
 
 /* Component options: the properties each component exposes, grouped by its nested parts.
    Tags are static labels; the type icon carries alt text for screen readers. */
@@ -793,6 +822,7 @@ a.tile:hover { transform: translateY(-4px); }
   .cs-shot--a, .cs-shot--b { grid-column: 1 / -1; }
   .cs-shot--b { margin-top: 28px; transform: none; }
   .opt-grid, .opt-card--wide { grid-template-columns: 1fr; }
+  .cs-flow-steps { columns: 1; }
   .cs-steps li { grid-template-columns: 1fr; }
   .cs-next { grid-template-columns: 1fr; }
   .cs-next .t-all { min-height: 120px; }
