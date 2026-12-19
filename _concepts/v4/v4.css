@@ -676,6 +676,8 @@ a.tile:hover { transform: translateY(-4px); }
 }
 .cs-copy { grid-area: 1 / 1; position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; gap: 28px; padding: clamp(28px, 5vw, 64px); }
 .cs-hero h1 { font-size: clamp(52px, 8vw, 124px); font-weight: 800; line-height: .9; letter-spacing: -.05em; }
+/* Titles with a long word (Readiness, Management, Compliance) step down so the word fits the copy column */
+.cs-hero--long h1 { font-size: clamp(44px, 6.2vw, 96px); }
 .cs-lede { max-width: 32ch; font-size: clamp(19px, 1.7vw, 23px); font-weight: 500; line-height: 1.35; letter-spacing: -.01em; color: #2f312d; }
 .cs-props { display: flex; flex-wrap: wrap; gap: 16px 36px; margin: 4px 0 0; padding-top: 20px; border-top: 1.5px solid rgba(36, 36, 35, .2); }
 .cs-props dt { font: 500 11px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--graphite); }
@@ -709,7 +711,9 @@ a.tile:hover { transform: translateY(-4px); }
 /* Impact: bento, one lead stat */
 .cs-bento { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(260px, auto); gap: 12px; }
 .cs-stat p { font-size: 16px; max-width: 30ch; }
-.cs-big { font-size: clamp(46px, 5vw, 72px); font-weight: 800; line-height: .88; letter-spacing: -.05em; }
+/* Small-tile values size to their tile (cqi), so a long single word like "Compliant" still fits */
+.cs-stat { container-type: inline-size; }
+.cs-big { font-size: min(clamp(40px, 5vw, 72px), 22cqi); font-weight: 800; line-height: .88; letter-spacing: -.05em; }
 .cs-stat--lead { grid-column: span 2; --tile: var(--ink); color: var(--moonrise); }
 .cs-stat--lead .cs-big { font-size: clamp(64px, 7.4vw, 112px); color: var(--coral); }
 
@@ -730,6 +734,8 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-flow > .cs-shot { margin-bottom: clamp(24px, 3vw, 40px); }
 .cs-flow-steps { columns: 2; column-gap: clamp(16px, 2vw, 28px); }
 .cs-flow-steps .cs-shot { break-inside: avoid; margin-bottom: clamp(24px, 3vw, 36px); }
+/* Mockups exported with their own transparent drop shadow: no added frame. Set aspect-ratio inline to crop empty space below. */
+.cs-shot--bare img { border-radius: 0; box-shadow: none; object-fit: cover; object-position: top; }
 
 /* Gate: protects design artifacts on confidential studies. Markup and behavior come from
    /assets/js/gate.js (shared with v3, which also adds the email field and code links); this only restyles it. */
