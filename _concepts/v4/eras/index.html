@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Every version · v4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/_concepts/v4/v4.css">
+</head>
+<body>
+
+  <div class="draft">v4 era hub concept · local only, never deployed</div>
+
+  <header class="top">
+    <a class="logo" href="/_concepts/v4/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="/_concepts/v4/#work">Work</a>
+      <a href="/_concepts/v4/lab/">Lab</a>
+      <a href="/_concepts/v4/photography/">Photography</a>
+      <a href="/_concepts/v4/foundations/">Foundations</a>
+      <a href="/_concepts/v4/changelog/">Changelog</a>
+    </nav>
+    <div class="top-right">
+      <!-- Era switch: the hub is shared by every era, so this goes to the generated hub -->
+      <a class="era-chip" href="/eras/"><b>v4</b> view v3 →</a>
+      <a class="btn btn--ink" href="#">Say hi <span class="btn-ico"></span></a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ Intro ═══════════ -->
+    <section class="pg-hero wrap" aria-labelledby="era-title">
+      <p class="section-label"><span class="dot"></span>Eras</p>
+      <h1 class="pg-title cl-title" id="era-title">Every version<br>of this <em>site.</em></h1>
+      <div class="pg-intro">
+        <p class="pg-lede">Each design gets frozen here when the next one ships, so you can walk through how the site and the work have changed.</p>
+        <dl class="pg-stats">
+          <div><dt>Versions</dt><dd>02</dd></div>
+          <div><dt>Frozen</dt><dd>01</dd></div>
+          <div><dt>Now</dt><dd>v4</dd></div>
+        </dl>
+      </div>
+      <!-- The era switch lands here with ?missing=/path when that page doesn't exist in the other version -->
+      <p class="era-notice" id="era-notice" role="status"></p>
+    </section>
+
+    <!-- ═══════════ Before / after: homepages, v3 left, v4 right ═══════════ -->
+    <section class="era-compare wrap" aria-labelledby="compare-label">
+      <h2 class="section-label" id="compare-label"><span class="dot"></span>v3 next to v4</h2>
+      <p class="era-labels"><span class="era-tag era-tag--before">v3 · Design system</span><span class="era-tag era-tag--after">v4 · Warm paper</span></p>
+      <div class="era-frame">
+        <img src="/_concepts/v4/img/eras/v4-home.webp" width="1440" height="900" alt="The v4 homepage: warm paper background, &quot;Making complex work feel simple.&quot; and a red sculpture in an arch">
+        <img class="era-before" src="/_concepts/v4/img/eras/v3-home.webp" width="1440" height="900" alt="The v3 homepage: dark background, &quot;A design system built for one product. Me.&quot; and a panel of design tokens">
+        <input class="era-range" type="range" min="0" max="100" value="50" step="1" aria-label="Compare the v3 and v4 homepages" aria-valuetext="Half v3, half v4">
+        <span class="era-split" aria-hidden="true"><span class="era-knob"></span></span>
+      </div>
+      <p class="era-hint"><span>Drag to compare</span><span>Or use the arrow keys</span></p>
+    </section>
+
+    <!-- ═══════════ Every version, newest first (from eras/eras.json) ═══════════ -->
+    <section class="wrap" aria-label="Versions">
+      <ol class="era-list">
+        <li class="era-row is-current">
+          <span class="era-v">v4</span>
+          <div>
+            <h2>Warm paper</h2>
+            <span class="era-dates">Now</span>
+            <p>Lighter and warmer, with the work up front. Case studies read start to finish, and the system is written down on Foundations.</p>
+          </div>
+          <div class="era-kit">
+            <div class="lab-swatches" aria-hidden="true"><span style="--c: var(--moonrise)"></span><span style="--c: var(--aquatic)"></span><span style="--c: var(--sun)"></span><span style="--c: var(--coral)"></span><span style="--c: var(--ink)"></span></div>
+            <small>Bricolage Grotesque · Instrument Serif · DM Mono</small>
+          </div>
+          <span class="cl-here">You’re here</span>
+        </li>
+        <li class="era-row">
+          <span class="era-v">v3</span>
+          <div>
+            <h2>Design system</h2>
+            <span class="era-dates">Jun 2026 – Oct 2026 · last release v3.2.2</span>
+            <p>The portfolio built as a design system: tokens on show, dark by default, projects filed as components, patterns and lab experiments.</p>
+          </div>
+          <div class="era-kit">
+            <div class="lab-swatches" aria-hidden="true"><span style="--c: #0e1318"></span><span style="--c: #161d24"></span><span style="--c: #7a9bb5"></span><span style="--c: #00e5cc"></span><span style="--c: #e0f0fa"></span></div>
+            <small>Barlow Condensed · Overpass · DM Serif Display</small>
+          </div>
+          <a class="btn btn--ink" href="/eras/v3/">Visit v3 <span class="btn-ico"></span></a>
+        </li>
+      </ol>
+      <p class="era-foot">Designs before these weren’t archived. <a href="/_concepts/v4/changelog/">The Changelog</a> covers the rest of the story.</p>
+    </section>
+
+  </main>
+
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <div class="dark-foot">
+        <span>shawn castillo · v4 draft</span>
+        <nav><a href="/_concepts/v4/">Home</a><a href="/_concepts/v4/foundations/">Foundations</a><a href="/_concepts/v4/changelog/">Changelog</a><a href="/eras/">View v3 →</a></nav>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Before/after: the range input sets where v3 ends and v4 begins
+    (function () {
+      var frame = document.querySelector('.era-frame');
+      var range = frame.querySelector('.era-range');
+      function set(v) {
+        v = Number(v);
+        frame.style.setProperty('--pos', v + '%');
+        range.setAttribute('aria-valuetext', v + '% v3, ' + (100 - v) + '% v4');
+      }
+      range.addEventListener('input', function () { set(range.value); });
+      set(range.value);
+    })();
+
+    // The era switch lands here when the page someone was on doesn't exist in the version they picked
+    (function () {
+      var missing = new URLSearchParams(location.search).get('missing');
+      if (!missing) return;
+      var notice = document.getElementById('era-notice');
+      notice.textContent = 'The page you were on (' + missing + ') isn\u2019t part of that version. Pick a version below.';
+      notice.classList.add('on');
+    })();
+  </script>
+</body>
+</html>
