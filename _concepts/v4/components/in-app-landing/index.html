@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>In-App Landing Page · v4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/_concepts/v4/v4.css">
+</head>
+<body>
+
+  <div class="draft">v4 case study template · local only, never deployed</div>
+
+  <header class="top">
+    <a class="logo" href="/_concepts/v4/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="/_concepts/v4/#work" aria-current="page">Work</a>
+      <a href="/_concepts/v4/#work">Lab</a>
+      <a href="/_concepts/v4/#look">Photography</a>
+      <a href="/_concepts/v4/foundations/">Foundations</a>
+      <a href="#">Changelog</a>
+    </nav>
+    <div class="top-right">
+      <!-- Era switch: same page in v3 -->
+      <a class="era-chip" href="/components/in-app-landing/"><b>v4</b> view v3 →</a>
+      <a class="btn btn--ink" href="#">Say hi <span class="btn-ico"></span></a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ Hero: study color panel, lead image over the sun ═══════════ -->
+    <section class="cs-hero wrap" style="--cs: var(--coral); --cs-sun: var(--sun)">
+      <div class="cs-bg"></div>
+
+      <div class="cs-copy">
+        <nav class="crumb" aria-label="Breadcrumb"><a href="/_concepts/v4/#work">Work</a><span aria-hidden="true">/</span><span>ISN</span></nav>
+        <h1>In-App Landing Page</h1>
+        <p class="cs-lede">Hiring clients land somewhere that actually orients them — so the first thing they see isn't a blank slate, it's a clear starting point for the work they came to do.</p>
+        <dl class="cs-props">
+          <div><dt>Role</dt><dd>Product Designer</dd></div>
+          <div><dt>Company</dt><dd>ISN</dd></div>
+          <div><dt>Stack</dt><dd>Figma · Stakeholder collaboration · User research</dd></div>
+          <div><dt>Status</dt><dd><span class="chip">Shipped</span></dd></div>
+        </dl>
+      </div>
+
+      <!-- Gated study: the hero shows a non-confidential detail crop, never a protected screen -->
+      <div class="cs-art">
+        <span class="cs-sun" aria-hidden="true"></span>
+        <figure class="cs-breakout">
+          <div class="ph ph--ui"><span class="ph__label">Detail crop · non-confidential<br>1600×1200</span></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ═══════════ Brief ═══════════ -->
+    <section class="cs-section wrap" aria-labelledby="brief">
+      <h2 class="section-label" id="brief"><span class="dot"></span>The brief</h2>
+      <div class="cs-problem">
+        <span class="mono-label">Problem</span>
+        <p class="statement">When hiring clients logged in, they arrived at an experience that <b>offered no orientation</b> — no summary of what needed attention, no shortcuts to their most common tasks. Users had to know where to go before they could get anything done, which <b>created friction right at the moment when confidence should be highest.</b></p>
+      </div>
+      <div class="cs-pair">
+        <div class="card">
+          <span class="mono-label">Intervention</span>
+          <p>Designed a personalized welcome landing page that surfaces the most relevant actions and status information immediately on login. The standard search experience was preserved while adding contextual entry points that route users directly into the workflows they arrive to complete.</p>
+        </div>
+        <div class="card">
+          <span class="mono-label">Outcome</span>
+          <p>Users land with a clearer sense of where they are and what needs to happen next. Orientation friction drops, time-to-first-action improves, and the platform starts feeling like a tool that knows how you work — not one you have to navigate before you can use it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Impact ═══════════ -->
+    <section class="cs-section wrap" aria-labelledby="impact">
+      <h2 class="section-label" id="impact"><span class="dot"></span>Impact</h2>
+      <div class="cs-bento">
+        <div class="tile cs-stat cs-stat--lead">
+          <span class="cs-big">Immediate context</span>
+          <p>Users arrive oriented — relevant status and actions on first load</p>
+        </div>
+        <div class="tile cs-stat" style="--tile: var(--coral)">
+          <span class="cs-big">Faster starts</span>
+          <p>Direct entry points reduce time from login to first productive action</p>
+        </div>
+        <div class="tile cs-stat" style="--tile: var(--sun)">
+          <span class="cs-big">Familiar search</span>
+          <p>Standard search preserved — new surface adds to the experience, not over it</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Design artifacts: gated (behavior from /assets/js/gate.js) ═══════════ -->
+    <section class="cs-work" aria-labelledby="design">
+      <div class="wrap">
+        <h2 class="section-label" id="design"><span class="dot"></span>Design artifacts</h2>
+
+        <div class="gate" data-code="IALP2026">
+          <div class="gate-stage-1">
+            <div class="gate__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+            <h3 class="gate__title">Design artifacts are protected</h3>
+            <p class="gate__body">Screenshots and design files for this project are kept confidential out of respect for the client. If you'd like to review them as part of a hiring or collaboration conversation, reach out directly.</p>
+            <button class="gate__cta btn btn--ink" type="button">Request access <span class="btn-ico"></span></button>
+          </div>
+
+          <div class="gate-stage-2" style="display:none">
+            <div class="gate__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </div>
+            <h3 class="gate__title">Access request sent</h3>
+            <p class="gate__body">Check your email — a passcode will be sent once the request is reviewed. Usually within 24 hours.</p>
+            <button class="gate__have-code" type="button">Have a code? Enter it →</button>
+            <div class="gate__code-section" style="display:none">
+              <div class="gate__input-row">
+                <input class="gate__input" type="text" placeholder="Enter passcode" autocomplete="off" aria-label="Passcode">
+                <button class="gate__unlock-btn" type="button">Unlock</button>
+              </div>
+              <div class="gate__error" role="alert">Incorrect code. Try again.</div>
+            </div>
+            <button class="gate__back" type="button">← back</button>
+          </div>
+        </div>
+
+        <div class="gate-content" style="display:none">
+          <div class="cs-flow">
+            <figure class="cs-shot cs-shot--solo">
+              <img src="/assets/images/case-studies/in-app-landing-page/Concept%20-%20HC%20Welcome%20-%20Standard%20Search%20-%20Option%20B.png" width="1921" height="1985" loading="lazy" alt="Hiring client welcome screen — standard search, option B">
+              <figcaption>Hiring client welcome · standard search, option B</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Process ═══════════ -->
+    <section class="cs-section wrap" aria-labelledby="process">
+      <h2 class="section-label" id="process"><span class="dot"></span>Process</h2>
+      <ol class="cs-steps">
+        <li>
+          <span class="cs-num" aria-hidden="true">01</span>
+          <h3>Research</h3>
+          <p>Reviewed session data and support patterns to understand what hiring clients were doing immediately after login — and how long it was taking them to get there. The answer was consistent: too many clicks to reach the work, and no clear signal about what needed attention.</p>
+        </li>
+        <li>
+          <span class="cs-num" aria-hidden="true">02</span>
+          <h3>Define</h3>
+          <p>Defined the landing experience around two jobs: orient the user and surface the path to their next action. Explored multiple concepts before landing on a welcome surface that complemented the existing standard search rather than replacing it.</p>
+        </li>
+        <li>
+          <span class="cs-num" aria-hidden="true">03</span>
+          <h3>The hard call</h3>
+          <p>The temptation was to personalize everything — role-based modules, configurable widgets, full dashboard logic. The harder and better call was to keep it focused. A landing page that tries to do everything ends up orienting no one.</p>
+          <blockquote class="cs-quote cs-quote--long"><p>“Purposeful simplicity over configurable complexity — orientation is a single job”</p></blockquote>
+        </li>
+        <li>
+          <span class="cs-num" aria-hidden="true">04</span>
+          <h3>Ship &amp; Watch</h3>
+          <p>Shipped and tracked engagement with the entry points and search behavior. The goal was not just adoption but reduction in the number of steps users took before reaching their primary task.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ═══════════ Next ═══════════ -->
+    <nav class="cs-next wrap" aria-label="More case studies">
+      <a class="tile tile--dark" href="#" style="--tile: var(--graphite)">
+        <span class="mono-label">Next case study</span>
+        <div class="row">
+          <span class="cs-next-title">Publish Trainings</span>
+          <span class="btn-ico"></span>
+        </div>
+      </a>
+      <a class="tile t-all" href="/_concepts/v4/#work">
+        <span class="mono-label">Work</span>
+        <h3>All 8 case studies</h3>
+      </a>
+    </nav>
+
+  </main>
+
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <div class="dark-foot">
+        <span>shawn castillo · v4 draft</span>
+        <nav><a href="/_concepts/v4/">Home</a><a href="/_concepts/v4/foundations/">Foundations</a><a href="#">Changelog</a><a href="/components/in-app-landing/">View v3 →</a></nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shared with v3: gate behavior (the script's other features skip pages without their markup) -->
+  <script src="/assets/js/gate.js?v=2"></script>
+</body>
+</html>

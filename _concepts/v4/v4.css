@@ -694,7 +694,8 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-props .chip { background: var(--ink); color: var(--moonrise); }
 /* Sun + lead screenshot, centered in the right half; the screenshot overlaps the sun's lower half */
 .cs-art { grid-area: 1 / 2; align-self: center; position: relative; z-index: 2; margin-right: clamp(16px, 3vw, 48px); }
-.cs-sun { display: block; width: 64%; aspect-ratio: 1; margin: 0 6% 0 auto; border-radius: 50%; background: var(--coral); }
+/* Sun color can be set per study with --cs-sun (e.g. a coral hero takes a sun-yellow sun) */
+.cs-sun { display: block; width: 64%; aspect-ratio: 1; margin: 0 6% 0 auto; border-radius: 50%; background: var(--cs-sun, var(--coral)); }
 .cs-breakout {
   position: relative;
   margin: -24% 0 0;
@@ -747,6 +748,8 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-flow-steps .cs-shot { break-inside: avoid; margin-bottom: clamp(24px, 3vw, 36px); }
 /* A small crop (a modal or card) sits narrower than full screens so its text isn't blown up past theirs */
 .cs-shot--crop { width: 70%; margin-inline: auto; }
+/* A single tall screen sits narrower so it stays about as tall as other studies' lead screens */
+.cs-shot--solo { max-width: 880px; margin-inline: auto; }
 /* Mockups exported with their own transparent drop shadow: no added frame. Set aspect-ratio inline to crop empty space below. */
 .cs-shot--bare img { border-radius: 0; box-shadow: none; object-fit: cover; object-position: top; }
 
@@ -835,6 +838,10 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-next .row { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
 .cs-next .btn-ico { width: 56px; height: 56px; background: var(--ink); color: var(--moonrise); }
 .cs-next .t-all h3 { font-size: clamp(22px, 2.2vw, 30px); }
+/* Dark next tile (for a study with a dark hero): light text, coral arrow */
+.cs-next .tile--dark { color: var(--moonrise); }
+.cs-next .tile--dark .mono-label { color: var(--moonrise); }
+.cs-next .tile--dark .btn-ico { background: var(--coral); color: var(--ink); }
 
 @media (max-width: 1000px) {
   .cs-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
