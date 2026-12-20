@@ -705,6 +705,14 @@ a.tile:hover { transform: translateY(-4px); }
   box-shadow: 0 40px 70px -36px rgba(36, 36, 35, .6);
 }
 .cs-breakout img, .cs-breakout .ph { width: 100%; height: auto; }
+/* Dark hero (Publish Trainings): graphite panel, light text, coral accents */
+.cs-hero--dark { color: var(--moonrise); }
+.cs-hero--dark .cs-bg { background: var(--grain), linear-gradient(160deg, var(--graphite) 0%, var(--ink) 80%); }
+.cs-hero--dark .crumb, .cs-hero--dark .cs-props dt { color: #d6d0c6; }
+.cs-hero--dark .cs-lede { color: #efe8de; }
+.cs-hero--dark .cs-props { border-top-color: rgba(252, 243, 234, .25); }
+.cs-hero--dark .cs-props .chip { background: var(--coral); color: var(--ink); }
+.cs-hero--dark .cs-breakout { box-shadow: 0 40px 70px -30px rgba(0, 0, 0, .7); }
 .cs-breakout .ph { box-shadow: none; border-radius: 0; }
 /* Mobile studies: the hero image is a phone screen, narrower and taller */
 .cs-art--phone .cs-breakout { width: 44%; margin: -36% 14% 0 auto; border-radius: 26px; transform: rotate(5deg); }
@@ -727,7 +735,7 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-stat { container-type: inline-size; }
 .cs-big { font-size: min(clamp(40px, 5vw, 72px), 20cqi); font-weight: 800; line-height: .88; letter-spacing: -.05em; }
 .cs-stat--lead { grid-column: span 2; --tile: var(--ink); color: var(--moonrise); }
-.cs-stat--lead .cs-big { font-size: min(clamp(64px, 7.4vw, 112px), 20cqi); color: var(--coral); }
+.cs-stat--lead .cs-big { font-size: min(clamp(64px, 7.4vw, 112px), 18cqi); color: var(--coral); }
 
 /* Design artifacts: overlapping screenshots on a linen band */
 .cs-work { margin-top: clamp(80px, 10vw, 140px); padding: clamp(72px, 9vw, 120px) 0; background: var(--linen); }
@@ -750,6 +758,9 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-shot--crop { width: 70%; margin-inline: auto; }
 /* A single tall screen sits narrower so it stays about as tall as other studies' lead screens */
 .cs-shot--solo { max-width: 880px; margin-inline: auto; }
+/* Two tall screens side by side; the shorter one stays in view while the taller one scrolls past */
+.cs-flow-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); align-items: start; }
+.cs-flow-two .cs-shot--stick { position: sticky; top: 24px; }
 /* Mockups exported with their own transparent drop shadow: no added frame. Set aspect-ratio inline to crop empty space below. */
 .cs-shot--bare img { border-radius: 0; box-shadow: none; object-fit: cover; object-position: top; }
 
@@ -862,6 +873,8 @@ a.tile:hover { transform: translateY(-4px); }
   .cs-shot--b { margin-top: 28px; transform: none; }
   .opt-grid, .opt-card--wide { grid-template-columns: 1fr; }
   .cs-flow-steps { columns: 1; }
+  .cs-flow-two { grid-template-columns: 1fr; gap: 32px; }
+  .cs-flow-two .cs-shot--stick { position: static; }
   .cs-art--phone .cs-breakout { width: 46%; margin-top: -30%; }
   .cs-steps li { grid-template-columns: 1fr; }
   .cs-next { grid-template-columns: 1fr; }
