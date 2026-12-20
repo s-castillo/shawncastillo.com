@@ -946,14 +946,14 @@ a.tile:hover { transform: translateY(-4px); }
 /* Intro + collection index, then an accordion of collections (one open at a time).
    An open collection shows one featured photo with its caption and a thumbnail strip.
    Clicking the featured photo opens the full-screen viewer (<dialog>). */
-.g-hero { padding-top: clamp(40px, 6vw, 80px); }
-.g-title { font-size: clamp(52px, 12vw, 172px); margin-top: clamp(20px, 3vw, 36px); }
-.g-intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: end; margin-top: clamp(28px, 4vw, 48px); }
-.g-lede { max-width: 34ch; font-size: clamp(19px, 1.7vw, 23px); font-weight: 500; line-height: 1.35; letter-spacing: -.01em; color: #2f312d; }
-.g-stats { display: flex; gap: clamp(20px, 3vw, 40px); margin: 0; }
-.g-stats div { display: flex; flex-direction: column-reverse; gap: 8px; }
-.g-stats dd { margin: 0; font-size: clamp(40px, 4.5vw, 64px); font-weight: 800; letter-spacing: -.04em; line-height: .9; }
-.g-stats dt { font: 500 11px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-soft); }
+.pg-hero { padding-top: clamp(40px, 6vw, 80px); }
+.pg-title { font-size: clamp(52px, 12vw, 172px); margin-top: clamp(20px, 3vw, 36px); }
+.pg-intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: end; margin-top: clamp(28px, 4vw, 48px); }
+.pg-lede { max-width: 34ch; font-size: clamp(19px, 1.7vw, 23px); font-weight: 500; line-height: 1.35; letter-spacing: -.01em; color: #2f312d; }
+.pg-stats { display: flex; gap: clamp(20px, 3vw, 40px); margin: 0; }
+.pg-stats div { display: flex; flex-direction: column-reverse; gap: 8px; }
+.pg-stats dd { margin: 0; font-size: clamp(40px, 4.5vw, 64px); font-weight: 800; letter-spacing: -.04em; line-height: .9; }
+.pg-stats dt { font: 500 11px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-soft); }
 .g-index { margin-top: clamp(64px, 8vw, 112px); }
 .g-index .collections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
@@ -1016,7 +1016,7 @@ html:has(.viewer[open]) { overflow: hidden; }
 .viewer-next { right: 12px; }
 
 @media (max-width: 820px) {
-  .g-intro { grid-template-columns: 1fr; }
+  .pg-intro { grid-template-columns: 1fr; }
   .g-index .collections { grid-template-columns: 1fr; }
   .g-head { grid-template-columns: minmax(0, 1fr) auto; }
   .g-quote { grid-column: 1 / -1; grid-row: 2; }
@@ -1037,3 +1037,81 @@ html:has(.viewer[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .g-ch::details-content, .g-toggle, .g-toggle::after, .g-name, .g-quote, .g-thumb, .g-nav button, .viewer button { transition: none; }
 }
+
+/* ── Lab ─────────────────────────────────────────────────────── */
+/* Index: intro (shared .pg-* styles), then one full-width row per experiment.
+   Project pages reuse the case-study hero, brief (.cs-problem/.cs-pair), shots, gate and next tiles. */
+.lab-title { font-size: clamp(44px, 10vw, 140px); font-weight: 800; line-height: .82; letter-spacing: -.055em; text-transform: uppercase; }
+.lab-title span { color: var(--coral); }
+
+.lab-list { list-style: none; margin: clamp(72px, 9vw, 128px) 0 clamp(80px, 10vw, 140px); padding: 0; border-bottom: 1.5px solid var(--ink); }
+.lab-row { display: grid; grid-template-columns: 56px minmax(0, 1fr) minmax(0, .85fr) 56px; gap: clamp(20px, 3vw, 48px); align-items: center; padding: clamp(24px, 3vw, 40px) 0; border-top: 1.5px solid var(--ink); text-decoration: none; }
+.lab-num { align-self: start; padding-top: .9em; font: 500 13px var(--mono); letter-spacing: .04em; color: var(--text-soft); }
+.lab-name { font-size: clamp(34px, 4.4vw, 64px); font-weight: 800; letter-spacing: -.045em; line-height: .95; }
+.lab-desc { max-width: 40ch; margin-top: 14px; font-size: clamp(17px, 1.4vw, 19px); line-height: 1.4; color: #2f312d; }
+.lab-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.lab-tags .chip { background: #fff; }
+.lab-tags .chip--status { background: var(--ink); color: var(--moonrise); }
+.lab-visual { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--r-md); background: var(--grain), var(--v, var(--mint)); background-blend-mode: soft-light, normal; transition: transform .45s var(--ease); }
+.lab-visual img { width: 82%; height: auto; margin-top: 14%; border-radius: 10px 10px 0 0; box-shadow: 0 24px 40px -24px rgba(36, 36, 35, .6); }
+.lab-visual.ph { aspect-ratio: 16 / 10; }
+.lab-row .btn-ico { width: 56px; height: 56px; background: var(--ink); color: var(--moonrise); transition: transform .3s var(--ease), background .25s; }
+.lab-row:hover .lab-visual { transform: rotate(-2deg) scale(1.02); }
+.lab-row:hover .btn-ico { transform: translateX(6px); background: var(--coral); color: var(--ink); }
+.lab-row:focus-visible { outline: 3px solid var(--coral); outline-offset: 6px; border-radius: 4px; }
+.lab-more { display: flex; align-items: center; gap: clamp(20px, 3vw, 48px); padding: clamp(20px, 2.4vw, 28px) 0; border-top: 1.5px solid var(--ink); font: 500 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-soft); }
+.lab-more::before { content: "··"; width: 56px; }
+
+/* Swatch stack: the v4 palette as overlapping chips (index visual + "This site" hero) */
+.lab-swatches { display: flex; align-items: center; }
+.lab-swatches span { width: 22%; aspect-ratio: 1; margin-left: -6%; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px var(--moonrise); }
+.lab-swatches span:first-child { margin-left: 0; }
+.lab-visual .lab-swatches { width: 72%; }
+
+/* "This site" hero card: palette + type specimen on a white card */
+.lab-card { position: relative; margin: -24% 4% 0 0; padding: clamp(18px, 2.4vw, 28px); border-radius: 16px; background: #fff; transform: rotate(-4deg); box-shadow: 0 40px 70px -36px rgba(36, 36, 35, .6); }
+.lab-card .lab-swatches span { width: 18%; }
+.lab-card p { margin-top: 18px; font-size: clamp(44px, 5vw, 72px); font-weight: 800; letter-spacing: -.05em; line-height: .9; }
+.lab-card p em { font-family: var(--serif); font-weight: 400; letter-spacing: -.02em; }
+.lab-card small { display: block; margin-top: 10px; font: 500 11px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-soft); }
+
+/* Project pages */
+.lab-status { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 24px; align-items: baseline; margin-top: clamp(32px, 4vw, 48px); padding-top: 20px; border-top: 1.5px solid rgba(36, 36, 35, .2); }
+.lab-status p { font-size: clamp(17px, 1.4vw, 19px); color: #2f312d; }
+.lab-proto { display: flex; flex-direction: column; align-items: center; gap: 20px; padding: clamp(32px, 5vw, 64px) 24px; border-radius: var(--r-lg); background: #fff; text-align: center; }
+.lab-proto p { color: var(--text-soft); }
+/* The system at a glance ("This site" page) */
+.lab-system { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 12px; }
+.lab-system .card { display: flex; flex-direction: column; gap: 18px; }
+.lab-palette { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; }
+.lab-palette div { display: flex; flex-direction: column; gap: 6px; font: 500 10.5px/1.3 var(--mono); letter-spacing: .04em; color: var(--text-soft); }
+.lab-palette div::before { content: ""; aspect-ratio: 3 / 2; border-radius: 10px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(36, 36, 35, .08); }
+.lab-palette b { font-weight: 500; color: var(--ink); }
+.lab-type { display: grid; gap: 14px; }
+.lab-type div { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 14px; align-items: center; padding-top: 14px; border-top: 1px solid rgba(36, 36, 35, .12); }
+.lab-type div:first-child { padding-top: 0; border-top: 0; }
+.lab-type span:first-child { font-size: 40px; line-height: 1; }
+.lab-type b { display: block; font-size: 15px; }
+.lab-type small { font: 500 11px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--text-soft); }
+.lab-system-foot { display: flex; justify-content: flex-start; margin-top: 20px; }
+
+@media (max-width: 1000px) {
+  .lab-row { grid-template-columns: 40px minmax(0, 1fr) minmax(0, .8fr); }
+  .lab-row .btn-ico { display: none; }
+}
+@media (max-width: 820px) {
+  .lab-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .lab-num { padding-top: 0; }
+  .lab-visual { grid-row: 2; }
+  .lab-more::before { display: none; }
+  .lab-status { grid-template-columns: 1fr; gap: 8px; }
+  .lab-system { grid-template-columns: 1fr; }
+  .lab-card { margin: -20% 8% 0 2%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lab-visual, .lab-row .btn-ico { transition: none; }
+}
+/* One long word as the title (PocketGardener, shawncastillo.com): size the word to fit the copy column at every width.
+   --fit = the word's width ÷ its font size, set on the hero */
+.cs-hero--word .cs-copy { container-type: inline-size; }
+.cs-hero--word h1 { font-size: min(clamp(44px, 8vw, 124px), 100cqi / var(--fit)); }
