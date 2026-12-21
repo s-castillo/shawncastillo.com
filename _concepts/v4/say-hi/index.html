@@ -45,9 +45,9 @@
         </div>
 
         <div class="say-panel">
-          <!-- FORMSPREE_ID: replace with the "Say hi" form's ID from Formspree before launch.
-               Until then the script below refuses to send, so local tests never reach Formspree. -->
-          <form class="say-form" id="say-form" action="https://formspree.io/f/FORMSPREE_ID" method="POST">
+          <!-- Posts to the "Say hi" form in Formspree (xdezwyeg). If the action is ever reset to the
+               FORMSPREE_ID placeholder, the script below refuses to send. -->
+          <form class="say-form" id="say-form" action="https://formspree.io/f/xdezwyeg" method="POST">
             <input type="hidden" name="subject" value="Say hi: {{ reason }} from {{ first_name }} {{ last_name }}">
             <div class="say-trap" aria-hidden="true">
               <label for="say-gotcha">Leave this empty</label>
