@@ -3,123 +3,140 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shawn Castillo — Product and UX Designer. A portfolio built as a design system.">
-  <title>Real Fake Data Generator — shawncastillo.com</title>
-  <script src="/assets/js/theme.js?v=2"></script>
+  <meta name="description" content="Needed a tool that didn’t exist at the right price point. Built it. Learned how to work with AI in the process.">
+  <link rel="canonical" href="https://shawncastillo.com/lab/draft-data/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shawn Castillo">
+  <meta property="og:title" content="Real Fake Data Generator · Shawn Castillo">
+  <meta property="og:description" content="Needed a tool that didn’t exist at the right price point. Built it. Learned how to work with AI in the process.">
+  <meta property="og:url" content="https://shawncastillo.com/lab/draft-data/">
+  <meta property="og:image" content="https://shawncastillo.com/assets/images/v4/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Real Fake Data Generator · Shawn Castillo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=DM+Serif+Display:ital@1&family=Overpass:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=2">
-  <link rel="stylesheet" href="/assets/css/global.css?v=2">
-  <link rel="stylesheet" href="/assets/css/components.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/v4.css?v=1">
+  <script src="/eras/era-switch.js" defer></script>
 </head>
 <body>
 
-  <div class="mode-bar">
-    <span class="mode-bar__label">Dark mode</span>
-    <div class="mode-toggle" role="switch" aria-label="Toggle dark/light mode"></div>
-  </div>
+  <header class="top">
+    <a class="logo" href="/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="/components/">Work</a>
+      <a href="/lab/" aria-current="page">Lab</a>
+      <a href="/photography/">Photography</a>
+      <a href="/foundations/">Foundations</a>
+      <a href="/changelog/">Changelog</a>
+    </nav>
+    <div class="top-right">
+      <!-- Era switch: same page in v3 -->
+      <a class="era-chip" href="/eras/v3/lab/draft-data/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Flab%2Fdraft-data%2F"><b>v4</b> view v3 →</a>
+      <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+    </div>
+  </header>
 
-  <nav class="site-nav">
-    <a href="/" class="nav-logo">shawncastillo.com</a>
-    <ul class="nav-links">
-      <li><a href="/source/">Source</a></li>
-      <li><a href="/components/">Components</a></li>
-      <li><a href="/patterns/">Patterns</a></li>
-      <li><a href="/lab/" class="active">Lab</a></li>
-      <li><a href="/changelog/">Changelog</a></li>
-    </ul>
-    <div class="nav-divider"></div>
-    <a href="/foundations/" class="nav-foundations">Foundations</a>
-    <div class="nav-spacer"></div>
-    <button class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </nav>
-  <div class="nav-drawer">
-    <a href="/source/">Source</a>
-    <a href="/components/">Components</a>
-    <a href="/patterns/">Patterns</a>
-    <a href="/lab/" class="active">Lab</a>
-    <a href="/changelog/">Changelog</a>
-    <a href="/foundations/">Foundations</a>
-  </div>
+  <main>
 
-  <div class="case-hero">
-    <div>
-      <div class="breadcrumb" style="margin-bottom: var(--space-md)"><a href="/lab/">Lab</a> / Draft Data</div>
-      <h1 class="case-study-title" style="margin-bottom: var(--space-md)">Real Fake Data Generator</h1>
-      <div class="case-hero__lede">Needed a tool that didn't exist at the right price point. Built it. Learned how to work with AI in the process.</div>
-      <div class="case-hero__props">
-        <span class="case-hero__prop"><strong>Type</strong> Figma Plugin</span>
-        <span class="pill pill-muted">Proof of concept</span>
+    <!-- ═══════════ Hero ═══════════ -->
+    <section class="cs-hero cs-hero--long wrap" style="--cs: var(--sun)">
+      <div class="cs-bg"></div>
+
+      <div class="cs-copy">
+        <nav class="crumb" aria-label="Breadcrumb"><a href="/lab/">Lab</a><span aria-hidden="true">/</span><span>Real Fake Data Generator</span></nav>
+        <h1>Real Fake Data Generator</h1>
+        <p class="cs-lede">Needed a tool that didn’t exist at the right price point. Built it. Learned how to work with AI in the process.</p>
+        <dl class="cs-props">
+          <div><dt>Type</dt><dd>Figma plugin</dd></div>
+          <div><dt>Stack</dt><dd>Figma Plugin API · AI integration</dd></div>
+          <div><dt>Status</dt><dd><span class="chip">Proof of concept</span></dd></div>
+        </dl>
+      </div>
+
+      <div class="cs-art">
+        <span class="cs-sun" aria-hidden="true"></span>
+        <figure class="cs-breakout">
+          <img src="/assets/images/case-studies/draft-data/rfdg-home.png" width="1630" height="1078" alt="Real Fake Data Generator plugin home screen">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ═══════════ Overview ═══════════ -->
+    <section class="cs-section wrap" aria-labelledby="overview">
+      <h2 class="section-label" id="overview"><span class="dot"></span>Overview</h2>
+      <div class="cs-problem">
+        <span class="mono-label">The problem</span>
+        <p class="statement">Populating Figma tables with realistic fake data is tedious. Free plugins were too basic. Good ones were paywalled. <b>So I built exactly what I needed.</b></p>
+      </div>
+      <div class="cs-pair">
+        <div class="card">
+          <span class="mono-label">What it does</span>
+          <p>A Figma plugin that <b>rapidly populates table components with AI-generated data.</b> Focused on fine-tune filters and settings that existing tools skipped.</p>
+        </div>
+        <div class="card">
+          <span class="mono-label">What I learned</span>
+          <p>Building this showed me that AI can be a powerful tool to get something quickly made and functioning — <b>a practical introduction to integrating AI into my design workflow.</b></p>
+        </div>
+      </div>
+      <div class="lab-status">
+        <span class="mono-label">Status</span>
+        <p>Local plugin — passing proof of concept. Publishing pending final tweaks.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ Design ═══════════ -->
+    <section class="cs-work" aria-labelledby="design">
+      <div class="wrap">
+        <h2 class="section-label" id="design"><span class="dot"></span>Design</h2>
+        <div class="cs-flow">
+          <figure class="cs-shot cs-shot--solo">
+            <img src="/assets/images/case-studies/draft-data/rfdg-home.png" width="1630" height="1078" loading="lazy" alt="Real Fake Data Generator plugin home screen">
+            <figcaption>01 · Plugin home</figcaption>
+          </figure>
+          <div class="cs-flow-two">
+            <figure class="cs-shot">
+            <img src="/assets/images/case-studies/draft-data/rfdg-data-types.png" width="1476" height="2000" loading="lazy" alt="Data type selection, a dropdown with grouped data categories">
+            <figcaption>02 · Data types</figcaption>
+          </figure>
+            <figure class="cs-shot cs-shot--stick">
+            <img src="/assets/images/case-studies/draft-data/rfdg-multi-column.png" width="1622" height="1516" loading="lazy" alt="Multi-column mode, four columns detected and mapped to data types">
+            <figcaption>03 · Multi-column mode</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Next ═══════════ -->
+    <nav class="cs-next wrap" aria-label="More experiments">
+      <a class="tile" href="/lab/pocketgardener/" style="--tile: var(--scout)">
+        <span class="mono-label">Next in Lab</span>
+        <div class="row">
+          <span class="cs-next-title">PocketGardener</span>
+          <span class="btn-ico"></span>
+        </div>
+      </a>
+      <a class="tile t-all" href="/lab/">
+        <span class="mono-label">Lab</span>
+        <h3>All experiments</h3>
+      </a>
+    </nav>
+
+  </main>
+
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <div class="dark-foot">
+        <span>shawn castillo · v4</span>
+        <nav><a href="/">Home</a><a href="/foundations/">Foundations</a><a href="/changelog/">Changelog</a><a href="/eras/v3/lab/draft-data/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Flab%2Fdraft-data%2F">View v3 →</a></nav>
       </div>
     </div>
-    <div class="case-hero__stack">
-      <div class="case-hero__stack-label">Stack</div>
-      <div class="case-hero__stack-items">
-        <div class="case-hero__stack-item">Figma Plugin API</div>
-        <div class="case-hero__stack-item">AI integration</div>
-      </div>
-    </div>
-  </div>
+  </section>
 
-  <div class="tabs">
-    <button class="tab active" data-tab="overview">Overview</button>
-    <button class="tab" data-tab="design">Design</button>
-  </div>
-
-  <div class="tab-panel active" data-panel="overview">
-    <div class="overview-grid">
-      <div class="overview-cell">
-        <div class="overview-cell__label">The problem</div>
-        <div class="overview-cell__body">Populating Figma tables with realistic fake data is tedious. Free plugins were too basic. Good ones were paywalled. <strong style="color:var(--color-text-primary)">So I built exactly what I needed.</strong></div>
-      </div>
-      <div class="overview-cell">
-        <div class="overview-cell__label">What it does</div>
-        <div class="overview-cell__body">A Figma plugin that <strong style="color:var(--color-text-primary)">rapidly populates table components with AI-generated data.</strong> Focused on fine-tune filters and settings that existing tools skipped.</div>
-      </div>
-      <div class="overview-cell">
-        <div class="overview-cell__label">What I learned</div>
-        <div class="overview-cell__body">Building this showed me that AI can be a powerful tool to get something quickly made and functioning — <strong style="color:var(--color-text-primary)">a practical introduction to integrating AI into my design workflow.</strong></div>
-      </div>
-    </div>
-    <div class="impact-bar">
-      <div class="impact-bar__label">Status</div>
-      <div style="padding: var(--space-sm) 0">
-        <span class="process-note">Local plugin — passing proof of concept. Publishing pending final tweaks.</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="tab-panel" data-panel="design">
-    <div class="screenshot-grid">
-      <div class="screenshot-item">
-        <img src="/assets/images/case-studies/draft-data/rfdg-home.png" alt="Real Fake Data Generator — main plugin home screen">
-      </div>
-      <div class="screenshot-item">
-        <img src="/assets/images/case-studies/draft-data/rfdg-data-types.png" alt="Data type selection — dropdown with grouped data categories">
-      </div>
-      <div class="screenshot-item full-width">
-        <img src="/assets/images/case-studies/draft-data/rfdg-multi-column.png" alt="Multi-column mode — four columns detected and mapped to data types">
-      </div>
-    </div>
-  </div>
-
-  <div class="next-bar">
-    <a href="/lab/pocketgardener/" class="next-bar__link">Next in Lab: PocketGardener →</a>
-  </div>
-
-  <footer class="site-footer container">
-    <span class="site-footer__logo">shawncastillo.com</span>
-    <ul class="site-footer__links">
-      <li><a href="/source/">Source</a></li>
-      <li><a href="/components/">Components</a></li>
-      <li><a href="/patterns/">Patterns</a></li>
-      <li><a href="/lab/">Lab</a></li>
-      <li><a href="/changelog/">Changelog</a></li>
-      <li><a href="/foundations/">Foundations</a></li>
-    </ul>
-  </footer>
-
-  <script src="/assets/js/gate.js?v=2"></script>
 </body>
 </html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" preserveAspectRatio="none">
+  <!-- Short, chunky faux brush swipe. Used as a CSS mask, so the fill color comes from the element's background. -->
+  <defs>
+    <filter id="brush" x="-5%" y="-20%" width="110%" height="140%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.01 0.05" numOctaves="3" seed="12" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="30" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.0022 0.2" numOctaves="2" seed="5" result="bristle"/>
+      <feColorMatrix in="bristle" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  8 0 0 0 -2.0" result="streaks"/>
+      <feComposite in="rough" in2="streaks" operator="in"/>
+    </filter>
+  </defs>
+  <path filter="url(#brush)" d="M30 196 C150 130 360 86 580 60 C680 48 740 44 776 50 C792 96 786 150 762 176 C620 190 470 214 330 240 C210 262 110 276 52 272 C16 262 8 222 30 196 Z"/>
+</svg>

@@ -3,469 +3,308 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shawn Castillo — Product and UX Designer. A portfolio built as a design system.">
-  <meta property="og:title" content="Shawn Castillo — Product & UX Designer">
-  <meta property="og:description" content="A design system built for one product. Me.">
+  <meta name="description" content="Shawn Castillo, Product &amp; UX Designer. Making complex work feel simple: case studies, lab experiments and photography.">
+  <link rel="canonical" href="https://shawncastillo.com/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://shawncastillo.com">
-  <title>Shawn Castillo — Product & UX Designer</title>
-  <script src="/assets/js/theme.js?v=2"></script>
+  <meta property="og:site_name" content="Shawn Castillo">
+  <meta property="og:title" content="Shawn Castillo · Product &amp; UX Designer">
+  <meta property="og:description" content="Shawn Castillo, Product &amp; UX Designer. Making complex work feel simple: case studies, lab experiments and photography.">
+  <meta property="og:url" content="https://shawncastillo.com/">
+  <meta property="og:image" content="https://shawncastillo.com/assets/images/v4/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Shawn Castillo · Product &amp; UX Designer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=DM+Serif+Display:ital@1&family=Overpass:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=2">
-  <link rel="stylesheet" href="/assets/css/global.css?v=2">
-  <link rel="stylesheet" href="/assets/css/components.css?v=2">
-  <style>
-    /* Landing-specific */
-    .landing-hero {
-      display: grid;
-      grid-template-columns: 1fr 320px;
-      gap: var(--space-2xl);
-      padding: var(--space-2xl) var(--space-xl);
-      max-width: 1100px;
-      margin: 0 auto;
-      align-items: start;
-    }
-
-    .hero-left {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-lg);
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: var(--color-text-tertiary);
-      border: 0.5px solid var(--color-border);
-      border-radius: var(--radius-full);
-      padding: 4px 12px;
-      width: fit-content;
-    }
-
-    .hero-sub {
-      font-size: 14px;
-      color: var(--color-text-secondary);
-      line-height: 1.75;
-      max-width: 480px;
-    }
-
-    .section-header {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      margin-bottom: var(--space-lg);
-    }
-
-    .section-link {
-      font-size: 12px;
-      color: var(--color-accent);
-      transition: opacity var(--duration-fast) var(--ease-subtle);
-    }
-
-    .section-link:hover { opacity: 0.75; }
-
-    .card-grid-2x2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--space-md);
-    }
-
-    .card-grid-4col {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: var(--space-md);
-    }
-
-    .source-excerpt {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--space-2xl);
-      align-items: center;
-    }
-
-    .source-excerpt__quote {
-      font-family: var(--font-editorial);
-      font-style: italic;
-      font-size: 22px;
-      line-height: 1.4;
-      color: var(--color-text-primary);
-    }
-
-    .source-excerpt__body {
-      font-size: 13px;
-      color: var(--color-text-secondary);
-      line-height: 1.8;
-    }
-
-    .source-excerpt__link {
-      display: inline-block;
-      margin-top: var(--space-lg);
-      font-size: 13px;
-      color: var(--color-accent);
-    }
-
-    .hero-panel-label {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      margin-bottom: var(--space-sm);
-    }
-
-    .hero-panel-label__eyebrow {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--color-accent);
-    }
-
-    .hero-panel-label__desc {
-      font-size: 11px;
-      color: var(--color-text-tertiary);
-      line-height: 1.5;
-    }
-
-    @media (max-width: 767px) {
-      .landing-hero {
-        grid-template-columns: 1fr;
-        padding: var(--space-xl) var(--space-md);
-      }
-
-      .card-grid-2x2 {
-        grid-template-columns: 1fr;
-      }
-
-      .card-grid-4col {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .source-excerpt {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (min-width: 768px) and (max-width: 1023px) {
-      .landing-hero {
-        grid-template-columns: 1fr 280px;
-      }
-
-      .card-grid-4col {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/v4.css?v=1">
+  <script src="/eras/era-switch.js" defer></script>
 </head>
 <body>
 
-  <!-- Mode bar -->
-  <div class="mode-bar">
-    <span class="mode-bar__label">Dark mode</span>
-    <div class="mode-toggle" role="switch" aria-label="Toggle dark/light mode"></div>
-  </div>
+  <header class="top">
+    <a class="logo" href="/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="/components/">Work</a>
+      <a href="/lab/">Lab</a>
+      <a href="/photography/">Photography</a>
+      <a href="/foundations/">Foundations</a>
+      <a href="/changelog/">Changelog</a>
+    </nav>
+    <div class="top-right">
+      <a class="era-chip" href="/eras/v3/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2F"><b>v4</b> view v3 →</a>
+      <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+    </div>
+  </header>
 
-  <!-- Nav -->
-  <nav class="site-nav">
-    <a href="/" class="nav-logo">shawncastillo.com</a>
-    <ul class="nav-links">
-      <li><a href="/source/" >Source</a></li>
-      <li><a href="/components/" >Components</a></li>
-      <li><a href="/patterns/" >Patterns</a></li>
-      <li><a href="/lab/" >Lab</a></li>
-      <li><a href="/changelog/" >Changelog</a></li>
-    </ul>
-    <div class="nav-divider"></div>
-    <a href="/foundations/" class="nav-foundations">Foundations</a>
-    <div class="nav-divider"></div>
-    <button class="nav-token-toggle">tokens</button>
-    <div class="nav-spacer"></div>
-    <button class="nav-hamburger" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
+  <!-- ═══════════ Hero: gradient panel, arch breaking out ═══════════ -->
+  <section class="hero-a wrap">
+    <div class="hero-bg"></div>
 
-  <!-- Mobile drawer -->
-  <div class="nav-drawer">
-    <a href="/source/">Source</a>
-    <a href="/components/">Components</a>
-    <a href="/patterns/">Patterns</a>
-    <a href="/lab/">Lab</a>
-    <a href="/changelog/">Changelog</a>
-    <a href="/foundations/" class="nav-foundations">Foundations</a>
-  </div>
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span>Product &amp; UX Designer</p>
+      <h1>Making complex work feel simple.</h1>
+      <p class="hero-lede">Ten case studies, three lab experiments and 76 photos. This is v4. v3 is one click away.</p>
+      <a class="btn btn--ink btn--lg" href="#work">See the work <span class="btn-ico"></span></a>
+    </div>
 
-  <!-- Hero -->
-  <section class="landing-hero" id="landing-hero">
-    <div class="hero-left">
-      <div class="tok-outline" style="position:relative;display:inline-block">
-        <span class="tok-tag">badge · --font-mono · --color-border</span>
-        <span class="hero-badge">Product &amp; UX Designer</span>
+    <div class="hero-art">
+      <span class="hero-sun"></span>
+      <div class="hero-arch film">
+        <img src="/assets/images/v4/sculpture.jpg" alt="Red spiral sculpture against the sky" style="object-position: center 30%">
       </div>
-
-      <div class="tok-outline" style="position:relative">
-        <span class="tok-tag">h1 · --font-display · 800 · clamp(36px,6vw,64px)</span>
-        <h1 class="display">A design system built for one product. <span class="accent">Me.</span></h1>
-      </div>
-
-      <div class="tok-outline" style="position:relative">
-        <span class="tok-tag">body · --font-body · --color-text-secondary · 14px</span>
-        <p class="hero-sub">Scalable thinking, documented. Browse the components, read the source, see what's in the lab.</p>
+      <div class="glass">
+        <div class="glass-stack">
+          <span style="--pic: url('/assets/images/v4/graffiti.jpg')"></span>
+          <span style="--pic: url('/assets/images/v4/lake.jpg')"></span>
+          <span style="--pic: url('/assets/images/v4/rock.jpg')"></span>
+        </div>
+        <div><b>76 photos</b><small>8 collections, one camera roll</small></div>
       </div>
     </div>
 
-    <div class="tok-outline" style="position:relative">
-      <span class="tok-tag">token-panel · --color-surface-secondary · --radius-lg</span>
-      <div class="hero-panel-label">
-        <span class="hero-panel-label__eyebrow">↳ Foundations sample</span>
-        <span class="hero-panel-label__desc">Color, type, and spacing tokens powering this page</span>
+    <a class="float-card" href="/changelog/">
+      <div class="fc-head"><b>Currently building</b><span class="fc-live">in progress</span></div>
+      <div class="fc-swatches">
+        <span style="--c: var(--coral)"></span>
+        <span style="--c: var(--sun)"></span>
+        <span style="--c: var(--aquatic)"></span>
+        <span style="--c: var(--ink)"></span>
       </div>
-      <div class="token-panel">
-        <div class="token-panel__header">
-          <span class="token-panel__label">Tokens</span>
-        </div>
+      <p class="fc-status">v4 of this site</p>
+      <p class="fc-tags">Bento · Overlap · Big type</p>
+      <span class="fc-foot">Follow along in the Changelog <span class="btn-ico"></span></span>
+    </a>
+  </section>
 
-        <div class="token-row token-row--accent clickable" title="Click to cycle accent color">
-          <div class="token-swatch" id="accent-swatch" style="background: var(--color-accent)"></div>
-          <span class="token-name">--color-accent</span>
-          <span class="token-value" id="accent-value">#00e5cc</span>
+  <!-- ═══════════ Marquee ═══════════ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <!-- Two identical sets: the track slides by half its width, so the loop is seamless -->
+      <span>Product design</span>
+      <svg class="sep sep--burst" viewBox="0 0 24 24"><path d="M12 0l2.4 8.2L21 3.5l-4.6 6.9L24 12l-7.6 1.6L21 20.5l-6.6-4.7L12 24l-2.4-8.2L3 20.5l4.6-6.9L0 12l7.6-1.6L3 3.5l6.6 4.7z"/></svg>
+      <span class="ol">UX/UI design</span>
+      <span class="sep sep--photo" style="--pic: url('/assets/images/v4/moss.jpg')"></span>
+      <span>Design systems</span>
+      <svg class="sep sep--sparkle" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+      <span class="ol">Photography</span>
+      <span class="sep swipe sep--swipe"></span>
+      <span>Wireframing</span>
+      <svg class="sep sep--ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>
+      <span class="ol">Responsive web design</span>
+      <svg class="sep sep--squiggle" viewBox="0 0 36 16"><path d="M2 10c3-7 6-7 8 0s5 7 8 0 5-7 8 0 5 7 8 0"/></svg>
+      <span>Prototyping</span>
+      <svg class="sep sep--arch" viewBox="0 0 20 24"><path d="M0 24V10a10 10 0 0 1 20 0v14z"/></svg>
+      <span class="ol">Figma</span>
+      <svg class="sep sep--burst" viewBox="0 0 24 24"><path d="M12 0l2.4 8.2L21 3.5l-4.6 6.9L24 12l-7.6 1.6L21 20.5l-6.6-4.7L12 24l-2.4-8.2L3 20.5l4.6-6.9L0 12l7.6-1.6L3 3.5l6.6 4.7z"/></svg>
+      <span>Information architecture</span>
+      <span class="sep sep--photo" style="--pic: url('/assets/images/v4/moss.jpg')"></span>
+      <span class="ol">Lab experiments</span>
+      <svg class="sep sep--sparkle" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+      <span>User flows</span>
+      <span class="sep swipe sep--swipe"></span>
+      <span class="ol">Visual design</span>
+      <svg class="sep sep--ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>
+      <span>Accessibility</span>
+      <svg class="sep sep--squiggle" viewBox="0 0 36 16"><path d="M2 10c3-7 6-7 8 0s5 7 8 0 5-7 8 0 5 7 8 0"/></svg>
+      <span class="ol">Adobe Creative Cloud</span>
+      <svg class="sep sep--arch" viewBox="0 0 20 24"><path d="M0 24V10a10 10 0 0 1 20 0v14z"/></svg>
+      <span>UX research</span>
+      <svg class="sep sep--burst" viewBox="0 0 24 24"><path d="M12 0l2.4 8.2L21 3.5l-4.6 6.9L24 12l-7.6 1.6L21 20.5l-6.6-4.7L12 24l-2.4-8.2L3 20.5l4.6-6.9L0 12l7.6-1.6L3 3.5l6.6 4.7z"/></svg>
+      <span class="ol">Landing page design</span>
+      <span class="sep sep--photo" style="--pic: url('/assets/images/v4/moss.jpg')"></span>
+      <span>Usability testing</span>
+      <svg class="sep sep--sparkle" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+      <span class="ol">Graphic design</span>
+      <span class="sep swipe sep--swipe"></span>
+      <span>Digital marketing design</span>
+      <svg class="sep sep--ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>
+      <span class="ol">Shipping</span>
+      <svg class="sep sep--squiggle" viewBox="0 0 36 16"><path d="M2 10c3-7 6-7 8 0s5 7 8 0 5-7 8 0 5 7 8 0"/></svg>
+
+      <span>Product design</span>
+      <svg class="sep sep--burst" viewBox="0 0 24 24"><path d="M12 0l2.4 8.2L21 3.5l-4.6 6.9L24 12l-7.6 1.6L21 20.5l-6.6-4.7L12 24l-2.4-8.2L3 20.5l4.6-6.9L0 12l7.6-1.6L3 3.5l6.6 4.7z"/></svg>
+      <span class="ol">UX/UI design</span>
+      <span class="sep sep--photo" style="--pic: url('/assets/images/v4/moss.jpg')"></span>
+      <span>Design systems</span>
+      <svg class="sep sep--sparkle" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+      <span class="ol">Photography</span>
+      <span class="sep swipe sep--swipe"></span>
+      <span>Wireframing</span>
+      <svg class="sep sep--ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>
+      <span class="ol">Responsive web design</span>
+      <svg class="sep sep--squiggle" viewBox="0 0 36 16"><path d="M2 10c3-7 6-7 8 0s5 7 8 0 5-7 8 0 5 7 8 0"/></svg>
+      <span>Prototyping</span>
+      <svg class="sep sep--arch" viewBox="0 0 20 24"><path d="M0 24V10a10 10 0 0 1 20 0v14z"/></svg>
+      <span class="ol">Figma</span>
+      <svg class="sep sep--burst" viewBox="0 0 24 24"><path d="M12 0l2.4 8.2L21 3.5l-4.6 6.9L24 12l-7.6 1.6L21 20.5l-6.6-4.7L12 24l-2.4-8.2L3 20.5l4.6-6.9L0 12l7.6-1.6L3 3.5l6.6 4.7z"/></svg>
+      <span>Information architecture</span>
+      <span class="sep sep--photo" style="--pic: url('/assets/images/v4/moss.jpg')"></span>
+      <span class="ol">Lab experiments</span>
+      <svg class="sep sep--sparkle" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+      <span>User flows</span>
+      <span class="sep swipe sep--swipe"></span>
+      <span class="ol">Visual design</span>
+      <svg class="sep sep--ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>
+      <span>Accessibility</span>
+      <svg class="sep sep--squiggle" viewBox="0 0 36 16"><path d="M2 10c3-7 6-7 8 0s5 7 8 0 5-7 8 0 5 7 8 0"/></svg>
+      <span class="ol">Adobe Creative Cloud</span>
+      <svg class="sep sep--arch" viewBox="0 0 20 24"><path d="M0 24V10a10 10 0 0 1 20 0v14z"/></svg>
+      <span>UX research</span>
+      <svg class="sep sep--burst" viewBox="0 0 24 24"><path d="M12 0l2.4 8.2L21 3.5l-4.6 6.9L24 12l-7.6 1.6L21 20.5l-6.6-4.7L12 24l-2.4-8.2L3 20.5l4.6-6.9L0 12l7.6-1.6L3 3.5l6.6 4.7z"/></svg>
+      <span class="ol">Landing page design</span>
+      <span class="sep sep--photo" style="--pic: url('/assets/images/v4/moss.jpg')"></span>
+      <span>Usability testing</span>
+      <svg class="sep sep--sparkle" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+      <span class="ol">Graphic design</span>
+      <span class="sep swipe sep--swipe"></span>
+      <span>Digital marketing design</span>
+      <svg class="sep sep--ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>
+      <span class="ol">Shipping</span>
+      <svg class="sep sep--squiggle" viewBox="0 0 36 16"><path d="M2 10c3-7 6-7 8 0s5 7 8 0 5-7 8 0 5 7 8 0"/></svg>
+    </div>
+  </div>
+
+  <!-- ═══════════ Intro ═══════════ -->
+  <section class="intro wrap">
+    <p class="section-label"><span class="dot"></span>Who I am</p>
+    <p class="statement">I'm Shawn, <b>a product &amp; UX designer</b> who turns tangled workflows into <b>simple, shippable products.</b> Lately that means <b>design systems,</b> compliance tools and the occasional <b>Figma plugin.</b></p>
+  </section>
+
+  <!-- ═══════════ Selected work ═══════════ -->
+  <section class="wrap" id="work">
+    <div class="sec-head">
+      <h2 class="h2">Selected work</h2>
+      <a class="btn btn--ghost" href="/components/">All case studies <span class="btn-ico"></span></a>
+    </div>
+
+    <div class="bento">
+      <a class="tile t-ods" href="/components/ods/">
+        <div class="tile-meta">
+          <span class="chip">ISN · Shipped</span>
+          <h3>Odyssey Design System</h3>
+          <p>The team could finally build without rebuilding from scratch.</p>
         </div>
-        <div class="token-row">
-          <div class="token-swatch" style="background: var(--color-surface)"></div>
-          <span class="token-name">--color-surface</span>
-          <span class="token-value">#0e1318</span>
+        <img class="tile-shot" src="/assets/images/v4/work/ods-tile.webp" width="1584" height="1184" alt="">
+      </a>
+
+      <div class="tile t-stat">
+        <span class="big">8</span>
+        <p>case studies, real constraints, shipped at ISN.</p>
+      </div>
+
+      <a class="tile t-era" href="/eras/">
+        <span class="mono-label" style="color: var(--ink)">You're on v4</span>
+        <div class="row">
+          <h3>Wander back to v3</h3>
+          <span class="btn-ico"></span>
         </div>
-        <div class="token-row">
-          <div class="token-swatch" style="background: var(--color-surface-secondary)"></div>
-          <span class="token-name">--color-surface-secondary</span>
-          <span class="token-value">#161d24</span>
+      </a>
+
+      <a class="tile t-photo duo" href="#look">
+        <img src="/assets/images/v4/lake.jpg" alt="Mountain lake under clouds, duotone">
+        <div class="tile-meta">
+          <div class="label"><b>Photography</b><span>76 photos · 8 collections</span></div>
         </div>
-        <div class="token-row">
-          <div class="token-swatch" style="background: var(--color-text-primary)"></div>
-          <span class="token-name">--color-text-primary</span>
-          <span class="token-value">#e0f0fa</span>
+      </a>
+
+      <a class="tile t-mct" href="/components/mct/">
+        <div class="tile-meta">
+          <span class="chip">ISN · Shipped</span>
+          <h3>My Company Training</h3>
+          <p>Contractor admins manage training without leaving the platform.</p>
         </div>
-        <div class="token-row">
-          <div class="token-swatch" style="background: var(--color-text-secondary)"></div>
-          <span class="token-name">--color-text-secondary</span>
-          <span class="token-value">#7a9bb5</span>
+        <img class="tile-shot" src="/assets/images/v4/work/mct-tile.webp" width="1200" height="897" alt="">
+      </a>
+
+      <div class="tile t-lab">
+        <div class="tile-meta">
+          <span class="chip">Lab</span>
+          <h3>Three experiments, more incoming</h3>
         </div>
-        <div class="token-row">
-          <div class="token-swatch" style="background: var(--color-border)"></div>
-          <span class="token-name">--color-border</span>
-          <span class="token-value">#1e2d3d</span>
-        </div>
-        <div class="token-row">
-          <span class="token-name">--font-display</span>
-          <span class="token-value" style="font-family:var(--font-display);font-weight:800;font-size:11px">Barlow Condensed</span>
-        </div>
-        <div class="token-row">
-          <span class="token-name">--font-body</span>
-          <span class="token-value">Overpass</span>
-        </div>
-        <div class="token-row">
-          <span class="token-name">--space-xl</span>
-          <span class="token-value">40px</span>
-        </div>
-        <div class="token-row">
-          <span class="token-name">--radius-lg</span>
-          <span class="token-value">12px</span>
-        </div>
-        <div class="token-row">
-          <span class="token-name">--ease-spring</span>
-          <span class="token-value" style="font-size:9px">cubic-bezier(0.34,1.56,0.64,1)</span>
+        <div class="lab-rows">
+          <a href="/lab/draft-data/">Real Fake Data Generator <span>Figma plugin →</span></a>
+          <a href="/lab/pocketgardener/">PocketGardener <span>Concept →</span></a>
+          <a href="/lab/yn-ds/">shawncastillo.com <span>This site →</span></a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Stat strip -->
-  <div class="stat-strip">
-    <a href="/components/" class="stat-card">
-      <div class="stat-card__label">Components</div>
-      <div class="stat-card__desc">4 case studies, real constraints</div>
-    </a>
-    <a href="/patterns/" class="stat-card">
-      <div class="stat-card__label">Patterns</div>
-      <div class="stat-card__desc">Applied client work</div>
-    </a>
-    <a href="/lab/" class="stat-card">
-      <div class="stat-card__label">Lab</div>
-      <div class="stat-card__desc">3 experiments and counting</div>
-    </a>
-    <a href="/changelog/" class="stat-card">
-      <div class="stat-card__label">Changelog</div>
-      <div class="stat-card__desc">v1.0 → v3.2 — version history</div>
-    </a>
-  </div>
+  <!-- ═══════════ Photography ═══════════ -->
+  <section class="look" id="look">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>Photography</p>
 
-  <!-- Sections -->
-  <div class="sections-wrapper">
-
-    <!-- Components -->
-    <div class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Components</h2>
-          <a href="/components/" class="section-link">View all →</a>
-        </div>
-        <div class="card-grid-2x2">
-          <a href="/components/ods/" class="card">
-            <div class="card-preview preview-ods">
-              <span class="card-preview__abbr">ODS</span>
-              <span class="card-preview__badge pill pill-accent">Shipped</span>
-            </div>
-            <div class="card-body">
-              <div class="card-breadcrumb">Components / ISN</div>
-              <div class="card-title">Odyssey Design System</div>
-              <div class="card-lede">The team could finally build without rebuilding from scratch.</div>
-              <div class="card-footer">
-                <span class="pill pill-accent">Shipped</span>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-          <a href="/components/mct/" class="card">
-            <div class="card-preview preview-mct">
-              <span class="card-preview__abbr">MCT</span>
-              <span class="card-preview__badge pill pill-accent">Shipped</span>
-            </div>
-            <div class="card-body">
-              <div class="card-breadcrumb">Components / ISN</div>
-              <div class="card-title">My Company Training</div>
-              <div class="card-lede">Contractor admins manage training without leaving the platform.</div>
-              <div class="card-footer">
-                <span class="pill pill-accent">Shipped</span>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-          <a href="/components/wrk/" class="card">
-            <div class="card-preview preview-wrk">
-              <span class="card-preview__abbr">WRK</span>
-              <span class="card-preview__badge pill pill-accent">Shipped</span>
-            </div>
-            <div class="card-body">
-              <div class="card-breadcrumb">Components / ISN</div>
-              <div class="card-title">Worker Readiness &amp; Knowledge</div>
-              <div class="card-lede">Workers show up compliant. Nobody gets turned away at the gate.</div>
-              <div class="card-footer">
-                <span class="pill pill-accent">Shipped</span>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-          <a href="/components/billing/" class="card">
-            <div class="card-preview preview-billing">
-              <span class="card-preview__abbr">Bill</span>
-              <span class="card-preview__badge pill pill-accent">Shipped</span>
-            </div>
-            <div class="card-body">
-              <div class="card-breadcrumb">Components / ISN</div>
-              <div class="card-title">Billing Portal Redesign</div>
-              <div class="card-lede">Users could finally pay their invoices from any device.</div>
-              <div class="card-footer">
-                <span class="pill pill-accent">Shipped</span>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
+      <div class="look-stage">
+        <h2 class="knockout" style="--pic: url('/assets/images/v4/graffiti.jpg')">Look<br>closer.</h2>
+        <div class="look-cluster">
+          <figure class="shape shape--arch film"><img src="/assets/images/v4/arch.jpg" alt="Tiled arch doorway" loading="lazy"></figure>
+          <figure class="shape shape--circle duo" style="--hi: var(--coral); --lo: var(--ink)"><img src="/assets/images/v4/rock.jpg" alt="Lichen on stone, duotone" loading="lazy"></figure>
+          <figure class="shape shape--tall"><img src="/assets/images/v4/microscope.jpg" alt="Banknote under a microscope" loading="lazy"></figure>
+          <figure class="shape shape--pill film"><img src="/assets/images/v4/flowers.jpg" alt="Yellow wildflowers" loading="lazy"></figure>
         </div>
       </div>
-    </div>
 
-    <!-- Patterns -->
-    <div class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Patterns</h2>
-          <a href="/patterns/" class="section-link">View all →</a>
+      <div class="look-index">
+        <div class="look-intro">
+          <p>Street walls, lichen, a microscope and whatever's parked out front. Eight collections and counting.</p>
+          <a class="btn btn--ink" href="/photography/">Open the gallery <span class="btn-ico"></span></a>
         </div>
-        <div class="card-grid-2x2">
-          <a href="/patterns/hair-salon/" class="card">
-            <div class="card-preview preview-patterns">
-              <span class="card-preview__abbr">HS</span>
-              <span class="card-preview__badge pill pill-muted">In progress</span>
-            </div>
-            <div class="card-body">
-              <div class="card-breadcrumb">Patterns / Freelance</div>
-              <div class="card-title">Hair Salon Studio Website</div>
-              <div class="card-lede">Mobile-first website for a local salon with no digital footprint.</div>
-              <div class="card-footer">
-                <span class="pill pill-muted">In progress</span>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-          <div class="card-placeholder">more patterns incoming</div>
-        </div>
+        <ol class="collections">
+          <li><a href="/photography/#architecture" data-img="/assets/images/v4/arch.jpg"><span class="c-thumb" style="--pic: url('/assets/images/v4/arch.jpg')"></span>Architecture<span class="c-count">19</span><span class="c-arr">→</span></a></li>
+          <li><a href="/photography/#nature" data-img="/assets/images/v4/flowers.jpg"><span class="c-thumb" style="--pic: url('/assets/images/v4/flowers.jpg')"></span>Nature<span class="c-count">16</span><span class="c-arr">→</span></a></li>
+          <li><a href="/photography/#microscope" data-img="/assets/images/v4/microscope.jpg"><span class="c-thumb" style="--pic: url('/assets/images/v4/microscope.jpg')"></span>Microscope<span class="c-count">13</span><span class="c-arr">→</span></a></li>
+          <li><a href="/photography/#landscape" data-img="/assets/images/v4/lake.jpg"><span class="c-thumb" style="--pic: url('/assets/images/v4/lake.jpg')"></span>Landscape<span class="c-count">8</span><span class="c-arr">→</span></a></li>
+          <li><a href="/photography/#rocks" data-img="/assets/images/v4/moss.jpg"><span class="c-thumb" style="--pic: url('/assets/images/v4/moss.jpg')"></span>Rocks<span class="c-count">8</span><span class="c-arr">→</span></a></li>
+          <li><a href="/photography/#traveling" data-img="/assets/images/v4/jeep.jpg"><span class="c-thumb" style="--pic: url('/assets/images/v4/jeep.jpg')"></span>Traveling<span class="c-count">6</span><span class="c-arr">→</span></a></li>
+          <li><a href="/photography/#street" data-img="/assets/images/v4/door.jpg"><span class="c-thumb" style="--pic: url('/assets/images/v4/door.jpg')"></span>Street<span class="c-count">4</span><span class="c-arr">→</span></a></li>
+          <li><a href="/photography/#abstract" data-img="/assets/images/v4/abstract.jpg"><span class="c-thumb" style="--pic: url('/assets/images/v4/abstract.jpg')"></span>Abstract<span class="c-count">2</span><span class="c-arr">→</span></a></li>
+        </ol>
       </div>
     </div>
+    <figure class="peek" aria-hidden="true"><img alt=""></figure>
+  </section>
 
-    <!-- Lab -->
-    <div class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Lab</h2>
-          <a href="/lab/" class="section-link">View all →</a>
-        </div>
-        <div class="card-grid-4col">
-          <a href="/lab/draft-data/" class="card-lab">
-            <div class="card-lab__tag">Lab / AI Tooling</div>
-            <div class="card-lab__title">Draft Data</div>
-            <div class="card-lab__desc">Needed a tool that didn't exist at the right price point. Built it.</div>
-            <span class="pill pill-muted">Figma Plugin</span>
-          </a>
-          <a href="/lab/pocketgardener/" class="card-lab">
-            <div class="card-lab__tag">Lab / Concept</div>
-            <div class="card-lab__title">PocketGardener</div>
-            <div class="card-lab__desc">AI-driven discovery to rapidly explore features and interaction patterns.</div>
-            <span class="pill pill-muted">Passion Project</span>
-          </a>
-          <a href="/lab/yn-ds/" class="card-lab">
-            <div class="card-lab__tag">Lab / Meta</div>
-            <div class="card-lab__title">shawncastillo.com</div>
-            <div class="card-lab__desc">This site. A design system built for one product — me.</div>
-            <span class="pill pill-accent">Live</span>
-          </a>
-          <div class="card-placeholder">more experiments incoming</div>
-        </div>
+  <!-- ═══════════ Dark close ═══════════ -->
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <ol class="rows">
+        <li><a href="/components/"><span class="num">01</span>Product design<span class="arr">→</span></a></li>
+        <li><span class="row-text"><span class="num">04</span>Prototyping</span></li>
+        <li><a href="/foundations/"><span class="num">02</span>Design systems<span class="arr">→</span></a></li>
+        <li><a href="/photography/"><span class="num">05</span>Photography<span class="arr">→</span></a></li>
+        <li><span class="row-text"><span class="num">03</span>UX research</span></li>
+        <li><a href="/lab/"><span class="num">06</span>Lab experiments<span class="arr">→</span></a></li>
+      </ol>
+      <div class="dark-foot">
+        <span>shawn castillo · v4</span>
+        <nav><a href="/foundations/">Foundations</a><a href="/changelog/">Changelog</a><a href="/eras/v3/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2F">View v3 →</a></nav>
       </div>
     </div>
+  </section>
 
-    <!-- Source excerpt -->
-    <div class="section">
-      <div class="container">
-        <div class="source-excerpt">
-          <div class="source-excerpt__quote">"Good design should always be simple. Even if that takes longer."</div>
-          <div>
-            <p class="source-excerpt__body">A Product and UX Designer who aims to make products that are simple to use and look great. Modern and timeless by intention — not by accident.</p>
-            <a href="/source/" class="source-excerpt__link">Read the source →</a>
-          </div>
-        </div>
-      </div>
-    </div>
 
-  </div>
-
-  <!-- Footer -->
-  <footer class="site-footer container">
-    <span class="site-footer__logo">shawncastillo.com</span>
-    <ul class="site-footer__links">
-      <li><a href="/source/">Source</a></li>
-      <li><a href="/components/">Components</a></li>
-      <li><a href="/patterns/">Patterns</a></li>
-      <li><a href="/lab/">Lab</a></li>
-      <li><a href="/changelog/">Changelog</a></li>
-      <li><a href="/foundations/">Foundations</a></li>
-    </ul>
-  </footer>
-
-  <script src="/assets/js/gate.js?v=2"></script>
-  <script src="/assets/js/token-toggle.js?v=2"></script>
+  <script>
+    (function () {
+      // Collection preview follows the cursor (mouse only)
+      var peek = document.querySelector('.peek');
+      var list = document.querySelector('.collections');
+      if (peek && list && matchMedia('(hover: hover)').matches) {
+        var img = peek.querySelector('img');
+        list.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('mouseenter', function () { img.src = a.dataset.img; peek.classList.add('on'); });
+          a.addEventListener('mouseleave', function () { peek.classList.remove('on'); });
+        });
+        list.addEventListener('mousemove', function (e) {
+          // Float above the cursor so the hovered name stays readable
+          peek.style.transform = 'translate(' + (e.clientX - 115) + 'px,' + (e.clientY - 320) + 'px) rotate(-4deg)';
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

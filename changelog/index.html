@@ -3,190 +3,171 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shawn Castillo — Product and UX Designer. A portfolio built as a design system.">
-  <title>Changelog — shawncastillo.com</title>
-  <script src="/assets/js/theme.js?v=2"></script>
+  <meta name="description" content="Different work. Same standard. Newest first, and this site’s own versions are in here too.">
+  <link rel="canonical" href="https://shawncastillo.com/changelog/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shawn Castillo">
+  <meta property="og:title" content="Changelog · Shawn Castillo">
+  <meta property="og:description" content="Different work. Same standard. Newest first, and this site’s own versions are in here too.">
+  <meta property="og:url" content="https://shawncastillo.com/changelog/">
+  <meta property="og:image" content="https://shawncastillo.com/assets/images/v4/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Changelog · Shawn Castillo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=DM+Serif+Display:ital@1&family=Overpass:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=2">
-  <link rel="stylesheet" href="/assets/css/global.css?v=2">
-  <link rel="stylesheet" href="/assets/css/components.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/v4.css?v=1">
+  <script src="/eras/era-switch.js" defer></script>
 </head>
 <body>
 
-  <div class="mode-bar">
-    <span class="mode-bar__label">Dark mode</span>
-    <div class="mode-toggle" role="switch" aria-label="Toggle dark/light mode"></div>
-  </div>
+  <header class="top">
+    <a class="logo" href="/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="/components/">Work</a>
+      <a href="/lab/">Lab</a>
+      <a href="/photography/">Photography</a>
+      <a href="/foundations/">Foundations</a>
+      <a href="/changelog/" aria-current="page">Changelog</a>
+    </nav>
+    <div class="top-right">
+      <!-- Era switch: same page in v3 -->
+      <a class="era-chip" href="/eras/v3/changelog/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Fchangelog%2F"><b>v4</b> view v3 →</a>
+      <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+    </div>
+  </header>
 
-  <nav class="site-nav">
-    <a href="/" class="nav-logo">shawncastillo.com</a>
-    <ul class="nav-links">
-      <li><a href="/source/">Source</a></li>
-      <li><a href="/components/">Components</a></li>
-      <li><a href="/patterns/">Patterns</a></li>
-      <li><a href="/lab/">Lab</a></li>
-      <li><a href="/changelog/" class="active">Changelog</a></li>
-    </ul>
-    <div class="nav-divider"></div>
-    <a href="/foundations/" class="nav-foundations">Foundations</a>
-    <div class="nav-spacer"></div>
-    <button class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </nav>
-  <div class="nav-drawer">
-    <a href="/source/">Source</a>
-    <a href="/components/">Components</a>
-    <a href="/patterns/">Patterns</a>
-    <a href="/lab/">Lab</a>
-    <a href="/changelog/" class="active">Changelog</a>
-    <a href="/foundations/">Foundations</a>
-  </div>
+  <main>
 
-  <div class="page-hero">
-    <h1 class="display" style="font-size: clamp(36px,5vw,52px); margin-bottom: var(--space-md)">Version history of a designer.</h1>
-    <p class="editorial" style="font-size: 20px; color: var(--color-text-secondary)">"Different work. Same standard."</p>
-  </div>
-
-  <div class="container" style="padding-bottom: var(--space-3xl)">
-
-    <!-- v3.2.2 -->
-    <div class="changelog-block">
-      <div class="changelog-meta">
-        <div class="changelog-version">v3.2.2</div>
-        <div class="changelog-company">June 2026</div>
+    <!-- ═══════════ Intro ═══════════ -->
+    <section class="pg-hero wrap" aria-labelledby="cl-title">
+      <p class="section-label"><span class="dot"></span>Changelog</p>
+      <h1 class="pg-title cl-title" id="cl-title">Version history<br>of a <em>designer.</em></h1>
+      <div class="pg-intro">
+        <p class="pg-lede">Different work. Same standard. Newest first, and this site’s own versions are in here too.</p>
+        <dl class="pg-stats">
+          <div><dt>Versions</dt><dd>06</dd></div>
+          <div><dt>Site eras</dt><dd>02</dd></div>
+          <div><dt>Now</dt><dd>v4.0</dd></div>
+        </dl>
       </div>
-      <div class="changelog-content">
-        <div class="changelog-content__headline">More components. A gallery that actually works.</div>
-        <div class="changelog-content__body">Three more ISN case studies landed — Training Compliance Report, In-App Landing Page, and Publish Trainings — each with gated design artifacts, full overview and process tabs, and wired into the components index. The photography gallery got a real fix: masonry layout using CSS columns so photos display at their natural proportions, a lightbox for clicking into any image with keyboard navigation, and editorial callout cards that now actually show up. Components index updated to surface all eight projects.</div>
-        <div class="changelog-entries">
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Training Compliance Report — new case study</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>In-App Landing Page — new case study</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Publish Trainings — new case study</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Components index — all 8 projects listed</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Photography gallery — CSS columns masonry</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Photography gallery — lightbox with keyboard nav</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Photography gallery — editorial callout cards visible</div>
-        </div>
+    </section>
+
+    <!-- ═══════════ The rail: one entry per version, newest first ═══════════ -->
+    <section class="wrap" aria-label="Versions">
+      <ol class="cl-rail" reversed>
+        <li class="cl-entry is-current" id="v4-0">
+          <div class="cl-when">
+            <span class="cl-v">v4.0</span>
+            <span class="cl-meta">Launched January 2027</span>
+            <span class="cl-here">You’re here</span>
+          </div>
+          <div class="cl-body">
+            <h2 class="cl-head">Same standard. New coat of paint.</h2>
+            <p class="cl-text">v3 turned this site into a design system and put the tokens front and center. It was fun to build, but the system ended up louder than the work. v4 turns that around. It’s lighter and warmer, the case studies read start to finish, and the system still runs underneath. It just lives on Foundations now instead of on every page.</p>
+            <span class="mono-label cl-sub">Shipped in this version</span>
+            <ul class="cl-shipped"><li>New look: warm paper, one coral, big type</li><li>All 8 ISN case studies rewritten as full stories</li><li>Photography: 76 photos in 8 collections</li><li>Lab: three experiments, each with its own page</li><li>Foundations: the whole system in one place</li><li>Past versions of the site kept, frozen, one click away</li><li>Client work: Pink Moon Hair and San Antonio Caregivers</li><li>A Work page, and a Say hi form for getting in touch</li></ul>
+          </div>
+        </li>
+        <li class="cl-entry" id="v3-2">
+          <div class="cl-when">
+            <span class="cl-v">v3.2</span>
+            <span class="cl-meta">2026 · Design-system site</span>
+          </div>
+          <div class="cl-body">
+            <h2 class="cl-head">Building outside the brief.</h2>
+            <p class="cl-text">This version is about what happens when the workday ends. Lab projects, freelance threads, and a portfolio that doubles as a design system. The day job keeps the craft sharp — the side work keeps the curiosity alive. Every project here exists because something needed to be figured out, built, or explored on its own terms.</p>
+            <span class="mono-label cl-sub">Work from this chapter</span>
+            <ul class="cl-items"><li><a href="/lab/yn-ds/">shawncastillo.com</a></li><li><a href="/lab/draft-data/">Real Fake Data Generator</a></li><li><a href="/lab/pocketgardener/">PocketGardener</a></li><li><span>Hair Salon Studio website</span></li></ul>
+            <div class="cl-era">
+              <img src="/assets/images/v4/eras/v3-home.webp" width="1440" height="900" loading="lazy" alt="The v3 homepage: dark background, &quot;A design system built for one product. Me.&quot; and a panel of design tokens">
+              <div>
+                <span class="mono-label">The site at the time</span>
+                <h3>Design system</h3>
+                <p>Tokens on show, dark by default, projects filed as components. Frozen the way it was in January 2027.</p>
+                <div class="cl-era-links"><a class="btn" href="/eras/v3/">Visit v3 <span class="btn-ico"></span></a><a href="/eras/">Compare with v4</a></div>
+              </div>
+            </div>
+            <details class="cl-notes">
+              <summary><span><b>Site release notes</b><small>v3.2.2, v3.2.1</small></span></summary>
+              <article class="cl-rel">
+                <span class="mono-label">v3.2.2 · June 2026</span>
+                <h3>More components. A gallery that actually works.</h3>
+                <p>Three more ISN case studies landed — Training Compliance Report, In-App Landing Page, and Publish Trainings — each with gated design artifacts, full overview and process tabs, and wired into the components index. The photography gallery got a real fix: masonry layout using CSS columns so photos display at their natural proportions, a lightbox for clicking into any image with keyboard navigation, and editorial callout cards that now actually show up. Components index updated to surface all eight projects.</p>
+                <ul class="cl-shipped"><li>Training Compliance Report — new case study</li><li>In-App Landing Page — new case study</li><li>Publish Trainings — new case study</li><li>Components index — all 8 projects listed</li><li>Photography gallery — CSS columns masonry</li><li>Photography gallery — lightbox with keyboard nav</li><li>Photography gallery — editorial callout cards visible</li></ul>
+              </article>
+              <article class="cl-rel">
+                <span class="mono-label">v3.2.1 · June 2026</span>
+                <h3>The whole system, built from scratch.</h3>
+                <p>First full build of shawncastillo.com as a design system. Token layer, global styles, and component library established from the ground up. Every page built: landing, source, changelog, foundations, photography, patterns, lab, and all four core ISN case studies. The Contractor License case study also landed in this session. Gate system, dark/light mode, token toggle, accent cycler, and mobile nav all shipped and working.</p>
+                <ul class="cl-shipped"><li>Token system — color, type, spacing, radius, motion</li><li>Landing page — hero, token panel, stat strip, section cards</li><li>Source, Changelog, Foundations pages</li><li>ODS, MCT, WRK, Billing — four ISN case studies</li><li>Contractor License Management — case study</li><li>Patterns index + Hair Salon Studio page</li><li>Lab index + Draft Data + PocketGardener + YN.ds</li><li>Photography gallery with filter and shuffle</li><li>Gate system, dark mode, token toggle, accent cycler</li></ul>
+              </article>
+            </details>
+          </div>
+        </li>
+        <li class="cl-entry" id="v3-0">
+          <div class="cl-when">
+            <span class="cl-v">v3.0</span>
+            <span class="cl-meta">ISN, 2022–2025</span>
+          </div>
+          <div class="cl-body">
+            <h2 class="cl-head">Complex problems. Real scale. A seat at the table.</h2>
+            <p class="cl-text">The problems here were genuinely hard — contractor management, workforce compliance, training systems used by thousands of users across industries. The product had real complexity and the design team was finally being treated as a strategic partner rather than a production resource.</p>
+            <span class="mono-label cl-sub">Work from this chapter</span>
+            <ul class="cl-items"><li><a href="/components/ods/">Odyssey Design System</a></li><li><a href="/components/mct/">My Company Training</a></li><li><a href="/components/wrk/">Worker Readiness & Knowledge</a></li><li><a href="/components/billing/">Billing Portal Redesign</a></li><li><a href="/components/contractor-license/">Contractor License Management</a></li><li><a href="/components/training-compliance/">Training Compliance Report</a></li><li><a href="/components/in-app-landing/">In-App Landing Page</a></li><li><a href="/components/publish-trainings/">Publish Trainings</a></li></ul>
+          </div>
+        </li>
+        <li class="cl-entry" id="v2-0">
+          <div class="cl-when">
+            <span class="cl-v">v2.0</span>
+            <span class="cl-meta">Earth Class Mail</span>
+          </div>
+          <div class="cl-body">
+            <h2 class="cl-head">The transition from graphic designer to product designer.</h2>
+            <p class="cl-text">Earth Class Mail was a digital mailbox service — physical mail received, scanned, and delivered digitally anywhere in the world. It was the first role where the work stopped being about how things looked and started being about how they worked. Product thinking took root here.</p>
+            <span class="mono-label cl-sub">Work from this chapter</span>
+            <ul class="cl-items"><li><span>Customer Signup & Payment Flow</span></li><li><span>Dark Mode for iOS</span></li><li><span>2021 Earth Day Campaign</span></li></ul>
+            <blockquote class="cl-quote">“The work showed me that design isn’t always about perfecting the design — it’s about making something usable that still looks as good as it can.”</blockquote>
+          </div>
+        </li>
+        <li class="cl-entry" id="v1-5">
+          <div class="cl-when">
+            <span class="cl-v">v1.5</span>
+            <span class="cl-meta">ISSA</span>
+          </div>
+          <div class="cl-body">
+            <h2 class="cl-head">A brief sidestep that sharpened the direction.</h2>
+            <p class="cl-text">A six-month graphic design and digital marketing role at ISSA — a fitness certification company. Purely visual work, and good for the range. But it made one thing unmistakably clear: product design was the path. Sometimes the clearest signal of where you’re going is a role that reminds you where you don’t want to stay.</p>
+          </div>
+        </li>
+        <li class="cl-entry" id="v1-0">
+          <div class="cl-when">
+            <span class="cl-v">v1.0</span>
+            <span class="cl-meta">Early career</span>
+          </div>
+          <div class="cl-body">
+            <h2 class="cl-head">Where the foundation was poured.</h2>
+            <p class="cl-text">Small teams, tight timelines, and a little bit of everything. Early in-house design work taught the lesson that no design education quite prepares you for — that perfection and usability aren’t always the same goal, and knowing the difference is what separates a designer from someone who makes things look good. The work needs to work.</p>
+            <blockquote class="cl-quote">“Good design isn’t the most perfect design. It’s the most usable one that still looks the part.”</blockquote>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+  </main>
+
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <div class="dark-foot">
+        <span>shawn castillo · v4</span>
+        <nav><a href="/">Home</a><a href="/foundations/">Foundations</a><a href="/changelog/">Changelog</a><a href="/eras/v3/changelog/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Fchangelog%2F">View v3 →</a></nav>
       </div>
     </div>
+  </section>
 
-    <!-- v3.2.1 -->
-    <div class="changelog-block">
-      <div class="changelog-meta">
-        <div class="changelog-version">v3.2.1</div>
-        <div class="changelog-company">June 2026</div>
-      </div>
-      <div class="changelog-content">
-        <div class="changelog-content__headline">The whole system, built from scratch.</div>
-        <div class="changelog-content__body">First full build of shawncastillo.com as a design system. Token layer, global styles, and component library established from the ground up. Every page built: landing, source, changelog, foundations, photography, patterns, lab, and all four core ISN case studies. The Contractor License case study also landed in this session. Gate system, dark/light mode, token toggle, accent cycler, and mobile nav all shipped and working.</div>
-        <div class="changelog-entries">
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Token system — color, type, spacing, radius, motion</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Landing page — hero, token panel, stat strip, section cards</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Source, Changelog, Foundations pages</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>ODS, MCT, WRK, Billing — four ISN case studies</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Contractor License Management — case study</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Patterns index + Hair Salon Studio page</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Lab index + Draft Data + PocketGardener + YN.ds</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Photography gallery with filter and shuffle</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Gate system, dark mode, token toggle, accent cycler</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- v3.2 -->
-    <div class="changelog-block">
-      <div class="changelog-meta">
-        <div class="changelog-version">v3.2</div>
-        <div class="changelog-company">Current</div>
-      </div>
-      <div class="changelog-content">
-        <div class="changelog-content__headline">Building outside the brief.</div>
-        <div class="changelog-content__body">This version is about what happens when the workday ends. Lab projects, freelance threads, and a portfolio that doubles as a design system. The day job keeps the craft sharp — the side work keeps the curiosity alive. Every project here exists because something needed to be figured out, built, or explored on its own terms.</div>
-        <div class="changelog-entries">
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>YN.ds — this site</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Draft Data</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>PocketGardener</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot muted"></div>Hair Salon Studio Website</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- v3.0 -->
-    <div class="changelog-block">
-      <div class="changelog-meta">
-        <div class="changelog-version">v3.0</div>
-        <div class="changelog-company">ISN, 2019–present</div>
-      </div>
-      <div class="changelog-content">
-        <div class="changelog-content__headline">Complex problems. Real scale. A seat at the table.</div>
-        <div class="changelog-content__body">The problems here were genuinely hard — contractor management, workforce compliance, training systems used by thousands of users across industries. The product had real complexity and the design team was finally being treated as a <strong>strategic partner</strong> rather than a production resource.</div>
-        <div class="changelog-entries">
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Odyssey Design System</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>My Company Training</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Worker Readiness &amp; Knowledge</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Billing Portal Redesign</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- v2.0 -->
-    <div class="changelog-block">
-      <div class="changelog-meta">
-        <div class="changelog-version">v2.0</div>
-        <div class="changelog-company">Earth Class Mail</div>
-      </div>
-      <div class="changelog-content">
-        <div class="changelog-content__headline">The transition from graphic designer to product designer.</div>
-        <div class="changelog-content__body">Earth Class Mail was a digital mailbox service — physical mail received, scanned, and delivered digitally anywhere in the world. It was the first role where the work stopped being about how things looked and started being about <strong>how they worked.</strong> Product thinking took root here.</div>
-        <div class="changelog-entries">
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Customer Signup &amp; Payment Flow</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot accent"></div>Dark Mode for iOS</div>
-          <div class="changelog-entry"><div class="changelog-entry__dot muted"></div>2021 Earth Day Campaign</div>
-        </div>
-        <div class="changelog-quote">"The work showed me that design isn't always about perfecting the design — it's about making something usable that still looks as good as it can."</div>
-      </div>
-    </div>
-
-    <!-- v1.5 -->
-    <div class="changelog-block">
-      <div class="changelog-meta">
-        <div class="changelog-version">v1.5</div>
-        <div class="changelog-company">ISSA</div>
-      </div>
-      <div class="changelog-content">
-        <div class="changelog-content__headline">A brief sidestep that sharpened the direction.</div>
-        <div class="changelog-content__body">A six-month graphic design and digital marketing role at ISSA — a fitness certification company. Purely visual work, and good for the range. But it made one thing unmistakably clear: <strong>product design was the path.</strong> Sometimes the clearest signal of where you're going is a role that reminds you where you don't want to stay.</div>
-      </div>
-    </div>
-
-    <!-- v1.0 -->
-    <div class="changelog-block">
-      <div class="changelog-meta">
-        <div class="changelog-version">v1.0</div>
-        <div class="changelog-company">Early career</div>
-      </div>
-      <div class="changelog-content">
-        <div class="changelog-content__headline">Where the foundation was poured.</div>
-        <div class="changelog-content__body">Small teams, tight timelines, and a little bit of everything. Early in-house design work taught the lesson that no design education quite prepares you for — that perfection and usability aren't always the same goal, and knowing the difference is what separates a designer from someone who makes things look good. <strong>The work needs to work.</strong></div>
-        <div class="changelog-quote">"Good design isn't the most perfect design. It's the most usable one that still looks the part."</div>
-      </div>
-    </div>
-
-  </div>
-
-  <footer class="site-footer container">
-    <span class="site-footer__logo">shawncastillo.com</span>
-    <ul class="site-footer__links">
-      <li><a href="/source/">Source</a></li>
-      <li><a href="/components/">Components</a></li>
-      <li><a href="/patterns/">Patterns</a></li>
-      <li><a href="/lab/">Lab</a></li>
-      <li><a href="/changelog/">Changelog</a></li>
-      <li><a href="/foundations/">Foundations</a></li>
-    </ul>
-  </footer>
-
-  <script src="/assets/js/gate.js?v=2"></script>
 </body>
 </html>

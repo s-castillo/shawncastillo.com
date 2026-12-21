@@ -3,465 +3,511 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shawn Castillo — Product and UX Designer. A portfolio built as a design system.">
-  <title>Outside the Brief — shawncastillo.com</title>
-  <script src="/assets/js/theme.js?v=2"></script>
+  <meta name="description" content="Not client work. Not deliverables. Just curiosity — shot on a dedicated camera across eight collections and counting.">
+  <link rel="canonical" href="https://shawncastillo.com/photography/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shawn Castillo">
+  <meta property="og:title" content="Photography · Shawn Castillo">
+  <meta property="og:description" content="Not client work. Not deliverables. Just curiosity — shot on a dedicated camera across eight collections and counting.">
+  <meta property="og:url" content="https://shawncastillo.com/photography/">
+  <meta property="og:image" content="https://shawncastillo.com/assets/images/v4/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Photography · Shawn Castillo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=DM+Serif+Display:ital@1&family=Overpass:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=2">
-  <link rel="stylesheet" href="/assets/css/global.css?v=2">
-  <link rel="stylesheet" href="/assets/css/components.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/v4.css?v=1">
+  <script src="/eras/era-switch.js" defer></script>
 </head>
 <body>
 
-  <div class="mode-bar">
-    <span class="mode-bar__label">Dark mode</span>
-    <div class="mode-toggle" role="switch" aria-label="Toggle dark/light mode"></div>
-  </div>
+  <header class="top">
+    <a class="logo" href="/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="/components/">Work</a>
+      <a href="/lab/">Lab</a>
+      <a href="/photography/" aria-current="page">Photography</a>
+      <a href="/foundations/">Foundations</a>
+      <a href="/changelog/">Changelog</a>
+    </nav>
+    <div class="top-right">
+      <!-- Era switch: same page in v3 -->
+      <a class="era-chip" href="/eras/v3/photography/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Fphotography%2F"><b>v4</b> view v3 →</a>
+      <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+    </div>
+  </header>
 
-  <nav class="site-nav">
-    <a href="/" class="nav-logo">shawncastillo.com</a>
-    <ul class="nav-links">
-      <li><a href="/source/">Source</a></li>
-      <li><a href="/components/">Components</a></li>
-      <li><a href="/patterns/">Patterns</a></li>
-      <li><a href="/lab/">Lab</a></li>
-      <li><a href="/changelog/">Changelog</a></li>
-    </ul>
-    <div class="nav-divider"></div>
-    <a href="/foundations/" class="nav-foundations">Foundations</a>
-    <div class="nav-spacer"></div>
-    <button class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </nav>
-  <div class="nav-drawer">
-    <a href="/source/">Source</a>
-    <a href="/components/">Components</a>
-    <a href="/patterns/">Patterns</a>
-    <a href="/lab/">Lab</a>
-    <a href="/changelog/">Changelog</a>
-    <a href="/foundations/">Foundations</a>
-  </div>
+  <main>
 
-  <div class="page-hero">
-    <div class="breadcrumb" style="margin-bottom: var(--space-md)"><a href="/source/">Source</a> / Photography</div>
-    <h1 class="display" style="font-size: clamp(36px,5vw,52px); margin-bottom: var(--space-md); white-space: nowrap">Outside the brief.</h1>
-    <p style="font-size: 14px; color: var(--color-text-secondary); max-width: 560px; line-height: 1.75">Not client work. Not deliverables. Just curiosity — shot on a dedicated camera across seven categories and counting.</p>
-  </div>
+    <!-- ═══════════ Intro: knockout title, lede, stats, collection index ═══════════ -->
+    <section class="pg-hero wrap" aria-labelledby="pg-title">
+      <p class="section-label"><span class="dot"></span>Photography</p>
+      <h1 class="pg-title knockout" id="pg-title" style="--pic: url('/assets/images/v4/photography/rocks/rocks-rock-moss-lichen-red.webp')">Outside<br>the brief.</h1>
+      <div class="pg-intro">
+        <p class="pg-lede">Not client work. Not deliverables. Just curiosity — shot on a dedicated camera across eight collections and counting.</p>
+        <dl class="pg-stats">
+          <div><dt>Photos</dt><dd>76</dd></div>
+          <div><dt>Collections</dt><dd>08</dd></div>
+          <div><dt>Years</dt><dd>2016–24</dd></div>
+        </dl>
+      </div>
+      <nav class="g-index" aria-label="Collections">
+        <ol class="collections">
+          <li><a href="#architecture" data-img="/assets/images/v4/photography/thumbs/architecture/architecture-skyscraper-clock-tower-cityscape-blue.webp"><span class="c-thumb" style="--pic: url('/assets/images/v4/photography/thumbs/architecture/architecture-skyscraper-clock-tower-cityscape-blue.webp')"></span>Architecture<span class="c-count">19</span><span class="c-arr">→</span></a></li>
+          <li><a href="#nature" data-img="/assets/images/v4/photography/thumbs/nature/nature-yellow-flowers-wildflowers-green-leaves-plants.webp"><span class="c-thumb" style="--pic: url('/assets/images/v4/photography/thumbs/nature/nature-yellow-flowers-wildflowers-green-leaves-plants.webp')"></span>Nature<span class="c-count">16</span><span class="c-arr">→</span></a></li>
+          <li><a href="#microscope" data-img="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_00_00_999.webp"><span class="c-thumb" style="--pic: url('/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_00_00_999.webp')"></span>Microscope<span class="c-count">13</span><span class="c-arr">→</span></a></li>
+          <li><a href="#landscape" data-img="/assets/images/v4/photography/thumbs/landscape/landscape-lake-mountain-sky-water.webp"><span class="c-thumb" style="--pic: url('/assets/images/v4/photography/thumbs/landscape/landscape-lake-mountain-sky-water.webp')"></span>Landscape<span class="c-count">8</span><span class="c-arr">→</span></a></li>
+          <li><a href="#rocks" data-img="/assets/images/v4/photography/thumbs/rocks/rocks-rock-moss-lichen-red.webp"><span class="c-thumb" style="--pic: url('/assets/images/v4/photography/thumbs/rocks/rocks-rock-moss-lichen-red.webp')"></span>Rocks<span class="c-count">8</span><span class="c-arr">→</span></a></li>
+          <li><a href="#traveling" data-img="/assets/images/v4/photography/thumbs/traveling/traveling-jeep-tree-house-street.webp"><span class="c-thumb" style="--pic: url('/assets/images/v4/photography/thumbs/traveling/traveling-jeep-tree-house-street.webp')"></span>Traveling<span class="c-count">6</span><span class="c-arr">→</span></a></li>
+          <li><a href="#street" data-img="/assets/images/v4/photography/thumbs/street/street-mural-street-door-graffiti.webp"><span class="c-thumb" style="--pic: url('/assets/images/v4/photography/thumbs/street/street-mural-street-door-graffiti.webp')"></span>Street<span class="c-count">4</span><span class="c-arr">→</span></a></li>
+          <li><a href="#abstract" data-img="/assets/images/v4/photography/thumbs/abstract/abstract-board-sign-sticker-graphic.webp"><span class="c-thumb" style="--pic: url('/assets/images/v4/photography/thumbs/abstract/abstract-board-sign-sticker-graphic.webp')"></span>Abstract<span class="c-count">2</span><span class="c-arr">→</span></a></li>
+        </ol>
+      </nav>
+      <figure class="peek" aria-hidden="true"><img alt=""></figure>
+    </section>
 
-  <!-- Filter bar -->
-  <div class="photo-filter">
-    <button class="filter-tag active" data-category="all">All</button>
-    <button class="filter-tag" data-category="landscape">Landscape</button>
-    <button class="filter-tag" data-category="nature">Nature</button>
-    <button class="filter-tag" data-category="architecture">Architecture</button>
-    <button class="filter-tag" data-category="street">Street</button>
-    <button class="filter-tag" data-category="traveling">Traveling</button>
-    <button class="filter-tag" data-category="rocks">Rocks</button>
-    <button class="filter-tag" data-category="abstract">Abstract</button>
-    <button class="gallery-shuffle" id="gallery-shuffle" title="Shuffle layout">
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="16 3 21 3 21 8"></polyline>
-        <line x1="4" y1="20" x2="21" y2="3"></line>
-        <polyline points="21 16 21 21 16 21"></polyline>
-        <line x1="15" y1="15" x2="21" y2="21"></line>
-      </svg>
-    </button>
-  </div>
-
-  <!-- Gallery — one masonry, grouped by category: Landscape · Nature · Architecture · Street · Traveling · Rocks · Abstract -->
-  <div class="photo-gallery">
-
-    <!-- ── Landscape ── -->
-    <div class="photo-editorial" data-category="landscape">
-      <div class="photo-editorial__eyebrow">Landscape</div>
-      <div class="photo-editorial__quote">"The hardest part about shooting landscape is that the camera never quite captures how small it made you feel standing there."</div>
-      <div class="photo-editorial__meta"><span class="pill pill-muted" style="font-size:10px">Landscape</span></div>
-    </div>
-    <div class="photo-item" data-category="landscape">
-      <img src="/assets/images/photography/landscape/landscape-field-hill-sky-tree.jpg" alt="Lone oak tree in field">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Lone oak tree in field.</span></div>
-    </div>
-    <div class="photo-item" data-category="landscape">
-      <img src="/assets/images/photography/landscape/landscape-lake-mountain-sky-water.jpg" alt="Lake side view with mountains in the background">
-      <div class="photo-overlay"><span class="photo-location">Keystone · April 2021</span><span class="photo-desc">Lake side view with mountains in the background.</span></div>
-    </div>
-    <div class="photo-item" data-category="landscape">
-      <img src="/assets/images/photography/landscape/landscape-mountain-lake-boat-sky.jpg" alt="Lake view from mountain side">
-      <div class="photo-overlay"><span class="photo-location">Keystone · April 2021</span><span class="photo-desc">Lake view from mountain side with mountains in the distance.</span></div>
-    </div>
-    <div class="photo-item" data-category="landscape">
-      <img src="/assets/images/photography/landscape/landscape-mountain-range-field-sky-trees.jpg" alt="View of scattered trees with mountains in the distance">
-      <div class="photo-overlay"><span class="photo-location">Denver · July 2018</span><span class="photo-desc">View of scattered trees with mountains in the distance.</span></div>
-    </div>
-    <div class="photo-item" data-category="landscape">
-      <img src="/assets/images/photography/landscape/landscape-mountain-range-lake-forest-hill.jpg" alt="Lake view from mountain side">
-      <div class="photo-overlay"><span class="photo-location">Keystone · April 2021</span><span class="photo-desc">Lake view from mountain side with mountains in the distance.</span></div>
-    </div>
-    <div class="photo-item" data-category="landscape">
-      <img src="/assets/images/photography/landscape/landscape-mountain-range-treeline-blue-sky.jpg" alt="Mountain range with treeline against blue sky">
-      <div class="photo-overlay"><span class="photo-location">Keystone · April 2021</span><span class="photo-desc">Lake view from mountain side with mountains in the distance.</span></div>
-    </div>
-    <div class="photo-item" data-category="landscape">
-      <img src="/assets/images/photography/landscape/landscape-mountains-trees-water-clear-sky.jpg" alt="Mountains, trees and water under clear sky">
-      <div class="photo-overlay"><span class="photo-location">Keystone · April 2021</span><span class="photo-desc">Lake view from mountain side with mountains in the distance.</span></div>
-    </div>
-    <div class="photo-item" data-category="landscape">
-      <img src="/assets/images/photography/landscape/landscape-person-hat-trail-grass.jpg" alt="View from hilltop overlooking south San Antonio">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2017</span><span class="photo-desc">View from hilltop overlooking south San Antonio.</span></div>
-    </div>
-
-    <!-- ── Nature ── -->
-    <div class="photo-editorial" data-category="nature">
-      <div class="photo-editorial__eyebrow">Nature</div>
-      <div class="photo-editorial__quote">"I'm looking for proof that time passed here. Something so old, so untended, that it became remarkable entirely on its own."</div>
-      <div class="photo-editorial__meta"><span class="pill pill-muted" style="font-size:10px">Nature</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-barn-house-roof-trees.jpg" alt="Abandoned home on a few acres">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Abandoned home on a few acres.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-farmhouse-grass-horse-truck.jpg" alt="Hillside view of small field with passing truck">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Hillside view of small field with passing truck.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-grass-horse-field-sky.jpg" alt="Two horses grazing in field">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Two horses grazing in field.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-horse-field-fence-photo-manipulation.jpg" alt="Two horses grazing in field">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Two horses grazing in field.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-horse-field-pole-fence.jpg" alt="Two horses grazing in field">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Two horses grazing in field.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-horse-grass-fence-tree.jpg" alt="Single horse grazing in field">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Single horse grazing in field.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-horse-grass-field.jpg" alt="Single horse grazing in field">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Single horse grazing in field.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-house-roof-field-tree.jpg" alt="Abandoned home on a few acres">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Abandoned home on a few acres.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-house-rust-roof-tree.jpg" alt="Abandoned home on a few acres">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Abandoned home on a few acres.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-house-yard-trees-sky.jpg" alt="Abandoned home on a few acres">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Abandoned home on a few acres.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-rusted-truck-field.jpg" alt="Rusted and abandoned farm equipment">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Rusted and abandoned farm equipment.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-shack-rural-fence-trees.jpg" alt="Abandoned home on a few acres">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Abandoned home on a few acres.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-tree-horse-field-house.jpg" alt="Single horse hiding behind lone tree">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Single horse hiding behind lone tree.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-tree-sky-trunk-foliage.jpg" alt="Old oak trees with massive limbs">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Old oak trees with massive limbs.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-tree-vine-wheel-rust.jpg" alt="Abandoned wagon wheel against tree">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Abandoned wagon wheel against tree.</span></div>
-    </div>
-    <div class="photo-item" data-category="nature">
-      <img src="/assets/images/photography/nature/nature-yellow-flowers-wildflowers-green-leaves-plants.jpg" alt="Small cluster of yellow flowers">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Small cluster of yellow flowers.</span></div>
-    </div>
-
-    <!-- ── Architecture ── -->
-    <div class="photo-editorial" data-category="architecture">
-      <div class="photo-editorial__eyebrow">Architecture</div>
-      <div class="photo-editorial__quote">"Every building tells you how it was built and how much of the past it was willing to hold onto. I'm there to capture where that boundary between past and present sits — before it shifts again."</div>
-      <div class="photo-editorial__meta"><span class="pill pill-muted" style="font-size:10px">Architecture</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-alleyway-bicycle-tree-sidewalk-staircase.jpg" alt="Corridor at local small business complex with trees">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · September 2016</span><span class="photo-desc">Corridor at local small business complex with trees.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-arch-door-step-bottle.jpg" alt="Ornate doorway and steps with local native tile accents">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · May 2021</span><span class="photo-desc">Ornate doorway and steps with local native tile accents.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-bike-ramp-sidewalk-staircase-building-staircase-street.jpg" alt="Corridor at local small business complex with trees">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · September 2016</span><span class="photo-desc">Corridor at local small business complex with trees.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-brick-sign-outside-building.jpg" alt="Sign hanging in corridor of local small business complex">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · September 2016</span><span class="photo-desc">Sign hanging in corridor of local small business complex.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-brick-wall-paint-peeling-street-light.jpg" alt="Interesting wear on brick wall">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · September 2016</span><span class="photo-desc">Interesting wear on brick wall in corridor of local small business complex.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-building-abandoned-paint-deteriorated.jpg" alt="Abandoned small business strip">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · June 2016</span><span class="photo-desc">Abandoned small business strip — would later become a parking lot.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-building-front-daytime-tree.jpg" alt="Local small business in historic area of town">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · October 2024</span><span class="photo-desc">Local small business in historic area of town.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-building-sign-storefront-abandoned-urban.jpg" alt="Local business moves locations">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2018</span><span class="photo-desc">Local business moves locations.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-fence-stairs-tree-balcony.jpg" alt="Corridor at local small business complex with trees">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · September 2016</span><span class="photo-desc">Corridor at local small business complex with trees.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-grain-silo-tower-building-sign.jpg" alt="Pioneer Flour Company Towers">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2018</span><span class="photo-desc">Pioneer Flour Company Towers.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-hotel-sign-rooftop-building-night.jpg" alt="Robt. E. Lee Hotel in early evening">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · December 2021</span><span class="photo-desc">Robt. E. Lee Hotel in early evening.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-light-street-lamp-night-brick-wall.jpg" alt="Brick wall in corridor at night">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · September 2016</span><span class="photo-desc">Brick wall in corridor of local small business complex at night.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-pioneer-flour-mill-tower-sign-night.jpg" alt="Pioneer Flour Company Towers">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2018</span><span class="photo-desc">Pioneer Flour Company Towers.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-sculpture-cars-sky-street.jpg" alt="Friendship monument in downtown San Antonio">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · April 2018</span><span class="photo-desc">Friendship monument in downtown San Antonio.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-skyscraper-building-glass-blue.jpg" alt="Frost Bank Building">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · December 2021</span><span class="photo-desc">Frost Bank Building.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-skyscraper-clock-tower-cityscape-blue.png" alt="Frost Bank Building">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · December 2021</span><span class="photo-desc">Frost Bank Building.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-staircase-fence-walkway-railings-trees.jpg" alt="Corridor at local small business complex with trees">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · September 2016</span><span class="photo-desc">Corridor at local small business complex with trees.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-store-building-outdoor-setting.jpg" alt="Abandoned warehouse near downtown San Antonio">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · June 2016</span><span class="photo-desc">Abandoned warehouse near downtown San Antonio.</span></div>
-    </div>
-    <div class="photo-item" data-category="architecture">
-      <img src="/assets/images/photography/architecture/architecture-wall-brick-light-fixture-pole.jpg" alt="Interesting wear on brick wall">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · September 2016</span><span class="photo-desc">Interesting wear on brick wall in corridor of local small business complex.</span></div>
-    </div>
-
-    <!-- ── Street ── -->
-    <div class="photo-editorial" data-category="street">
-      <div class="photo-editorial__eyebrow">Street</div>
-      <div class="photo-editorial__quote">"The skill it takes to produce this kind of work — in the places it ends up — deserves to be documented before it disappears."</div>
-      <div class="photo-editorial__meta"><span class="pill pill-muted" style="font-size:10px">Street</span></div>
-    </div>
-    <div class="photo-item" data-category="street">
-      <img src="/assets/images/photography/street/street-grafiti-brick-wall-cartoon.jpg" alt="Cinder block wall on random street">
-      <div class="photo-overlay"><span class="photo-location">Denver · August 2020</span><span class="photo-desc">Cinder block wall on random street.</span></div>
-    </div>
-    <div class="photo-item" data-category="street">
-      <img src="/assets/images/photography/street/street-graffiti-wall-colorful-text.jpg" alt="Random wall walking around">
-      <div class="photo-overlay"><span class="photo-location">Florida · November 2017</span><span class="photo-desc">Random wall walking around.</span></div>
-    </div>
-    <div class="photo-item" data-category="street">
-      <img src="/assets/images/photography/street/street-mural-street-door-graffiti.jpg" alt="Back alley door to local small business">
-      <div class="photo-overlay"><span class="photo-location">Denver · August 2020</span><span class="photo-desc">Back alley door to local small business.</span></div>
-    </div>
-    <div class="photo-item" data-category="street">
-      <img src="/assets/images/photography/street/street-wall-mural-graffiti-bright.jpg" alt="Random wall walking around">
-      <div class="photo-overlay"><span class="photo-location">Denver · August 2020</span><span class="photo-desc">Random wall walking around.</span></div>
-    </div>
-
-    <!-- ── Traveling ── -->
-    <div class="photo-editorial" data-category="traveling">
-      <div class="photo-editorial__eyebrow">Traveling</div>
-      <div class="photo-editorial__quote">"The camera comes along for the day, not the other way around. When something stops me, it's because I know I'll want to look at that exact moment again someday — just as it was, not how I remember it."</div>
-      <div class="photo-editorial__meta"><span class="pill pill-muted" style="font-size:10px">Traveling</span></div>
-    </div>
-    <div class="photo-item" data-category="traveling">
-      <img src="/assets/images/photography/traveling/traveling-crowd-people-building-night.jpg" alt="Community Event for Chinese New Year">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2023</span><span class="photo-desc">Community Event for Chinese New Year.</span></div>
-    </div>
-    <div class="photo-item" data-category="traveling">
-      <img src="/assets/images/photography/traveling/traveling-festival-evening-people-event.jpg" alt="Community Event for Chinese New Year">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2023</span><span class="photo-desc">Community Event for Chinese New Year.</span></div>
-    </div>
-    <div class="photo-item" data-category="traveling">
-      <img src="/assets/images/photography/traveling/traveling-jeep-tree-house-street.jpg" alt="Vintage Jeep found in the neighborhood">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2021</span><span class="photo-desc">Vintage Jeep found in the neighborhood.</span></div>
-    </div>
-    <div class="photo-item" data-category="traveling">
-      <img src="/assets/images/photography/traveling/traveling-road-sign-cars-buildings.jpg" alt="Outskirts of Denver on random street">
-      <div class="photo-overlay"><span class="photo-location">Denver · August 2020</span><span class="photo-desc">Outskirts of Denver on random street.</span></div>
-    </div>
-    <div class="photo-item" data-category="traveling">
-      <img src="/assets/images/photography/traveling/traveling-shelf-books-radio-trophies-truck-stereo.jpg" alt="Thrift shop shelves">
-      <div class="photo-overlay"><span class="photo-location">Denver · June 2018</span><span class="photo-desc">Thrift shop shelves.</span></div>
-    </div>
-    <div class="photo-item" data-category="traveling">
-      <img src="/assets/images/photography/traveling/traveling-wall-building-tiles-pots.jpg" alt="Brick wall to small local business">
-      <div class="photo-overlay"><span class="photo-location">Denver · August 2020</span><span class="photo-desc">Brick wall to small local business.</span></div>
-    </div>
-
-    <!-- ── Rocks ── -->
-    <div class="photo-editorial" data-category="rocks">
-      <div class="photo-editorial__eyebrow">Rocks</div>
-      <div class="photo-editorial__quote">"It's never really about the rock. It's about what the rock is doing with light, color, and texture in that exact moment. The composition was always there — I just found it."</div>
-      <div class="photo-editorial__meta"><span class="pill pill-muted" style="font-size:10px">Rocks</span></div>
-    </div>
-    <div class="photo-item" data-category="rocks">
-      <img src="/assets/images/photography/rocks/rocks-moss-rock-lichen.jpg" alt="Random rock formation with lichen">
-      <div class="photo-overlay"><span class="photo-location">Sabinal · September 2017</span><span class="photo-desc">Random rock formation with lichen.</span></div>
-    </div>
-    <div class="photo-item" data-category="rocks">
-      <img src="/assets/images/photography/rocks/rocks-rock-crack-grass-concrete.jpg" alt="Random rock formation with lichen">
-      <div class="photo-overlay"><span class="photo-location">Sabinal · September 2017</span><span class="photo-desc">Random rock formation with lichen.</span></div>
-    </div>
-    <div class="photo-item" data-category="rocks">
-      <img src="/assets/images/photography/rocks/rocks-rock-green-moss-red-lichen-gray-stone.jpg" alt="Random rock formation with lichen">
-      <div class="photo-overlay"><span class="photo-location">Sabinal · September 2017</span><span class="photo-desc">Random rock formation with lichen.</span></div>
-    </div>
-    <div class="photo-item" data-category="rocks">
-      <img src="/assets/images/photography/rocks/rocks-rock-lichen-grass-moss.jpg" alt="Random rock formation with lichen">
-      <div class="photo-overlay"><span class="photo-location">Sabinal · September 2017</span><span class="photo-desc">Random rock formation with lichen.</span></div>
-    </div>
-    <div class="photo-item" data-category="rocks">
-      <img src="/assets/images/photography/rocks/rocks-rock-lichen-moss-outdoors.png" alt="Random rock formation with lichen">
-      <div class="photo-overlay"><span class="photo-location">Sabinal · September 2017</span><span class="photo-desc">Random rock formation with lichen.</span></div>
-    </div>
-    <div class="photo-item" data-category="rocks">
-      <img src="/assets/images/photography/rocks/rocks-rock-moss-lichen-red.jpg" alt="Random rock formation with lichen">
-      <div class="photo-overlay"><span class="photo-location">Sabinal · September 2017</span><span class="photo-desc">Random rock formation with lichen.</span></div>
-    </div>
-    <div class="photo-item" data-category="rocks">
-      <img src="/assets/images/photography/rocks/rocks-rock-patterned-gray.jpg" alt="Random rock formation with lichen">
-      <div class="photo-overlay"><span class="photo-location">Sabinal · September 2017</span><span class="photo-desc">Random rock formation with lichen.</span></div>
-    </div>
-    <div class="photo-item" data-category="rocks">
-      <img src="/assets/images/photography/rocks/rocks-stone-lichen-rock-outdoor.jpg" alt="Random rock formation with lichen">
-      <div class="photo-overlay"><span class="photo-location">Sabinal · September 2017</span><span class="photo-desc">Random rock formation with lichen.</span></div>
-    </div>
-
-    <!-- ── Abstract ── -->
-    <div class="photo-editorial" data-category="abstract">
-      <div class="photo-editorial__eyebrow">Abstract</div>
-      <div class="photo-editorial__quote">"I wanted to know what I'd find if I looked close enough. Turns out the most ordinary things have the most unexpected detail — you just have to be willing to look from a completely different angle."</div>
-      <div class="photo-editorial__meta"><span class="pill pill-muted" style="font-size:10px">Abstract</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/abstract/abstract-board-sign-sticker-graphic.jpg" alt="Back wall with stickers from local neighborhood bar">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · July 2017</span><span class="photo-desc">Back wall with stickers from local neighborhood bar.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/abstract/abstract-garage-stuff-storage-items-shelves.jpg" alt="Friends garage at night with overhead lighting">
-      <div class="photo-overlay"><span class="photo-location">Houston · December 2017</span><span class="photo-desc">Friends garage at night with overhead lighting.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_00_00_999.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_00_57_480.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_01_00_884.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_01_11_277.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_02_54_360.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_03_40_447.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_04_10_220.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_07_50_598.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_08_00_420.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_09_59_876.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_10_18_873.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_00_10_51_247.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-    <div class="photo-item" data-category="abstract">
-      <img src="/assets/images/photography/microscope/2022_01_10_14_00_16_363.png" alt="Closeup of US Currency">
-      <div class="photo-overlay"><span class="photo-location">San Antonio · January 2022</span><span class="photo-desc">Closeup of US Currency.</span></div>
-    </div>
-
-  </div>
-
-  <footer class="site-footer container">
-    <span class="site-footer__logo">shawncastillo.com</span>
-    <ul class="site-footer__links">
-      <li><a href="/source/">Source</a></li>
-      <li><a href="/components/">Components</a></li>
-      <li><a href="/patterns/">Patterns</a></li>
-      <li><a href="/lab/">Lab</a></li>
-      <li><a href="/changelog/">Changelog</a></li>
-      <li><a href="/foundations/">Foundations</a></li>
-    </ul>
-  </footer>
-
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" aria-hidden="true">
-    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
-    <button class="lightbox__close" id="lightbox-close" aria-label="Close">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-    </button>
-    <button class="lightbox__nav lightbox__prev" id="lightbox-prev" aria-label="Previous">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-    </button>
-    <button class="lightbox__nav lightbox__next" id="lightbox-next" aria-label="Next">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-    </button>
-    <div class="lightbox__stage">
-      <div class="lightbox__img-wrap">
-        <img class="lightbox__img" id="lightbox-img" src="" alt="">
-        <div class="lightbox__meta">
-          <span class="lightbox__location" id="lightbox-location"></span>
-          <span class="lightbox__desc" id="lightbox-desc"></span>
+    <!-- ═══════════ Collections: accordion, one open at a time ═══════════ -->
+    <section class="g-list wrap" aria-label="Collections">
+      <details class="g-ch" id="architecture" name="collections" data-name="Architecture">
+        <summary class="g-head">
+          <h2 class="g-name">Architecture<small>19 photos · 2016–2024</small></h2>
+          <span class="g-quote">“Every building tells you how it was built and how much of the past it was willing to hold onto. I’m there to capture where that boundary between past and present sits — before it shifts again.”</span>
+          <span class="g-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="g-panel">
+          <div class="g-stage">
+            <a class="g-feature" href="/assets/images/v4/photography/architecture/architecture-alleyway-bicycle-tree-sidewalk-staircase.webp" aria-label="Open full size"><img width="1600" height="1066" alt="Corridor at local small business complex with trees" decoding="async"></a>
+            <div class="g-cap" aria-live="polite">
+              <p class="g-count"><span class="g-i">01</span><small>/ 19</small></p>
+              <p class="g-desc">Corridor at local small business complex with trees.</p>
+              <p class="g-loc">San Antonio · September 2016</p>
+              <div class="g-nav">
+                <button type="button" data-dir="-1" aria-label="Previous Architecture photo">←</button>
+                <button type="button" data-dir="1" aria-label="Next Architecture photo">→</button>
+              </div>
+              <p class="g-hint">Click the photo for full size</p>
+            </div>
+          </div>
+          <div class="g-thumbs" role="group" aria-label="Architecture photos">
+            <button class="g-thumb" type="button" aria-current="true" aria-label="Architecture photo 1 of 19: Corridor at local small business complex with trees." data-full="/assets/images/v4/photography/architecture/architecture-alleyway-bicycle-tree-sidewalk-staircase.webp" data-w="1600" data-h="1066" data-alt="Corridor at local small business complex with trees" data-desc="Corridor at local small business complex with trees." data-loc="San Antonio · September 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-alleyway-bicycle-tree-sidewalk-staircase.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 2 of 19: Ornate doorway and steps with local native tile accents." data-full="/assets/images/v4/photography/architecture/architecture-arch-door-step-bottle.webp" data-w="1200" data-h="1600" data-alt="Ornate doorway and steps with local native tile accents" data-desc="Ornate doorway and steps with local native tile accents." data-loc="San Antonio · May 2021"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-arch-door-step-bottle.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 3 of 19: Corridor at local small business complex with trees." data-full="/assets/images/v4/photography/architecture/architecture-bike-ramp-sidewalk-staircase-building-staircase-street.webp" data-w="1600" data-h="1200" data-alt="Corridor at local small business complex with trees" data-desc="Corridor at local small business complex with trees." data-loc="San Antonio · September 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-bike-ramp-sidewalk-staircase-building-staircase-street.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 4 of 19: Sign hanging in corridor of local small business complex." data-full="/assets/images/v4/photography/architecture/architecture-brick-sign-outside-building.webp" data-w="1600" data-h="1200" data-alt="Sign hanging in corridor of local small business complex" data-desc="Sign hanging in corridor of local small business complex." data-loc="San Antonio · September 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-brick-sign-outside-building.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 5 of 19: Interesting wear on brick wall in corridor of local small business complex." data-full="/assets/images/v4/photography/architecture/architecture-brick-wall-paint-peeling-street-light.webp" data-w="1600" data-h="1066" data-alt="Interesting wear on brick wall" data-desc="Interesting wear on brick wall in corridor of local small business complex." data-loc="San Antonio · September 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-brick-wall-paint-peeling-street-light.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 6 of 19: Abandoned small business strip — would later become a parking lot." data-full="/assets/images/v4/photography/architecture/architecture-building-abandoned-paint-deteriorated.webp" data-w="1600" data-h="1066" data-alt="Abandoned small business strip" data-desc="Abandoned small business strip — would later become a parking lot." data-loc="San Antonio · June 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-building-abandoned-paint-deteriorated.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 7 of 19: Local small business in historic area of town." data-full="/assets/images/v4/photography/architecture/architecture-building-front-daytime-tree.webp" data-w="1200" data-h="1600" data-alt="Local small business in historic area of town" data-desc="Local small business in historic area of town." data-loc="San Antonio · October 2024"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-building-front-daytime-tree.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 8 of 19: Local business moves locations." data-full="/assets/images/v4/photography/architecture/architecture-building-sign-storefront-abandoned-urban.webp" data-w="1600" data-h="1200" data-alt="Local business moves locations" data-desc="Local business moves locations." data-loc="San Antonio · January 2018"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-building-sign-storefront-abandoned-urban.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 9 of 19: Corridor at local small business complex with trees." data-full="/assets/images/v4/photography/architecture/architecture-fence-stairs-tree-balcony.webp" data-w="1600" data-h="1200" data-alt="Corridor at local small business complex with trees" data-desc="Corridor at local small business complex with trees." data-loc="San Antonio · September 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-fence-stairs-tree-balcony.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 10 of 19: Pioneer Flour Company Towers." data-full="/assets/images/v4/photography/architecture/architecture-grain-silo-tower-building-sign.webp" data-w="1600" data-h="1200" data-alt="Pioneer Flour Company Towers" data-desc="Pioneer Flour Company Towers." data-loc="San Antonio · January 2018"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-grain-silo-tower-building-sign.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 11 of 19: Robt. E. Lee Hotel in early evening." data-full="/assets/images/v4/photography/architecture/architecture-hotel-sign-rooftop-building-night.webp" data-w="1600" data-h="1066" data-alt="Robt. E. Lee Hotel in early evening" data-desc="Robt. E. Lee Hotel in early evening." data-loc="San Antonio · December 2021"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-hotel-sign-rooftop-building-night.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 12 of 19: Brick wall in corridor of local small business complex at night." data-full="/assets/images/v4/photography/architecture/architecture-light-street-lamp-night-brick-wall.webp" data-w="1200" data-h="1600" data-alt="Brick wall in corridor at night" data-desc="Brick wall in corridor of local small business complex at night." data-loc="San Antonio · September 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-light-street-lamp-night-brick-wall.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 13 of 19: Pioneer Flour Company Towers." data-full="/assets/images/v4/photography/architecture/architecture-pioneer-flour-mill-tower-sign-night.webp" data-w="1600" data-h="1180" data-alt="Pioneer Flour Company Towers" data-desc="Pioneer Flour Company Towers." data-loc="San Antonio · January 2018"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-pioneer-flour-mill-tower-sign-night.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 14 of 19: Friendship monument in downtown San Antonio." data-full="/assets/images/v4/photography/architecture/architecture-sculpture-cars-sky-street.webp" data-w="1200" data-h="1600" data-alt="Friendship monument in downtown San Antonio" data-desc="Friendship monument in downtown San Antonio." data-loc="San Antonio · April 2018"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-sculpture-cars-sky-street.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 15 of 19: Frost Bank Building." data-full="/assets/images/v4/photography/architecture/architecture-skyscraper-building-glass-blue.webp" data-w="1600" data-h="1066" data-alt="Frost Bank Building" data-desc="Frost Bank Building." data-loc="San Antonio · December 2021"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-skyscraper-building-glass-blue.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 16 of 19: Frost Bank Building." data-full="/assets/images/v4/photography/architecture/architecture-skyscraper-clock-tower-cityscape-blue.webp" data-w="1600" data-h="1066" data-alt="Frost Bank Building" data-desc="Frost Bank Building." data-loc="San Antonio · December 2021"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-skyscraper-clock-tower-cityscape-blue.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 17 of 19: Corridor at local small business complex with trees." data-full="/assets/images/v4/photography/architecture/architecture-staircase-fence-walkway-railings-trees.webp" data-w="1600" data-h="1200" data-alt="Corridor at local small business complex with trees" data-desc="Corridor at local small business complex with trees." data-loc="San Antonio · September 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-staircase-fence-walkway-railings-trees.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 18 of 19: Abandoned warehouse near downtown San Antonio." data-full="/assets/images/v4/photography/architecture/architecture-store-building-outdoor-setting.webp" data-w="1600" data-h="1066" data-alt="Abandoned warehouse near downtown San Antonio" data-desc="Abandoned warehouse near downtown San Antonio." data-loc="San Antonio · June 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-store-building-outdoor-setting.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Architecture photo 19 of 19: Interesting wear on brick wall in corridor of local small business complex." data-full="/assets/images/v4/photography/architecture/architecture-wall-brick-light-fixture-pole.webp" data-w="1600" data-h="1066" data-alt="Interesting wear on brick wall" data-desc="Interesting wear on brick wall in corridor of local small business complex." data-loc="San Antonio · September 2016"><img src="/assets/images/v4/photography/thumbs/architecture/architecture-wall-brick-light-fixture-pole.webp" alt="" loading="lazy" decoding="async"></button>
+          </div>
         </div>
+      </details>
+      <details class="g-ch" id="nature" name="collections" data-name="Nature">
+        <summary class="g-head">
+          <h2 class="g-name">Nature<small>16 photos · 2021</small></h2>
+          <span class="g-quote">“I’m looking for proof that time passed here. Something so old, so untended, that it became remarkable entirely on its own.”</span>
+          <span class="g-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="g-panel">
+          <div class="g-stage">
+            <a class="g-feature" href="/assets/images/v4/photography/nature/nature-barn-house-roof-trees.webp" aria-label="Open full size"><img width="1600" height="1066" alt="Abandoned home on a few acres" decoding="async"></a>
+            <div class="g-cap" aria-live="polite">
+              <p class="g-count"><span class="g-i">01</span><small>/ 16</small></p>
+              <p class="g-desc">Abandoned home on a few acres.</p>
+              <p class="g-loc">San Antonio · July 2021</p>
+              <div class="g-nav">
+                <button type="button" data-dir="-1" aria-label="Previous Nature photo">←</button>
+                <button type="button" data-dir="1" aria-label="Next Nature photo">→</button>
+              </div>
+              <p class="g-hint">Click the photo for full size</p>
+            </div>
+          </div>
+          <div class="g-thumbs" role="group" aria-label="Nature photos">
+            <button class="g-thumb" type="button" aria-current="true" aria-label="Nature photo 1 of 16: Abandoned home on a few acres." data-full="/assets/images/v4/photography/nature/nature-barn-house-roof-trees.webp" data-w="1600" data-h="1066" data-alt="Abandoned home on a few acres" data-desc="Abandoned home on a few acres." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-barn-house-roof-trees.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 2 of 16: Hillside view of small field with passing truck." data-full="/assets/images/v4/photography/nature/nature-farmhouse-grass-horse-truck.webp" data-w="1600" data-h="1066" data-alt="Hillside view of small field with passing truck" data-desc="Hillside view of small field with passing truck." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-farmhouse-grass-horse-truck.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 3 of 16: Two horses grazing in field." data-full="/assets/images/v4/photography/nature/nature-grass-horse-field-sky.webp" data-w="1600" data-h="1066" data-alt="Two horses grazing in field" data-desc="Two horses grazing in field." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-grass-horse-field-sky.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 4 of 16: Two horses grazing in field." data-full="/assets/images/v4/photography/nature/nature-horse-field-fence-photo-manipulation.webp" data-w="1066" data-h="1600" data-alt="Two horses grazing in field" data-desc="Two horses grazing in field." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-horse-field-fence-photo-manipulation.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 5 of 16: Two horses grazing in field." data-full="/assets/images/v4/photography/nature/nature-horse-field-pole-fence.webp" data-w="1066" data-h="1600" data-alt="Two horses grazing in field" data-desc="Two horses grazing in field." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-horse-field-pole-fence.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 6 of 16: Single horse grazing in field." data-full="/assets/images/v4/photography/nature/nature-horse-grass-fence-tree.webp" data-w="1600" data-h="1066" data-alt="Single horse grazing in field" data-desc="Single horse grazing in field." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-horse-grass-fence-tree.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 7 of 16: Single horse grazing in field." data-full="/assets/images/v4/photography/nature/nature-horse-grass-field.webp" data-w="1066" data-h="1600" data-alt="Single horse grazing in field" data-desc="Single horse grazing in field." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-horse-grass-field.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 8 of 16: Abandoned home on a few acres." data-full="/assets/images/v4/photography/nature/nature-house-roof-field-tree.webp" data-w="1066" data-h="1600" data-alt="Abandoned home on a few acres" data-desc="Abandoned home on a few acres." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-house-roof-field-tree.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 9 of 16: Abandoned home on a few acres." data-full="/assets/images/v4/photography/nature/nature-house-rust-roof-tree.webp" data-w="1600" data-h="1066" data-alt="Abandoned home on a few acres" data-desc="Abandoned home on a few acres." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-house-rust-roof-tree.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 10 of 16: Abandoned home on a few acres." data-full="/assets/images/v4/photography/nature/nature-house-yard-trees-sky.webp" data-w="1066" data-h="1600" data-alt="Abandoned home on a few acres" data-desc="Abandoned home on a few acres." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-house-yard-trees-sky.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 11 of 16: Rusted and abandoned farm equipment." data-full="/assets/images/v4/photography/nature/nature-rusted-truck-field.webp" data-w="1600" data-h="1066" data-alt="Rusted and abandoned farm equipment" data-desc="Rusted and abandoned farm equipment." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-rusted-truck-field.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 12 of 16: Abandoned home on a few acres." data-full="/assets/images/v4/photography/nature/nature-shack-rural-fence-trees.webp" data-w="1600" data-h="1066" data-alt="Abandoned home on a few acres" data-desc="Abandoned home on a few acres." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-shack-rural-fence-trees.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 13 of 16: Single horse hiding behind lone tree." data-full="/assets/images/v4/photography/nature/nature-tree-horse-field-house.webp" data-w="1600" data-h="1066" data-alt="Single horse hiding behind lone tree" data-desc="Single horse hiding behind lone tree." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-tree-horse-field-house.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 14 of 16: Old oak trees with massive limbs." data-full="/assets/images/v4/photography/nature/nature-tree-sky-trunk-foliage.webp" data-w="1066" data-h="1600" data-alt="Old oak trees with massive limbs" data-desc="Old oak trees with massive limbs." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-tree-sky-trunk-foliage.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 15 of 16: Abandoned wagon wheel against tree." data-full="/assets/images/v4/photography/nature/nature-tree-vine-wheel-rust.webp" data-w="1600" data-h="1066" data-alt="Abandoned wagon wheel against tree" data-desc="Abandoned wagon wheel against tree." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-tree-vine-wheel-rust.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Nature photo 16 of 16: Small cluster of yellow flowers." data-full="/assets/images/v4/photography/nature/nature-yellow-flowers-wildflowers-green-leaves-plants.webp" data-w="1200" data-h="1600" data-alt="Small cluster of yellow flowers" data-desc="Small cluster of yellow flowers." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/nature/nature-yellow-flowers-wildflowers-green-leaves-plants.webp" alt="" loading="lazy" decoding="async"></button>
+          </div>
+        </div>
+      </details>
+      <details class="g-ch" id="microscope" name="collections" data-name="Microscope">
+        <summary class="g-head">
+          <h2 class="g-name">Microscope<small>13 photos · 2022</small></h2>
+          <span class="g-quote">“I wanted to know what I’d find if I looked close enough.”</span>
+          <span class="g-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="g-panel">
+          <div class="g-stage">
+            <a class="g-feature" href="/assets/images/v4/photography/microscope/2022_01_10_00_00_00_999.webp" aria-label="Open full size"><img width="900" height="1600" alt="Closeup of US Currency" decoding="async"></a>
+            <div class="g-cap" aria-live="polite">
+              <p class="g-count"><span class="g-i">01</span><small>/ 13</small></p>
+              <p class="g-desc">Closeup of US Currency.</p>
+              <p class="g-loc">San Antonio · January 2022</p>
+              <div class="g-nav">
+                <button type="button" data-dir="-1" aria-label="Previous Microscope photo">←</button>
+                <button type="button" data-dir="1" aria-label="Next Microscope photo">→</button>
+              </div>
+              <p class="g-hint">Click the photo for full size</p>
+            </div>
+          </div>
+          <div class="g-thumbs" role="group" aria-label="Microscope photos">
+            <button class="g-thumb" type="button" aria-current="true" aria-label="Microscope photo 1 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_00_00_999.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_00_00_999.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 2 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_00_57_480.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_00_57_480.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 3 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_01_00_884.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_01_00_884.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 4 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_01_11_277.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_01_11_277.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 5 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_02_54_360.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_02_54_360.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 6 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_03_40_447.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_03_40_447.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 7 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_04_10_220.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_04_10_220.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 8 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_07_50_598.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_07_50_598.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 9 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_08_00_420.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_08_00_420.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 10 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_09_59_876.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_09_59_876.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 11 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_10_18_873.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_10_18_873.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 12 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_00_10_51_247.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_00_10_51_247.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Microscope photo 13 of 13: Closeup of US Currency." data-full="/assets/images/v4/photography/microscope/2022_01_10_14_00_16_363.webp" data-w="900" data-h="1600" data-alt="Closeup of US Currency" data-desc="Closeup of US Currency." data-loc="San Antonio · January 2022"><img src="/assets/images/v4/photography/thumbs/microscope/2022_01_10_14_00_16_363.webp" alt="" loading="lazy" decoding="async"></button>
+          </div>
+        </div>
+      </details>
+      <details class="g-ch" id="landscape" name="collections" data-name="Landscape">
+        <summary class="g-head">
+          <h2 class="g-name">Landscape<small>8 photos · 2017–2021</small></h2>
+          <span class="g-quote">“The hardest part about shooting landscape is that the camera never quite captures how small it made you feel standing there.”</span>
+          <span class="g-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="g-panel">
+          <div class="g-stage">
+            <a class="g-feature" href="/assets/images/v4/photography/landscape/landscape-field-hill-sky-tree.webp" aria-label="Open full size"><img width="1600" height="1066" alt="Lone oak tree in field" decoding="async"></a>
+            <div class="g-cap" aria-live="polite">
+              <p class="g-count"><span class="g-i">01</span><small>/ 08</small></p>
+              <p class="g-desc">Lone oak tree in field.</p>
+              <p class="g-loc">San Antonio · July 2021</p>
+              <div class="g-nav">
+                <button type="button" data-dir="-1" aria-label="Previous Landscape photo">←</button>
+                <button type="button" data-dir="1" aria-label="Next Landscape photo">→</button>
+              </div>
+              <p class="g-hint">Click the photo for full size</p>
+            </div>
+          </div>
+          <div class="g-thumbs" role="group" aria-label="Landscape photos">
+            <button class="g-thumb" type="button" aria-current="true" aria-label="Landscape photo 1 of 8: Lone oak tree in field." data-full="/assets/images/v4/photography/landscape/landscape-field-hill-sky-tree.webp" data-w="1600" data-h="1066" data-alt="Lone oak tree in field" data-desc="Lone oak tree in field." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/landscape/landscape-field-hill-sky-tree.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Landscape photo 2 of 8: Lake side view with mountains in the background." data-full="/assets/images/v4/photography/landscape/landscape-lake-mountain-sky-water.webp" data-w="1600" data-h="1066" data-alt="Lake side view with mountains in the background" data-desc="Lake side view with mountains in the background." data-loc="Keystone · April 2021"><img src="/assets/images/v4/photography/thumbs/landscape/landscape-lake-mountain-sky-water.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Landscape photo 3 of 8: Lake view from mountain side with mountains in the distance." data-full="/assets/images/v4/photography/landscape/landscape-mountain-lake-boat-sky.webp" data-w="1066" data-h="1600" data-alt="Lake view from mountain side" data-desc="Lake view from mountain side with mountains in the distance." data-loc="Keystone · April 2021"><img src="/assets/images/v4/photography/thumbs/landscape/landscape-mountain-lake-boat-sky.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Landscape photo 4 of 8: View of scattered trees with mountains in the distance." data-full="/assets/images/v4/photography/landscape/landscape-mountain-range-field-sky-trees.webp" data-w="1600" data-h="1200" data-alt="View of scattered trees with mountains in the distance" data-desc="View of scattered trees with mountains in the distance." data-loc="Denver · July 2018"><img src="/assets/images/v4/photography/thumbs/landscape/landscape-mountain-range-field-sky-trees.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Landscape photo 5 of 8: Lake view from mountain side with mountains in the distance." data-full="/assets/images/v4/photography/landscape/landscape-mountain-range-lake-forest-hill.webp" data-w="1600" data-h="1066" data-alt="Lake view from mountain side" data-desc="Lake view from mountain side with mountains in the distance." data-loc="Keystone · April 2021"><img src="/assets/images/v4/photography/thumbs/landscape/landscape-mountain-range-lake-forest-hill.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Landscape photo 6 of 8: Lake view from mountain side with mountains in the distance." data-full="/assets/images/v4/photography/landscape/landscape-mountain-range-treeline-blue-sky.webp" data-w="1600" data-h="1066" data-alt="Mountain range with treeline against blue sky" data-desc="Lake view from mountain side with mountains in the distance." data-loc="Keystone · April 2021"><img src="/assets/images/v4/photography/thumbs/landscape/landscape-mountain-range-treeline-blue-sky.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Landscape photo 7 of 8: Lake view from mountain side with mountains in the distance." data-full="/assets/images/v4/photography/landscape/landscape-mountains-trees-water-clear-sky.webp" data-w="1600" data-h="1066" data-alt="Mountains, trees and water under clear sky" data-desc="Lake view from mountain side with mountains in the distance." data-loc="Keystone · April 2021"><img src="/assets/images/v4/photography/thumbs/landscape/landscape-mountains-trees-water-clear-sky.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Landscape photo 8 of 8: View from hilltop overlooking south San Antonio." data-full="/assets/images/v4/photography/landscape/landscape-person-hat-trail-grass.webp" data-w="1600" data-h="900" data-alt="View from hilltop overlooking south San Antonio" data-desc="View from hilltop overlooking south San Antonio." data-loc="San Antonio · July 2017"><img src="/assets/images/v4/photography/thumbs/landscape/landscape-person-hat-trail-grass.webp" alt="" loading="lazy" decoding="async"></button>
+          </div>
+        </div>
+      </details>
+      <details class="g-ch" id="rocks" name="collections" data-name="Rocks">
+        <summary class="g-head">
+          <h2 class="g-name">Rocks<small>8 photos · 2017</small></h2>
+          <span class="g-quote">“It’s never really about the rock. It’s about what the rock is doing with light, color, and texture in that exact moment. The composition was always there — I just found it.”</span>
+          <span class="g-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="g-panel">
+          <div class="g-stage">
+            <a class="g-feature" href="/assets/images/v4/photography/rocks/rocks-moss-rock-lichen.webp" aria-label="Open full size"><img width="1066" height="1600" alt="Random rock formation with lichen" decoding="async"></a>
+            <div class="g-cap" aria-live="polite">
+              <p class="g-count"><span class="g-i">01</span><small>/ 08</small></p>
+              <p class="g-desc">Random rock formation with lichen.</p>
+              <p class="g-loc">Sabinal · September 2017</p>
+              <div class="g-nav">
+                <button type="button" data-dir="-1" aria-label="Previous Rocks photo">←</button>
+                <button type="button" data-dir="1" aria-label="Next Rocks photo">→</button>
+              </div>
+              <p class="g-hint">Click the photo for full size</p>
+            </div>
+          </div>
+          <div class="g-thumbs" role="group" aria-label="Rocks photos">
+            <button class="g-thumb" type="button" aria-current="true" aria-label="Rocks photo 1 of 8: Random rock formation with lichen." data-full="/assets/images/v4/photography/rocks/rocks-moss-rock-lichen.webp" data-w="1066" data-h="1600" data-alt="Random rock formation with lichen" data-desc="Random rock formation with lichen." data-loc="Sabinal · September 2017"><img src="/assets/images/v4/photography/thumbs/rocks/rocks-moss-rock-lichen.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Rocks photo 2 of 8: Random rock formation with lichen." data-full="/assets/images/v4/photography/rocks/rocks-rock-crack-grass-concrete.webp" data-w="1600" data-h="1066" data-alt="Random rock formation with lichen" data-desc="Random rock formation with lichen." data-loc="Sabinal · September 2017"><img src="/assets/images/v4/photography/thumbs/rocks/rocks-rock-crack-grass-concrete.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Rocks photo 3 of 8: Random rock formation with lichen." data-full="/assets/images/v4/photography/rocks/rocks-rock-green-moss-red-lichen-gray-stone.webp" data-w="1066" data-h="1600" data-alt="Random rock formation with lichen" data-desc="Random rock formation with lichen." data-loc="Sabinal · September 2017"><img src="/assets/images/v4/photography/thumbs/rocks/rocks-rock-green-moss-red-lichen-gray-stone.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Rocks photo 4 of 8: Random rock formation with lichen." data-full="/assets/images/v4/photography/rocks/rocks-rock-lichen-grass-moss.webp" data-w="1600" data-h="1066" data-alt="Random rock formation with lichen" data-desc="Random rock formation with lichen." data-loc="Sabinal · September 2017"><img src="/assets/images/v4/photography/thumbs/rocks/rocks-rock-lichen-grass-moss.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Rocks photo 5 of 8: Random rock formation with lichen." data-full="/assets/images/v4/photography/rocks/rocks-rock-lichen-moss-outdoors.webp" data-w="1600" data-h="1066" data-alt="Random rock formation with lichen" data-desc="Random rock formation with lichen." data-loc="Sabinal · September 2017"><img src="/assets/images/v4/photography/thumbs/rocks/rocks-rock-lichen-moss-outdoors.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Rocks photo 6 of 8: Random rock formation with lichen." data-full="/assets/images/v4/photography/rocks/rocks-rock-moss-lichen-red.webp" data-w="1600" data-h="1066" data-alt="Random rock formation with lichen" data-desc="Random rock formation with lichen." data-loc="Sabinal · September 2017"><img src="/assets/images/v4/photography/thumbs/rocks/rocks-rock-moss-lichen-red.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Rocks photo 7 of 8: Random rock formation with lichen." data-full="/assets/images/v4/photography/rocks/rocks-rock-patterned-gray.webp" data-w="1600" data-h="1066" data-alt="Random rock formation with lichen" data-desc="Random rock formation with lichen." data-loc="Sabinal · September 2017"><img src="/assets/images/v4/photography/thumbs/rocks/rocks-rock-patterned-gray.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Rocks photo 8 of 8: Random rock formation with lichen." data-full="/assets/images/v4/photography/rocks/rocks-stone-lichen-rock-outdoor.webp" data-w="1600" data-h="1066" data-alt="Random rock formation with lichen" data-desc="Random rock formation with lichen." data-loc="Sabinal · September 2017"><img src="/assets/images/v4/photography/thumbs/rocks/rocks-stone-lichen-rock-outdoor.webp" alt="" loading="lazy" decoding="async"></button>
+          </div>
+        </div>
+      </details>
+      <details class="g-ch" id="traveling" name="collections" data-name="Traveling">
+        <summary class="g-head">
+          <h2 class="g-name">Traveling<small>6 photos · 2018–2023</small></h2>
+          <span class="g-quote">“The camera comes along for the day, not the other way around. When something stops me, it’s because I know I’ll want to look at that exact moment again someday — just as it was, not how I remember it.”</span>
+          <span class="g-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="g-panel">
+          <div class="g-stage">
+            <a class="g-feature" href="/assets/images/v4/photography/traveling/traveling-crowd-people-building-night.webp" aria-label="Open full size"><img width="1600" height="1066" alt="Community Event for Chinese New Year" decoding="async"></a>
+            <div class="g-cap" aria-live="polite">
+              <p class="g-count"><span class="g-i">01</span><small>/ 06</small></p>
+              <p class="g-desc">Community Event for Chinese New Year.</p>
+              <p class="g-loc">San Antonio · January 2023</p>
+              <div class="g-nav">
+                <button type="button" data-dir="-1" aria-label="Previous Traveling photo">←</button>
+                <button type="button" data-dir="1" aria-label="Next Traveling photo">→</button>
+              </div>
+              <p class="g-hint">Click the photo for full size</p>
+            </div>
+          </div>
+          <div class="g-thumbs" role="group" aria-label="Traveling photos">
+            <button class="g-thumb" type="button" aria-current="true" aria-label="Traveling photo 1 of 6: Community Event for Chinese New Year." data-full="/assets/images/v4/photography/traveling/traveling-crowd-people-building-night.webp" data-w="1600" data-h="1066" data-alt="Community Event for Chinese New Year" data-desc="Community Event for Chinese New Year." data-loc="San Antonio · January 2023"><img src="/assets/images/v4/photography/thumbs/traveling/traveling-crowd-people-building-night.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Traveling photo 2 of 6: Community Event for Chinese New Year." data-full="/assets/images/v4/photography/traveling/traveling-festival-evening-people-event.webp" data-w="1600" data-h="1066" data-alt="Community Event for Chinese New Year" data-desc="Community Event for Chinese New Year." data-loc="San Antonio · January 2023"><img src="/assets/images/v4/photography/thumbs/traveling/traveling-festival-evening-people-event.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Traveling photo 3 of 6: Vintage Jeep found in the neighborhood." data-full="/assets/images/v4/photography/traveling/traveling-jeep-tree-house-street.webp" data-w="1600" data-h="1200" data-alt="Vintage Jeep found in the neighborhood" data-desc="Vintage Jeep found in the neighborhood." data-loc="San Antonio · July 2021"><img src="/assets/images/v4/photography/thumbs/traveling/traveling-jeep-tree-house-street.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Traveling photo 4 of 6: Outskirts of Denver on random street." data-full="/assets/images/v4/photography/traveling/traveling-road-sign-cars-buildings.webp" data-w="1066" data-h="1600" data-alt="Outskirts of Denver on random street" data-desc="Outskirts of Denver on random street." data-loc="Denver · August 2020"><img src="/assets/images/v4/photography/thumbs/traveling/traveling-road-sign-cars-buildings.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Traveling photo 5 of 6: Thrift shop shelves." data-full="/assets/images/v4/photography/traveling/traveling-shelf-books-radio-trophies-truck-stereo.webp" data-w="1600" data-h="1200" data-alt="Thrift shop shelves" data-desc="Thrift shop shelves." data-loc="Denver · June 2018"><img src="/assets/images/v4/photography/thumbs/traveling/traveling-shelf-books-radio-trophies-truck-stereo.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Traveling photo 6 of 6: Brick wall to small local business." data-full="/assets/images/v4/photography/traveling/traveling-wall-building-tiles-pots.webp" data-w="1066" data-h="1600" data-alt="Brick wall to small local business" data-desc="Brick wall to small local business." data-loc="Denver · August 2020"><img src="/assets/images/v4/photography/thumbs/traveling/traveling-wall-building-tiles-pots.webp" alt="" loading="lazy" decoding="async"></button>
+          </div>
+        </div>
+      </details>
+      <details class="g-ch" id="street" name="collections" data-name="Street">
+        <summary class="g-head">
+          <h2 class="g-name">Street<small>4 photos · 2017–2020</small></h2>
+          <span class="g-quote">“The skill it takes to produce this kind of work — in the places it ends up — deserves to be documented before it disappears.”</span>
+          <span class="g-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="g-panel">
+          <div class="g-stage">
+            <a class="g-feature" href="/assets/images/v4/photography/street/street-grafiti-brick-wall-cartoon.webp" aria-label="Open full size"><img width="1600" height="1066" alt="Cinder block wall on random street" decoding="async"></a>
+            <div class="g-cap" aria-live="polite">
+              <p class="g-count"><span class="g-i">01</span><small>/ 04</small></p>
+              <p class="g-desc">Cinder block wall on random street.</p>
+              <p class="g-loc">Denver · August 2020</p>
+              <div class="g-nav">
+                <button type="button" data-dir="-1" aria-label="Previous Street photo">←</button>
+                <button type="button" data-dir="1" aria-label="Next Street photo">→</button>
+              </div>
+              <p class="g-hint">Click the photo for full size</p>
+            </div>
+          </div>
+          <div class="g-thumbs" role="group" aria-label="Street photos">
+            <button class="g-thumb" type="button" aria-current="true" aria-label="Street photo 1 of 4: Cinder block wall on random street." data-full="/assets/images/v4/photography/street/street-grafiti-brick-wall-cartoon.webp" data-w="1600" data-h="1066" data-alt="Cinder block wall on random street" data-desc="Cinder block wall on random street." data-loc="Denver · August 2020"><img src="/assets/images/v4/photography/thumbs/street/street-grafiti-brick-wall-cartoon.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Street photo 2 of 4: Random wall walking around." data-full="/assets/images/v4/photography/street/street-graffiti-wall-colorful-text.webp" data-w="1600" data-h="1066" data-alt="Random wall walking around" data-desc="Random wall walking around." data-loc="Florida · November 2017"><img src="/assets/images/v4/photography/thumbs/street/street-graffiti-wall-colorful-text.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Street photo 3 of 4: Back alley door to local small business." data-full="/assets/images/v4/photography/street/street-mural-street-door-graffiti.webp" data-w="1066" data-h="1600" data-alt="Back alley door to local small business" data-desc="Back alley door to local small business." data-loc="Denver · August 2020"><img src="/assets/images/v4/photography/thumbs/street/street-mural-street-door-graffiti.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Street photo 4 of 4: Random wall walking around." data-full="/assets/images/v4/photography/street/street-wall-mural-graffiti-bright.webp" data-w="1600" data-h="1066" data-alt="Random wall walking around" data-desc="Random wall walking around." data-loc="Denver · August 2020"><img src="/assets/images/v4/photography/thumbs/street/street-wall-mural-graffiti-bright.webp" alt="" loading="lazy" decoding="async"></button>
+          </div>
+        </div>
+      </details>
+      <details class="g-ch" id="abstract" name="collections" data-name="Abstract">
+        <summary class="g-head">
+          <h2 class="g-name">Abstract<small>2 photos · 2017</small></h2>
+          <span class="g-quote">“Turns out the most ordinary things have the most unexpected detail — you just have to be willing to look from a completely different angle.”</span>
+          <span class="g-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="g-panel">
+          <div class="g-stage">
+            <a class="g-feature" href="/assets/images/v4/photography/abstract/abstract-board-sign-sticker-graphic.webp" aria-label="Open full size"><img width="1600" height="900" alt="Back wall with stickers from local neighborhood bar" decoding="async"></a>
+            <div class="g-cap" aria-live="polite">
+              <p class="g-count"><span class="g-i">01</span><small>/ 02</small></p>
+              <p class="g-desc">Back wall with stickers from local neighborhood bar.</p>
+              <p class="g-loc">San Antonio · July 2017</p>
+              <div class="g-nav">
+                <button type="button" data-dir="-1" aria-label="Previous Abstract photo">←</button>
+                <button type="button" data-dir="1" aria-label="Next Abstract photo">→</button>
+              </div>
+              <p class="g-hint">Click the photo for full size</p>
+            </div>
+          </div>
+          <div class="g-thumbs" role="group" aria-label="Abstract photos">
+            <button class="g-thumb" type="button" aria-current="true" aria-label="Abstract photo 1 of 2: Back wall with stickers from local neighborhood bar." data-full="/assets/images/v4/photography/abstract/abstract-board-sign-sticker-graphic.webp" data-w="1600" data-h="900" data-alt="Back wall with stickers from local neighborhood bar" data-desc="Back wall with stickers from local neighborhood bar." data-loc="San Antonio · July 2017"><img src="/assets/images/v4/photography/thumbs/abstract/abstract-board-sign-sticker-graphic.webp" alt="" loading="lazy" decoding="async"></button>
+            <button class="g-thumb" type="button" aria-label="Abstract photo 2 of 2: Friends garage at night with overhead lighting." data-full="/assets/images/v4/photography/abstract/abstract-garage-stuff-storage-items-shelves.webp" data-w="1600" data-h="1200" data-alt="Friends garage at night with overhead lighting" data-desc="Friends garage at night with overhead lighting." data-loc="Houston · December 2017"><img src="/assets/images/v4/photography/thumbs/abstract/abstract-garage-stuff-storage-items-shelves.webp" alt="" loading="lazy" decoding="async"></button>
+          </div>
+        </div>
+      </details>
+    </section>
+
+  </main>
+
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <div class="dark-foot">
+        <span>shawn castillo · v4</span>
+        <nav><a href="/">Home</a><a href="/foundations/">Foundations</a><a href="/changelog/">Changelog</a><a href="/eras/v3/photography/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Fphotography%2F">View v3 →</a></nav>
       </div>
     </div>
-  </div>
+  </section>
 
-  <script src="/assets/js/gallery.js?v=3"></script>
+  <!-- Viewer: opens a photo full size with its location, date and caption -->
+  <dialog class="viewer" aria-label="Photo viewer">
+    <button class="viewer-close" type="button" aria-label="Close">✕</button>
+    <button class="viewer-prev" type="button" aria-label="Previous photo">←</button>
+    <button class="viewer-next" type="button" aria-label="Next photo">→</button>
+    <figure>
+      <img alt="">
+      <figcaption>
+        <span class="viewer-desc"></span>
+        <span class="viewer-loc"></span>
+        <span class="viewer-pos"></span>
+      </figcaption>
+    </figure>
+  </dialog>
+
+  <script>
+    (function () {
+      var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+      // Collection preview follows the cursor (mouse only)
+      var peek = document.querySelector('.peek');
+      var list = document.querySelector('.collections');
+      if (peek && list && matchMedia('(hover: hover)').matches) {
+        var pimg = peek.querySelector('img');
+        list.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('mouseenter', function () { pimg.src = a.dataset.img; peek.classList.add('on'); });
+          a.addEventListener('mouseleave', function () { peek.classList.remove('on'); });
+        });
+        list.addEventListener('mousemove', function (e) {
+          peek.style.transform = 'translate(' + (e.clientX - 115) + 'px,' + (e.clientY - 320) + 'px) rotate(-4deg)';
+        });
+      }
+
+      // Accordion: <details name="collections"> closes the others natively.
+      // Once a section has opened, scroll it to the top if its header slipped above the viewport
+      // (the section above collapsed) or its photos run past the bottom.
+      function reveal(d, force) {
+        setTimeout(function () {
+          var r = d.getBoundingClientRect();
+          if (force || r.top < 0 || r.bottom > innerHeight) d.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+        }, reduce ? 0 : 520);
+      }
+      function openSection(id, force) {
+        var d = document.getElementById(id);
+        if (!d || d.tagName !== 'DETAILS') return false;
+        d.open = true;
+        reveal(d, force);
+        return true;
+      }
+      document.querySelectorAll('.g-ch').forEach(function (d) {
+        d.addEventListener('toggle', function () {
+          if (!d.open) return;
+          // The featured photo only loads the first time its collection opens
+          if (d._s && !d._s.loaded) { d._s.loaded = true; go(d._s, d._s.i); }
+          reveal(d, false);
+        });
+      });
+      // Intro index links open their collection and jump to it
+      document.querySelectorAll('.collections a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          if (openSection(a.getAttribute('href').slice(1), true)) {
+            e.preventDefault();
+            history.replaceState(null, '', a.getAttribute('href'));
+          }
+        });
+      });
+      // Arriving with a hash (e.g. from the homepage) opens that collection
+      if (location.hash) openSection(location.hash.slice(1), true);
+
+      // Feature + thumbnails, per collection
+      var dlg = document.querySelector('.viewer');
+      var vimg = dlg.querySelector('img');
+      var vdesc = dlg.querySelector('.viewer-desc');
+      var vloc = dlg.querySelector('.viewer-loc');
+      var vpos = dlg.querySelector('.viewer-pos');
+      var current = null; // collection shown in the viewer
+
+      function warm(s, j) { new Image().src = s.thumbs[(j + s.thumbs.length) % s.thumbs.length].dataset.full; }
+
+      function go(s, j) {
+        var n = s.thumbs.length;
+        s.i = (j + n) % n;
+        var t = s.thumbs[s.i];
+        s.img.src = t.dataset.full;
+        s.img.width = t.dataset.w;
+        s.img.height = t.dataset.h;
+        s.img.alt = t.dataset.alt;
+        s.link.href = t.dataset.full;
+        s.idx.textContent = pad(s.i + 1);
+        s.desc.textContent = t.dataset.desc;
+        s.loc.textContent = t.dataset.loc;
+        s.thumbs.forEach(function (b) { b.removeAttribute('aria-current'); });
+        t.setAttribute('aria-current', 'true');
+        // Keep the active thumbnail centred in its strip (horizontal scroll only)
+        s.strip.scrollTo({ left: t.offsetLeft - (s.strip.clientWidth - t.offsetWidth) / 2, behavior: reduce ? 'auto' : 'smooth' });
+        warm(s, s.i + 1); warm(s, s.i - 1);
+        if (current === s) showViewer();
+      }
+
+      var collections = Array.prototype.map.call(document.querySelectorAll('.g-ch'), function (d) {
+        var s = {
+          name: d.dataset.name, i: 0,
+          thumbs: Array.prototype.slice.call(d.querySelectorAll('.g-thumb')),
+          strip: d.querySelector('.g-thumbs'),
+          link: d.querySelector('.g-feature'),
+          img: d.querySelector('.g-feature img'),
+          idx: d.querySelector('.g-i'),
+          desc: d.querySelector('.g-desc'),
+          loc: d.querySelector('.g-loc')
+        };
+        s.thumbs.forEach(function (b, j) { b.addEventListener('click', function () { go(s, j); }); });
+        d.querySelectorAll('.g-nav button').forEach(function (b) {
+          b.addEventListener('click', function () { go(s, s.i + Number(b.dataset.dir)); });
+        });
+        // Arrow keys move through the strip when a thumbnail has focus
+        s.strip.addEventListener('keydown', function (e) {
+          var dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (!dir) return;
+          e.preventDefault();
+          go(s, s.i + dir);
+          s.thumbs[s.i].focus({ preventScroll: true });
+        });
+        s.link.addEventListener('click', function (e) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          current = s;
+          showViewer();
+          dlg.showModal();
+        });
+        d._s = s;
+        return s;
+      });
+
+      // Viewer: steps through the open collection and keeps its feature in sync
+      function showViewer() {
+        var s = current, t = s.thumbs[s.i];
+        vimg.src = t.dataset.full;
+        vimg.alt = t.dataset.alt;
+        vdesc.textContent = t.dataset.desc;
+        vloc.textContent = t.dataset.loc;
+        vpos.textContent = s.name + ' · ' + pad(s.i + 1) + ' / ' + pad(s.thumbs.length);
+      }
+      dlg.querySelector('.viewer-close').addEventListener('click', function () { dlg.close(); });
+      dlg.querySelector('.viewer-prev').addEventListener('click', function () { go(current, current.i - 1); });
+      dlg.querySelector('.viewer-next').addEventListener('click', function () { go(current, current.i + 1); });
+      dlg.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); go(current, current.i - 1); }
+        if (e.key === 'ArrowRight') { e.preventDefault(); go(current, current.i + 1); }
+      });
+      dlg.addEventListener('click', function (e) {
+        if (e.target === dlg || e.target.tagName === 'FIGURE') dlg.close();
+      });
+      dlg.addEventListener('close', function () { current = null; vimg.removeAttribute('src'); });
+    })();
+  </script>
 </body>
 </html>

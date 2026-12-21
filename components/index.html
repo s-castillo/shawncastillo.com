@@ -3,206 +3,208 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shawn Castillo — Product and UX Designer. A portfolio built as a design system.">
-  <title>Components — shawncastillo.com</title>
-  <script src="/assets/js/theme.js?v=2"></script>
+  <meta name="description" content="Eight case studies from nearly four years at ISN, plus websites for small businesses. Each one starts with the problem, then the work, then what changed.">
+  <link rel="canonical" href="https://shawncastillo.com/components/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shawn Castillo">
+  <meta property="og:title" content="Work · Shawn Castillo">
+  <meta property="og:description" content="Eight case studies from nearly four years at ISN, plus websites for small businesses. Each one starts with the problem, then the work, then what changed.">
+  <meta property="og:url" content="https://shawncastillo.com/components/">
+  <meta property="og:image" content="https://shawncastillo.com/assets/images/v4/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Work · Shawn Castillo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=DM+Serif+Display:ital@1&family=Overpass:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=2">
-  <link rel="stylesheet" href="/assets/css/global.css?v=2">
-  <link rel="stylesheet" href="/assets/css/components.css?v=2">
-  <style>
-    .components-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--space-md);
-      padding-bottom: var(--space-3xl);
-    }
-    @media (max-width: 767px) { .components-grid { grid-template-columns: 1fr; } }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/v4.css?v=1">
+  <script src="/eras/era-switch.js" defer></script>
 </head>
 <body>
 
-  <div class="mode-bar">
-    <span class="mode-bar__label">Dark mode</span>
-    <div class="mode-toggle" role="switch" aria-label="Toggle dark/light mode"></div>
-  </div>
-
-  <nav class="site-nav">
-    <a href="/" class="nav-logo">shawncastillo.com</a>
-    <ul class="nav-links">
-      <li><a href="/source/">Source</a></li>
-      <li><a href="/components/" class="active">Components</a></li>
-      <li><a href="/patterns/">Patterns</a></li>
-      <li><a href="/lab/">Lab</a></li>
-      <li><a href="/changelog/">Changelog</a></li>
-    </ul>
-    <div class="nav-divider"></div>
-    <a href="/foundations/" class="nav-foundations">Foundations</a>
-    <div class="nav-spacer"></div>
-    <button class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </nav>
-  <div class="nav-drawer">
-    <a href="/source/">Source</a>
-    <a href="/components/" class="active">Components</a>
-    <a href="/patterns/">Patterns</a>
-    <a href="/lab/">Lab</a>
-    <a href="/changelog/">Changelog</a>
-    <a href="/foundations/">Foundations</a>
-  </div>
-
-  <div class="page-hero">
-    <h1 class="display" style="font-size: clamp(36px,5vw,52px); margin-bottom: var(--space-md)">The headline work.</h1>
-    <p style="font-size: 14px; color: var(--color-text-secondary); max-width: 560px; line-height: 1.75">Four projects. Real problems, real constraints, real outcomes. Browse the overview, request access to design artifacts, or read how the work actually moved.</p>
-  </div>
-
-  <div class="container">
-    <div class="components-grid">
-
-      <a href="/components/ods/" class="card">
-        <div class="card-preview preview-ods">
-          <span class="card-preview__abbr">ODS</span>
-          <span class="card-preview__badge pill pill-accent">Shipped</span>
-        </div>
-        <div class="card-body">
-          <div class="card-breadcrumb">Components / ISN</div>
-          <div class="card-title">Odyssey Design System</div>
-          <div class="card-lede">The team could finally build without rebuilding from scratch — which meant shipping features instead of starting over.</div>
-          <div class="card-footer">
-            <span class="pill pill-accent">Shipped</span>
-            <span class="card-arrow">→</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="/components/mct/" class="card">
-        <div class="card-preview preview-mct">
-          <span class="card-preview__abbr">MCT</span>
-          <span class="card-preview__badge pill pill-accent">Shipped</span>
-        </div>
-        <div class="card-body">
-          <div class="card-breadcrumb">Components / ISN</div>
-          <div class="card-title">My Company Training</div>
-          <div class="card-lede">Contractor admins could finally manage their entire training program without leaving the platform.</div>
-          <div class="card-footer">
-            <span class="pill pill-accent">Shipped</span>
-            <span class="card-arrow">→</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="/components/wrk/" class="card">
-        <div class="card-preview preview-wrk">
-          <span class="card-preview__abbr">WRK</span>
-          <span class="card-preview__badge pill pill-accent">Shipped</span>
-        </div>
-        <div class="card-body">
-          <div class="card-breadcrumb">Components / ISN</div>
-          <div class="card-title">Worker Readiness &amp; Knowledge</div>
-          <div class="card-lede">Workers show up compliant. Nobody gets turned away at the gate.</div>
-          <div class="card-footer">
-            <span class="pill pill-accent">Shipped</span>
-            <span class="card-arrow">→</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="/components/billing/" class="card">
-        <div class="card-preview preview-billing">
-          <span class="card-preview__abbr">Bill</span>
-          <span class="card-preview__badge pill pill-accent">Shipped</span>
-        </div>
-        <div class="card-body">
-          <div class="card-breadcrumb">Components / ISN</div>
-          <div class="card-title">Billing Portal Redesign</div>
-          <div class="card-lede">Users could finally pay their invoices from any device — which meant instead of hundreds of support calls a month, the team could focus on work that actually needed them.</div>
-          <div class="card-footer">
-            <span class="pill pill-accent">Shipped</span>
-            <span class="card-arrow">→</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="/components/contractor-license/" class="card">
-        <div class="card-preview preview-contractor">
-          <span class="card-preview__abbr">CL</span>
-          <span class="card-preview__badge pill pill-accent">Shipped</span>
-        </div>
-        <div class="card-body">
-          <div class="card-breadcrumb">Components / ISN</div>
-          <div class="card-title">Contractor License Management</div>
-          <div class="card-lede">Contractor admins could submit license details and required documentation with less guesswork — while reviewers had a clearer path from submission to approval or revisions.</div>
-          <div class="card-footer">
-            <span class="pill pill-accent">Shipped</span>
-            <span class="card-arrow">→</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="/components/training-compliance/" class="card">
-        <div class="card-preview preview-compliance">
-          <span class="card-preview__abbr">TC</span>
-          <span class="card-preview__badge pill pill-accent">Shipped</span>
-        </div>
-        <div class="card-body">
-          <div class="card-breadcrumb">Components / ISN</div>
-          <div class="card-title">Training Compliance Report</div>
-          <div class="card-lede">Operators could finally see exactly where their workforce stood on training requirements — filtered, exportable, and actionable without a support ticket.</div>
-          <div class="card-footer">
-            <span class="pill pill-accent">Shipped</span>
-            <span class="card-arrow">→</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="/components/in-app-landing/" class="card">
-        <div class="card-preview preview-inapp">
-          <span class="card-preview__abbr">HC</span>
-          <span class="card-preview__badge pill pill-accent">Shipped</span>
-        </div>
-        <div class="card-body">
-          <div class="card-breadcrumb">Components / ISN</div>
-          <div class="card-title">In-App Landing Page</div>
-          <div class="card-lede">Hiring clients land somewhere that actually orients them — so the first thing they see is a clear starting point for the work they came to do.</div>
-          <div class="card-footer">
-            <span class="pill pill-accent">Shipped</span>
-            <span class="card-arrow">→</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="/components/publish-trainings/" class="card">
-        <div class="card-preview preview-publish">
-          <span class="card-preview__abbr">PT</span>
-          <span class="card-preview__badge pill pill-accent">Shipped</span>
-        </div>
-        <div class="card-body">
-          <div class="card-breadcrumb">Components / ISN</div>
-          <div class="card-title">Publish Trainings</div>
-          <div class="card-lede">Admins could assign training requirements by employee — and schedule future publishes — without losing track of what was already live.</div>
-          <div class="card-footer">
-            <span class="pill pill-accent">Shipped</span>
-            <span class="card-arrow">→</span>
-          </div>
-        </div>
-      </a>
-
+  <header class="top">
+    <a class="logo" href="/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="/components/" aria-current="page">Work</a>
+      <a href="/lab/">Lab</a>
+      <a href="/photography/">Photography</a>
+      <a href="/foundations/">Foundations</a>
+      <a href="/changelog/">Changelog</a>
+    </nav>
+    <div class="top-right">
+      <!-- Era switch: same page in v3 -->
+      <a class="era-chip" href="/eras/v3/components/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Fcomponents%2F"><b>v4</b> view v3 →</a>
+      <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
     </div>
-  </div>
+  </header>
 
-  <footer class="site-footer container">
-    <span class="site-footer__logo">shawncastillo.com</span>
-    <ul class="site-footer__links">
-      <li><a href="/source/">Source</a></li>
-      <li><a href="/components/">Components</a></li>
-      <li><a href="/patterns/">Patterns</a></li>
-      <li><a href="/lab/">Lab</a></li>
-      <li><a href="/changelog/">Changelog</a></li>
-      <li><a href="/foundations/">Foundations</a></li>
-    </ul>
-  </footer>
+  <main>
 
-  <script src="/assets/js/gate.js?v=2"></script>
+    <!-- ═══════════ Intro ═══════════ -->
+    <section class="pg-hero wrap" aria-labelledby="work-title">
+      <p class="section-label"><span class="dot"></span>Work</p>
+      <h1 class="pg-title wk-title" id="work-title">Real constraints,<br>shipped <em>work.</em></h1>
+      <div class="pg-intro">
+        <p class="pg-lede">Eight case studies from nearly four years at ISN, plus websites for small businesses. Each one starts with the problem, then the work, then what changed.</p>
+        <dl class="pg-stats">
+          <div><dt>ISN case studies</dt><dd>08</dd></div>
+          <div><dt>Client sites</dt><dd>02</dd></div>
+          <div><dt>Shipped</dt><dd>10</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ═══════════ ISN ═══════════ -->
+    <section class="wrap work-group" aria-labelledby="isn">
+      <div class="work-head">
+        <h2 class="section-label" id="isn"><span class="dot"></span>At ISN</h2>
+        <p class="work-note">Enterprise product work: training, billing, compliance and the design system behind them.</p>
+      </div>
+      <ul class="work-grid">
+        <li>
+          <a class="work-card" href="/components/ods/">
+            <div class="work-art" style="--v: var(--aquatic)"><img src="/assets/images/v4/work/ods-tile.webp" width="1584" height="1184" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">ISN</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">Odyssey Design System</h3>
+              <p class="work-desc">The team could finally build without rebuilding from scratch.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="work-card" href="/components/mct/">
+            <div class="work-art" style="--v: var(--scout)"><img src="/assets/images/v4/work/mct-hero.webp" width="1584" height="1184" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">ISN</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">My Company Training</h3>
+              <p class="work-desc">Contractor admins manage training without leaving the platform.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="work-card" href="/components/wrk/">
+            <div class="work-art" style="--v: var(--sun)"><img src="/assets/images/v4/work/wrk-hero.webp" width="852" height="639" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">ISN</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">Worker Readiness &amp; Knowledge</h3>
+              <p class="work-desc">Workers show up compliant. Nobody gets turned away at the gate.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="work-card" href="/components/billing/">
+            <div class="work-art work-art--phone" style="--v: var(--pink)"><img src="/assets/images/v4/work/billing-hero.webp" width="380" height="914" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">ISN</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">Billing Portal Redesign</h3>
+              <p class="work-desc">Invoices people can pay from any device, without calling support.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="work-card" href="/components/contractor-license/">
+            <div class="work-art" style="--v: var(--marigold)"><img src="/assets/images/v4/work/contractor-license-hero.webp" width="1600" height="1200" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">ISN</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">Contractor License Management</h3>
+              <p class="work-desc">Less guesswork for admins, and a clearer path from submission to approval.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="work-card" href="/components/training-compliance/">
+            <div class="work-art" style="--v: var(--alabaster)"><img src="/assets/images/v4/work/training-compliance-hero.webp" width="1600" height="1200" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">ISN</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">Training Compliance Report</h3>
+              <p class="work-desc">Where the workforce stands on training, filtered and exportable. No support ticket needed.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="work-card" href="/components/in-app-landing/">
+            <div class="work-art" style="--v: var(--coral)"><img src="/assets/images/v4/work/in-app-landing-hero.webp" width="1600" height="1200" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">ISN</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">In-App Landing Page</h3>
+              <p class="work-desc">Hiring clients start from a clear first step instead of a blank slate.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="work-card" href="/components/publish-trainings/">
+            <div class="work-art" style="--v: var(--graphite)"><img src="/assets/images/v4/work/publish-trainings-hero.webp" width="1600" height="1200" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">ISN</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">Publish Trainings</h3>
+              <p class="work-desc">Training assigned by employee, with publishes scheduled ahead of time.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ═══════════ Client work ═══════════ -->
+    <section class="wrap work-group" id="client-work" aria-labelledby="clients">
+      <div class="work-head">
+        <h2 class="section-label" id="clients"><span class="dot"></span>Client work</h2>
+        <p class="work-note">Websites I design and build for small businesses through my studio, <a href="https://314marshall.com/">314 Marshall Designs</a>.</p>
+      </div>
+      <ul class="work-grid">
+        <li>
+          <a class="work-card" href="/patterns/hair-salon/">
+            <div class="work-art work-art--phone" style="--v: var(--pink)"><img src="/assets/images/v4/work/pinkmoon/hero.webp" width="780" height="1688" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">Freelance</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">Pink Moon Hair</h3>
+              <p class="work-desc">A mobile-first site for a San Antonio salon that had no online presence.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="work-card" href="/patterns/san-antonio-caregivers/">
+            <div class="work-art work-art--phone" style="--v: var(--mint)"><img src="/assets/images/v4/work/sac/hero.webp" width="780" height="1688" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <p class="work-tags"><span class="chip">Freelance</span><span class="chip chip--status">Shipped</span></p>
+              <h3 class="work-name">San Antonio Caregivers</h3>
+              <p class="work-desc">A calmer, clearer front door for a home care agency, built for families on their phones.</p>
+              <span class="btn-ico" aria-hidden="true"></span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ═══════════ Close ═══════════ -->
+    <section class="wrap" aria-label="Get in touch">
+      <div class="work-cta">
+        <p class="statement">Want the longer story behind one of these? <b>I'm happy to walk you <em>through it.</em></b></p>
+        <a class="btn btn--ink btn--lg" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <div class="dark-foot">
+        <span>shawn castillo · v4</span>
+        <nav><a href="/">Home</a><a href="/foundations/">Foundations</a><a href="/changelog/">Changelog</a><a href="/eras/v3/components/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Fcomponents%2F">View v3 →</a></nav>
+      </div>
+    </div>
+  </section>
+
 </body>
 </html>

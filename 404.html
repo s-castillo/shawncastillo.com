@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Not-found page. .cpanel.yml deploys it as 404.shtml, which cPanel serves for any missing URL,
+     so every path in here is root-absolute. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Page not found · Shawn Castillo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/v4.css?v=1">
+  <style>
+    .nf { padding-bottom: clamp(80px, 10vw, 140px); }
+    .nf-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: clamp(28px, 4vw, 44px); }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="/components/">Work</a>
+      <a href="/lab/">Lab</a>
+      <a href="/photography/">Photography</a>
+      <a href="/foundations/">Foundations</a>
+      <a href="/changelog/">Changelog</a>
+    </nav>
+    <div class="top-right">
+      <a class="era-chip" href="/eras/"><b>v4</b> view v3 →</a>
+      <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="pg-hero wrap nf" aria-labelledby="nf-title">
+      <p class="section-label"><span class="dot"></span>404</p>
+      <h1 class="pg-title cl-title" id="nf-title">Nothing<br>here <em>yet.</em></h1>
+      <div class="pg-intro">
+        <p class="pg-lede">This page doesn’t exist, or it moved when the site was redesigned. Older pages live on in the archive of past versions.</p>
+      </div>
+      <div class="nf-actions">
+        <a class="btn btn--ink btn--lg" href="/">Go home <span class="btn-ico"></span></a>
+        <a class="btn btn--ghost" href="/components/">See the work</a>
+        <a class="btn btn--ghost" href="/eras/">Every version</a>
+      </div>
+    </section>
+  </main>
+
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <div class="dark-foot">
+        <span>shawn castillo · v4</span>
+        <nav><a href="/">Home</a><a href="/foundations/">Foundations</a><a href="/changelog/">Changelog</a><a href="/eras/">View v3 →</a></nav>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
