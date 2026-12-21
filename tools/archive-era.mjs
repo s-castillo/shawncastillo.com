@@ -234,7 +234,7 @@ document.addEventListener('click', function (event) {
 `;
 
 // Same chrome as the current design's pages. Update together with the design (see the header note).
-const HUB_CSS = '/assets/css/v4.css?v=1';
+const HUB_CSS = '/assets/css/v4.css?v=2';
 const HUB_FONTS = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap';
 const SITE_URL = 'https://shawncastillo.com';
 

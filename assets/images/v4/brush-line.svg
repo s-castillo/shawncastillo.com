@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" preserveAspectRatio="none">
+  <!-- Long, thick faux brush stroke for underlining a few words. Used as a CSS mask, so the fill color comes from the element's background. Same brush filter as swipe-b.svg. -->
+  <defs>
+    <filter id="brush" x="-3%" y="-30%" width="106%" height="160%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.06" numOctaves="3" seed="7" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="18" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.0016 0.22" numOctaves="2" seed="3" result="bristle"/>
+      <feColorMatrix in="bristle" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  8 0 0 0 -1.6" result="streaks"/>
+      <feComposite in="rough" in2="streaks" operator="in"/>
+    </filter>
+  </defs>
+  <path filter="url(#brush)" d="M24 62 C180 46 420 34 640 30 C800 27 920 26 968 32 C990 38 994 66 980 82 C900 84 760 86 600 88 C420 91 220 98 70 104 C34 104 12 92 14 76 C15 70 18 65 24 62 Z"/>
+</svg>

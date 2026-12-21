@@ -20,10 +20,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/v4.css?v=1">
+  <link rel="stylesheet" href="/assets/css/v4.css?v=2">
   <style>
     .fd-hero { position: relative; isolation: isolate; padding-block: clamp(48px, 7vw, 104px) clamp(40px, 5vw, 64px); }
-    .fd-hero h1 { margin-top: 28px; font-size: clamp(52px, 8.6vw, 132px); font-weight: 800; line-height: .9; letter-spacing: -.05em; max-width: 11ch; }
+    .fd-hero h1 { margin-top: 28px; font-size: clamp(52px, 8.6vw, 132px); font-weight: 800; line-height: .9; letter-spacing: -.05em; }
+    .fd-hero h1 em { font-family: var(--serif); font-weight: 400; letter-spacing: -.03em; }
+    /* Thick brush-stroke underline behind "this site" (shape from brush-line.svg, color from the background) */
+    .fd-brush { position: relative; white-space: nowrap; }
+    .fd-brush::after { content: ""; position: absolute; z-index: -1; left: -.06em; right: -.1em; bottom: .02em; height: .34em; background: var(--coral); -webkit-mask: url('/assets/images/v4/brush-line.svg') center / 100% 100% no-repeat; mask: url('/assets/images/v4/brush-line.svg') center / 100% 100% no-repeat; }
     .fd-hero p.lede { margin-top: 28px; max-width: 56ch; font-size: 18px; color: #3d3f3b; }
     .fd-hero .era-link { margin-top: 24px; display: inline-flex; gap: 8px; font: 500 12px var(--mono); color: var(--text-muted); }
 
@@ -64,7 +68,7 @@
 
   <section class="fd-hero wrap">
     <p class="section-label"><span class="dot"></span>Foundations <span class="idx">v4</span></p>
-    <h1>The system behind this site.</h1>
+    <h1><em>The system behind</em><br><span class="fd-brush">this site</span>.</h1>
     <p class="lede">Every version of this site is built on its own foundations. These are v4's: three layout rules, a warm palette, one loud typeface, a handful of components and a consistent way of treating photos.</p>
     <a class="era-link" href="/foundations/">Looking for v3's foundations? They live with the v3 archive →</a>
   </section>
