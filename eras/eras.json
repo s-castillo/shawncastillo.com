@@ -1,4 +1,20 @@
 {
+  "current": {
+    "id": "v4",
+    "name": "Modern Field Notes",
+    "from": "2027-01",
+    "summary": "Lighter and warmer, with the work up front. Case studies read start to finish, and the system is written down on Foundations.",
+    "swatches": [
+      "#FCF3EA",
+      "#A4CCC4",
+      "#F5CB5C",
+      "#FF7247",
+      "#242423"
+    ],
+    "fonts": "Bricolage Grotesque · Instrument Serif · DM Mono",
+    "shot": "/assets/images/v4/eras/v4-home.webp",
+    "shotAlt": "The v4 homepage: warm paper background, \"Making complex work feel simple.\" and a red sculpture in an arch"
+  },
   "eras": [
     {
       "id": "v3",
@@ -10,7 +26,17 @@
       "archived": "2026-12-21",
       "commit": "20a66dc",
       "path": "/eras/v3/",
-      "pages": 20
+      "pages": 20,
+      "swatches": [
+        "#0e1318",
+        "#161d24",
+        "#7a9bb5",
+        "#00e5cc",
+        "#e0f0fa"
+      ],
+      "fonts": "Barlow Condensed · Overpass · DM Serif Display",
+      "shot": "/assets/images/v4/eras/v3-home.webp",
+      "shotAlt": "The v3 homepage: dark background, \"A design system built for one product. Me.\" and a panel of design tokens"
     }
   ]
 }

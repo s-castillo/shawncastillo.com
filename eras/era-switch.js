@@ -8,6 +8,12 @@ document.addEventListener('click', function (event) {
   var target = link.href;
   var fallback = link.getAttribute('data-fallback') || '/eras/';
   fetch(target, { method: 'HEAD' })
-    .then(function (res) { location.href = res.ok ? target : fallback; })
+    .then(function (res) {
+      // A page that redirects into /eras/ (like /source/) only lives on in an archive, so treat it as missing
+      var wanted = new URL(target, location.href).pathname;
+      var landed = new URL(res.url || target, location.href).pathname;
+      var archivedOnly = landed.indexOf('/eras/') === 0 && wanted.indexOf('/eras/') !== 0;
+      location.href = res.ok && !archivedOnly ? target : fallback;
+    })
     .catch(function () { location.href = target; });
 });

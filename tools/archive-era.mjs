@@ -16,6 +16,12 @@
  * (/lab/ → /eras/v3/lab/), and each page gets noindex, an "archive" title suffix and a
  * fixed pill that links to the same page on the current site.
  *
+ * The hub (eras/index.html) is built from eras/eras.json: "eras" lists the frozen versions, newest first,
+ * and "current" describes the live design (name, start month, summary, swatches, fonts, homepage shot).
+ * Optional per-era fields (swatches, fonts, shot, shotAlt) are kept when an era is re-archived.
+ * The hub wears the current design's chrome (header, nav, footer, v4.css). When the next design
+ * ships: archive the old one, update "current", and update the chrome in writeHub to match.
+ *
  * Rule this depends on: never move or rename files in assets/images/. Archived eras still point at them.
  */
 import { readFile, writeFile, mkdir, readdir, rm, stat, access, copyFile } from 'node:fs/promises';
@@ -84,6 +90,7 @@ async function archive(id) {
   const now = new Date();
   const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map(n => String(n).padStart(2, '0')).join('-');
   const entry = {
+    ...previous,
     id,
     version: flags.version ?? (await latestVersion()) ?? previous.version ?? id,
     name: flags.name ?? previous.name ?? id,
@@ -215,19 +222,71 @@ document.addEventListener('click', function (event) {
   var target = link.href;
   var fallback = link.getAttribute('data-fallback') || '/eras/';
   fetch(target, { method: 'HEAD' })
-    .then(function (res) { location.href = res.ok ? target : fallback; })
+    .then(function (res) {
+      // A page that redirects into /eras/ (like /source/) only lives on in an archive, so treat it as missing
+      var wanted = new URL(target, location.href).pathname;
+      var landed = new URL(res.url || target, location.href).pathname;
+      var archivedOnly = landed.indexOf('/eras/') === 0 && wanted.indexOf('/eras/') !== 0;
+      location.href = res.ok && !archivedOnly ? target : fallback;
+    })
     .catch(function () { location.href = target; });
 });
 `;
 
+// Same chrome as the current design's pages. Update together with the design (see the header note).
+const HUB_CSS = '/assets/css/v4.css?v=1';
+const HUB_FONTS = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap';
+const SITE_URL = 'https://shawncastillo.com';
+
 async function writeHub(registry) {
-  const items = registry.eras.map(era => `
-      <li><a href="${esc(era.path)}">
-        <span class="ver">${esc(era.version)}</span>
-        <span class="name">${esc(era.name)}</span>
-        <span class="go">Visit →</span>
-        <span class="meta">${esc([formatMonth(era.from), formatMonth(era.to)].filter(Boolean).join(' – '))}${era.summary ? ` · ${esc(era.summary)}` : ''}</span>
-      </a></li>`).join('');
+  const archived = registry.eras;
+  const current = registry.current ?? null;
+  const newest = archived[0] ?? null;
+  const pad = n => String(n).padStart(2, '0');
+  const range = era => [formatMonth(era.from), formatMonth(era.to)].filter(Boolean).join(' – ');
+  const kit = era => (era.swatches?.length || era.fonts) ? `
+          <div class="era-kit">
+            <div class="lab-swatches" aria-hidden="true">${(era.swatches ?? []).map(c => `<span style="--c: ${esc(c)}"></span>`).join('')}</div>
+            <small>${esc(era.fonts ?? '')}</small>
+          </div>` : '';
+  const lede = 'Each design gets frozen here when the next one ships, so you can walk through how the site and the work have changed.';
+  const v3link = (label) => newest ? `<a href="${esc(newest.path)}">${label}</a>` : '';
+
+  const currentRow = current ? `
+        <li class="era-row is-current">
+          <span class="era-v">${esc(current.id)}</span>
+          <div>
+            <h2>${esc(current.name)}</h2>
+            <span class="era-dates">${current.from ? `Since ${esc(formatMonth(current.from))}` : 'Now'}</span>
+            <p>${esc(current.summary)}</p>
+          </div>${kit(current)}
+          <span class="cl-here">You’re here</span>
+        </li>` : '';
+  const rows = archived.map(era => `
+        <li class="era-row">
+          <span class="era-v">${esc(era.id)}</span>
+          <div>
+            <h2>${esc(era.name)}</h2>
+            <span class="era-dates">${esc(range(era))}${era.version ? ` · last release ${esc(era.version)}` : ''}</span>
+            <p>${esc(era.summary)}</p>
+          </div>${kit(era)}
+          <a class="btn btn--ink" href="${esc(era.path)}">Visit ${esc(era.id)} <span class="btn-ico"></span></a>
+        </li>`).join('');
+
+  const compare = current?.shot && newest?.shot ? `
+    <!-- ═══════════ Before / after: homepages, newest frozen era left, current right ═══════════ -->
+    <section class="era-compare wrap" aria-labelledby="compare-label">
+      <h2 class="section-label" id="compare-label"><span class="dot"></span>${esc(newest.id)} next to ${esc(current.id)}</h2>
+      <p class="era-labels"><span class="era-tag era-tag--before">${esc(newest.id)} · ${esc(newest.name)}</span><span class="era-tag era-tag--after">${esc(current.id)} · ${esc(current.name)}</span></p>
+      <div class="era-frame" data-before="${esc(newest.id)}" data-after="${esc(current.id)}">
+        <img src="${esc(current.shot)}" width="1440" height="900" alt="${esc(current.shotAlt ?? '')}">
+        <img class="era-before" src="${esc(newest.shot)}" width="1440" height="900" alt="${esc(newest.shotAlt ?? '')}">
+        <input class="era-range" type="range" min="0" max="100" value="50" step="1" aria-label="Compare the ${esc(newest.id)} and ${esc(current.id)} homepages" aria-valuetext="Half ${esc(newest.id)}, half ${esc(current.id)}">
+        <span class="era-split" aria-hidden="true"><span class="era-knob"></span></span>
+      </div>
+      <p class="era-hint"><span>Drag to compare</span><span>Or use the arrow keys</span></p>
+    </section>
+` : '';
 
   await mkdir(ERAS_DIR, { recursive: true });
   await writeFile(join(ERAS_DIR, 'index.html'), `<!DOCTYPE html>
@@ -236,71 +295,103 @@ async function writeHub(registry) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex">
-  <title>Every version · shawncastillo.com</title>
-  <style>
-    :root { --bg: #f6f4f0; --card: #fff; --text: #1b1b1a; --muted: #67665f; --line: rgba(0, 0, 0, .1); }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #131313; --card: #1d1d1c; --text: #f1efe9; --muted: #a09e96; --line: rgba(255, 255, 255, .12); }
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
-    main { max-width: 760px; margin: 0 auto; padding: 72px 16px 96px; }
-    .tag { font: 500 11px/1 ui-monospace, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-    h1 { margin: 14px 0 12px; font-size: clamp(34px, 6vw, 52px); line-height: 1.02; letter-spacing: -.03em; }
-    .lede { margin: 0; max-width: 52ch; color: var(--muted); }
-    .notice { display: none; margin: 28px 0 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
-    .notice.on { display: block; }
-    ol { display: grid; gap: 12px; margin: 40px 0 0; padding: 0; list-style: none; }
-    li a {
-      display: grid;
-      grid-template-columns: auto 1fr auto;
-      align-items: baseline;
-      gap: 6px 18px;
-      padding: 20px 22px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: var(--card);
-      color: inherit;
-      text-decoration: none;
-      transition: transform .2s;
-    }
-    li a:hover { transform: translateY(-2px); }
-    li a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-    .ver { padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px; font: 600 12px/1 ui-monospace, Menlo, monospace; }
-    .name { font-size: 20px; font-weight: 650; letter-spacing: -.01em; }
-    .go { color: var(--muted); }
-    .meta { grid-column: 2 / 4; color: var(--muted); font-size: 14.5px; }
-    footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
-    footer a { color: inherit; }
-    @media (max-width: 520px) { li a { grid-template-columns: auto 1fr; } .go { display: none; } .meta { grid-column: 1 / 3; } }
-    @media (prefers-reduced-motion: reduce) { li a { transition: none; } }
-  </style>
+  <meta name="description" content="${esc(lede)}">
+  <link rel="canonical" href="${SITE_URL}/eras/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shawn Castillo">
+  <meta property="og:title" content="Every version · Shawn Castillo">
+  <meta property="og:description" content="${esc(lede)}">
+  <meta property="og:url" content="${SITE_URL}/eras/">
+  <meta property="og:image" content="${SITE_URL}/assets/images/v4/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Every version · Shawn Castillo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="${HUB_FONTS}" rel="stylesheet">
+  <link rel="stylesheet" href="${HUB_CSS}">
 </head>
 <body>
+
+  <header class="top">
+    <a class="logo" href="/">shawn castillo<i></i></a>
+    <nav class="top-nav">
+      <a href="/components/">Work</a>
+      <a href="/lab/">Lab</a>
+      <a href="/photography/">Photography</a>
+      <a href="/foundations/">Foundations</a>
+      <a href="/changelog/">Changelog</a>
+    </nav>
+    <div class="top-right">
+      ${newest ? `<a class="era-chip" href="${esc(newest.path)}"><b>${esc(current?.id ?? 'Now')}</b> view ${esc(newest.id)} →</a>` : ''}
+      <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+    </div>
+  </header>
+
   <main>
-    <span class="tag">shawncastillo.com</span>
-    <h1>Every version of this site</h1>
-    <p class="lede">Each design gets frozen here when the next one ships, so you can walk through how the site and the work have changed.</p>
-    <p class="notice" id="notice" role="status"></p>
-    <ol>
-      <li><a href="/">
-        <span class="ver">Now</span>
-        <span class="name">Current site</span>
-        <span class="go">Visit →</span>
-        <span class="meta">The latest design.</span>
-      </a></li>${items}
-    </ol>
-    <footer>Designs before these weren't archived. <a href="/changelog/">The changelog</a> covers the rest of the story.</footer>
+
+    <!-- ═══════════ Intro ═══════════ -->
+    <section class="pg-hero wrap" aria-labelledby="era-title">
+      <p class="section-label"><span class="dot"></span>Eras</p>
+      <h1 class="pg-title cl-title" id="era-title">Every version<br>of this <em>site.</em></h1>
+      <div class="pg-intro">
+        <p class="pg-lede">${esc(lede)}</p>
+        <dl class="pg-stats">
+          <div><dt>Versions</dt><dd>${pad(archived.length + (current ? 1 : 0))}</dd></div>
+          <div><dt>Frozen</dt><dd>${pad(archived.length)}</dd></div>
+          <div><dt>Now</dt><dd>${esc(current?.id ?? '—')}</dd></div>
+        </dl>
+      </div>
+      <!-- The era switch lands here with ?missing=/path when that page doesn't exist in the other version -->
+      <p class="era-notice" id="era-notice" role="status"></p>
+    </section>
+${compare}
+    <!-- ═══════════ Every version, newest first ═══════════ -->
+    <section class="wrap" aria-label="Versions">
+      <ol class="era-list">${currentRow}${rows}
+      </ol>
+      <p class="era-foot">Designs before these weren’t archived. <a href="/changelog/">The Changelog</a> covers the rest of the story.</p>
+    </section>
+
   </main>
+
+  <section class="dark">
+    <div class="wrap">
+      <p class="section-label"><span class="dot"></span>How I work</p>
+      <p class="statement">Good design should always be simple. <b>Even if that takes <em>longer.</em></b></p>
+      <div class="dark-foot">
+        <span>shawn castillo · ${esc(current?.id ?? '')}</span>
+        <nav><a href="/">Home</a><a href="/foundations/">Foundations</a><a href="/changelog/">Changelog</a>${newest ? v3link(`View ${esc(newest.id)} →`) : ''}</nav>
+      </div>
+    </div>
+  </section>
+
   <script>
-    // The era switcher lands here when the page someone was on doesn't exist in the version they picked.
-    var missing = new URLSearchParams(location.search).get('missing');
-    if (missing) {
-      var notice = document.getElementById('notice');
+    // Before/after: the range input sets where the older version ends and the current one begins
+    (function () {
+      var frame = document.querySelector('.era-frame');
+      if (!frame) return;
+      var range = frame.querySelector('.era-range');
+      var before = frame.getAttribute('data-before');
+      var after = frame.getAttribute('data-after');
+      function set(v) {
+        v = Number(v);
+        frame.style.setProperty('--pos', v + '%');
+        range.setAttribute('aria-valuetext', v + '% ' + before + ', ' + (100 - v) + '% ' + after);
+      }
+      range.addEventListener('input', function () { set(range.value); });
+      set(range.value);
+    })();
+
+    // The era switch lands here when the page someone was on doesn't exist in the version they picked
+    (function () {
+      var missing = new URLSearchParams(location.search).get('missing');
+      if (!missing) return;
+      var notice = document.getElementById('era-notice');
       notice.textContent = 'The page you were on (' + missing + ') isn\\u2019t part of that version. Pick a version below.';
       notice.classList.add('on');
-    }
+    })();
   </script>
 </body>
 </html>
@@ -393,7 +484,7 @@ async function readRegistry() {
 async function latestVersion() {
   try {
     const html = await readFile(join(ROOT, 'changelog', 'index.html'), 'utf8');
-    return html.match(/class="changelog-version">\s*([^<\s]+)/)?.[1] ?? null;
+    return html.match(/class="(?:changelog-version|cl-v)">\s*([^<\s]+)/)?.[1] ?? null;
   } catch {
     return null;
   }
@@ -436,8 +527,9 @@ function esc(value) {
 // ── Run (last, so every constant above is initialized) ───────────────────────
 try {
   if (flags.hub) {
+    await writeShared();
     await writeHub(await readRegistry());
-    console.log('✓ Rebuilt eras/index.html');
+    console.log('✓ Rebuilt eras/index.html, era.css and era-switch.js');
   } else if (flags.check) {
     process.exit(report(await verify(flags.check)) ? 0 : 1);
   } else {
