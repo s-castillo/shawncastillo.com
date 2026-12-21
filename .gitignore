@@ -1,2 +1,3 @@
-# _concepts/ is tracked on the v4 branch as its backup. It never deploys: .cpanel.yml copies only SITE_DIRS.
 .DS_Store
+# Design concepts stay local. The v4 concept is saved in git history at the v4-concept tag.
+_concepts/
