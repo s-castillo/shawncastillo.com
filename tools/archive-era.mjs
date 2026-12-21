@@ -307,6 +307,8 @@ async function writeHub(registry) {
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <title>Every version · Shawn Castillo</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="${HUB_FONTS}" rel="stylesheet">

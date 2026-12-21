@@ -275,7 +275,7 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
   line-height: .93;
   letter-spacing: -.045em;
 }
-.hero-lede { max-width: 440px; font-size: 18px; color: #3d3f3b; }
+.hero-lede { max-width: 440px; font-size: 18px; color: #3d3f3b; text-wrap: balance; }
 
 .hero-art { grid-area: 1 / 2; position: relative; margin: -84px clamp(20px, 3vw, 48px) 64px 0; }
 .hero-sun { position: absolute; width: 62%; aspect-ratio: 1; border-radius: 50%; background: var(--coral); top: 4%; left: -18%; }
