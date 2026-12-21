@@ -1339,3 +1339,26 @@ a.work-card:focus-visible { outline: 3px solid var(--coral); outline-offset: 6px
 @media (max-width: 520px) {
   .say-row { grid-template-columns: 1fr; }
 }
+
+/* ═══════════ Pink Moon Hair case study ═══════════ */
+/* Client work takes the client's own colors in the hero: night violet ground, pink sun */
+.cs-hero--pm { --cs-sun: #ff70db; }
+.cs-hero--pm .cs-bg { background: var(--grain), linear-gradient(160deg, #3b3547 0%, #25232f 78%); }
+.cs-hero--pm .cs-props .chip { background: #ff70db; color: #25232f; }
+.pm-note { margin-top: 0; max-width: 62ch; color: #3d3f3b; }
+/* Phone frames: each screen scrolls the full captured page */
+.pm-phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 44px); margin-top: clamp(28px, 3.5vw, 44px); }
+.pm-phone { margin: 0; }
+.pm-screen { aspect-ratio: 9 / 17; overflow-y: auto; border: 8px solid var(--ink); border-radius: 32px; background: #25232f; box-shadow: 0 30px 60px -30px rgba(36, 36, 35, .55); scrollbar-width: thin; scrollbar-color: #ff70db transparent; }
+.pm-screen:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.pm-screen img { display: block; width: 100%; height: auto; }
+.pm-phone figcaption { margin-top: 18px; }
+.pm-phone figcaption b { display: block; font-size: 20px; font-weight: 750; letter-spacing: -.02em; line-height: 1.1; }
+.pm-phone figcaption span { display: block; margin-top: 6px; max-width: 34ch; font-size: 15px; color: #3d3f3b; }
+.pm-type-display { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 300; font-style: italic; }
+.pm-type-body { font-family: "Jost", system-ui, sans-serif; }
+@media (max-width: 760px) {
+  /* One phone at a time, swiped sideways */
+  .pm-phones { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 24px; margin-inline: -4px; }
+  .pm-phone { flex: 0 0 74%; scroll-snap-align: start; }
+}
