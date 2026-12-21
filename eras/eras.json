@@ -1,0 +1,16 @@
+{
+  "eras": [
+    {
+      "id": "v3",
+      "version": "v3.2.2",
+      "name": "Design system",
+      "summary": "The portfolio built as a design system: tokens on show, dark by default, projects filed as components, patterns and lab experiments.",
+      "from": "2026-06",
+      "to": "2027-01",
+      "archived": "2026-12-21",
+      "commit": "20a66dc",
+      "path": "/eras/v3/",
+      "pages": 20
+    }
+  ]
+}
