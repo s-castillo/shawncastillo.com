@@ -701,7 +701,6 @@ a.tile:hover { transform: translateY(-4px); }
 .cs-breakout .ph { box-shadow: none; border-radius: 0; }
 /* Cut-out art (transparent PNG, e.g. phones): no card, the image floats over the sun */
 .cs-breakout--cutout { overflow: visible; border-radius: 0; box-shadow: none; transform: none; }
-.cs-breakout--cutout img { filter: drop-shadow(0 28px 26px rgba(36, 36, 35, .28)); }
 /* Mobile studies: the hero image is a phone screen, narrower and taller */
 .cs-art--phone .cs-breakout { width: 44%; margin: -36% 14% 0 auto; border-radius: 26px; transform: rotate(5deg); }
 
