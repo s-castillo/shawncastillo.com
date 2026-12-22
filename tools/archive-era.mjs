@@ -234,7 +234,7 @@ document.addEventListener('click', function (event) {
 `;
 
 // Same chrome as the current design's pages. Update together with the design (see the header note).
-const HUB_CSS = '/assets/css/v4.css?v=2';
+const HUB_CSS = '/assets/css/v4.css?v=3';
 const HUB_FONTS = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap';
 const SITE_URL = 'https://shawncastillo.com';
 
@@ -313,21 +313,25 @@ async function writeHub(registry) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="${HUB_FONTS}" rel="stylesheet">
   <link rel="stylesheet" href="${HUB_CSS}">
+  <script src="/assets/js/nav.js?v=1" defer></script>
 </head>
 <body>
 
   <header class="top">
     <a class="logo" href="/">shawn castillo<i></i></a>
-    <nav class="top-nav">
-      <a href="/components/">Work</a>
-      <a href="/lab/">Lab</a>
-      <a href="/photography/">Photography</a>
-      <a href="/foundations/">Foundations</a>
-      <a href="/changelog/">Changelog</a>
-    </nav>
-    <div class="top-right">
-      ${newest ? `<a class="era-chip" href="${esc(newest.path)}"><b>${esc(current?.id ?? 'Now')}</b> view ${esc(newest.id)} →</a>` : ''}
-      <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+    <div class="top-menu" id="site-menu">
+      <nav class="top-nav" aria-label="Main">
+        <a href="/components/">Work</a>
+        <a href="/lab/">Lab</a>
+        <a href="/photography/">Photography</a>
+        <a href="/foundations/">Foundations</a>
+        <a href="/changelog/">Changelog</a>
+      </nav>
+      <div class="top-right">
+        ${newest ? `<a class="era-chip" href="${esc(newest.path)}"><b>${esc(current?.id ?? 'Now')}</b> view ${esc(newest.id)} →</a>` : ''}
+        <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+      </div>
     </div>
   </header>
 

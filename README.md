@@ -10,6 +10,7 @@ Plain HTML, CSS and JavaScript: no build step, no framework. The current design 
 | `index.html`, `components/`, `patterns/`, `lab/`, `photography/`, `foundations/`, `changelog/`, `say-hi/` | The live pages. `components/` is the Work page and the ISN case studies; `patterns/` holds the client case studies. |
 | `assets/css/v4.css` | The one stylesheet for the current design. |
 | `assets/images/` | Every image, shared by all versions of the site. **Never move or rename a file here**: archived versions still point at it. |
+| `assets/js/nav.js` | The phone and tablet menu (820px and below). The header links are in each page once; `v4.css` shows them inline or as the menu panel. |
 | `assets/js/gate.js` | The access-code gate on the case-study design artifacts. |
 | `eras/` | Frozen copies of past designs (`eras/v3/`) and the "Every version" hub. |
 | `tools/archive-era.mjs` | Freezes a design into `eras/` and rebuilds the hub. Usage is at the top of the file. |
@@ -41,7 +42,7 @@ Hosting is GoDaddy cPanel, deployed with cPanel's Git™ Version Control from th
 - It copies only this site's own files into `public_html/`: the files in `SITE_FILES` and the folders in `SITE_DIRS`, plus `404.html` as `404.shtml`. Then it sets permissions (644 files, 755 folders).
 - **It never deletes.** A page or file you remove from the repo stays on the server until you delete it in cPanel File Manager.
 - **New top-level folder or file?** Add it to `SITE_DIRS` or `SITE_FILES`, or it won't deploy.
-- **Changed `v4.css`?** Bump the `?v=` number in every page's stylesheet link, and in `HUB_CSS` in `tools/archive-era.mjs`, so returning visitors get the new file.
+- **Changed `v4.css` or `nav.js`?** Bump its `?v=` number in every page's `<head>`, and in `tools/archive-era.mjs` (`HUB_CSS` and `writeHub`), so returning visitors get the new file.
 
 ### Shared hosting: other sites live inside `public_html/`
 

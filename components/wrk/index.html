@@ -20,24 +20,28 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/v4.css?v=2">
+  <link rel="stylesheet" href="/assets/css/v4.css?v=3">
+  <script src="/assets/js/nav.js?v=1" defer></script>
   <script src="/eras/era-switch.js" defer></script>
 </head>
 <body>
 
   <header class="top">
     <a class="logo" href="/">shawn castillo<i></i></a>
-    <nav class="top-nav">
-      <a href="/components/" aria-current="page">Work</a>
-      <a href="/lab/">Lab</a>
-      <a href="/photography/">Photography</a>
-      <a href="/foundations/">Foundations</a>
-      <a href="/changelog/">Changelog</a>
-    </nav>
-    <div class="top-right">
-      <!-- Era switch: same page in v3 -->
-      <a class="era-chip" href="/eras/v3/components/wrk/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Fcomponents%2Fwrk%2F"><b>v4</b> view v3 →</a>
-      <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+    <div class="top-menu" id="site-menu">
+      <nav class="top-nav" aria-label="Main">
+        <a href="/components/" aria-current="page">Work</a>
+        <a href="/lab/">Lab</a>
+        <a href="/photography/">Photography</a>
+        <a href="/foundations/">Foundations</a>
+        <a href="/changelog/">Changelog</a>
+      </nav>
+      <div class="top-right">
+        <!-- Era switch: same page in v3 -->
+        <a class="era-chip" href="/eras/v3/components/wrk/" data-era-switch data-fallback="/eras/?from=v4&amp;missing=%2Fcomponents%2Fwrk%2F"><b>v4</b> view v3 →</a>
+        <a class="btn btn--ink" href="/say-hi/">Say hi <span class="btn-ico"></span></a>
+      </div>
     </div>
   </header>
 
